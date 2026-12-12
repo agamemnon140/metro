@@ -1,5 +1,5 @@
 ﻿import type { Line, Station } from '@/types/network'
-import { linesForStation, isOperatingConnection, phaseForLine } from '@/lib/network'
+import { linesForStation, isOperatingConnection, phaseForLine, transferPartners } from '@/lib/network'
 import { lineTextColor } from '@/lib/colors'
 import { useSelection } from '@/hooks/useSelection'
 
@@ -18,11 +18,13 @@ export function StationRoute({ line, stations }: { line: Line; stations: Station
       {stations.length === 0 ? <p className="text-sm text-gray-500 dark:text-gray-400">Estações ainda não disponíveis.</p> : (
         <ol className="flex flex-col">
           {stations.map((station, index) => {
-            const connections = linesForStation(station).filter((l) => l.id !== line.id)
-            const planned = (connection: Line) => !isOperatingConnection(station, connection)
+            // Linhas da própria estação e as alcançadas por transferência a pé.
+            const reached = [station, ...transferPartners(station)].flatMap((at) =>
+              linesForStation(at).filter((l) => l.id !== line.id).map((l) => ({ line: l, planned: !isOperatingConnection(at, l) })))
+            const connections = reached.filter((entry, i) => reached.findIndex((other) => other.line.id === entry.line.id) === i)
             const connectionGroups = [
-              { label: 'Conexões', lines: connections.filter((connection) => !planned(connection)) },
-              { label: 'Previstas', lines: connections.filter(planned) },
+              { label: 'Conexões', lines: connections.filter((entry) => !entry.planned).map((entry) => entry.line) },
+              { label: 'Previstas', lines: connections.filter((entry) => entry.planned).map((entry) => entry.line) },
             ]
             const phaseLabel = PHASE_LABEL[phaseForLine(station, line)]
             return (

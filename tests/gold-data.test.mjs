@@ -20,10 +20,8 @@ test('Ouro tem oito estações atuais e bifurcação em Brooklin, sem ligar os d
 test('Morumbi é uma única integração 9/17, distinta da conexão futura com a Linha 4', () => {
   const morumbi = network.stations.find((station) => station.id === 'l17-morumbi')
   assert.deepEqual(morumbi.lineIds, ['9', '17'])
-  for (const key of ['stationOrder', 'geoOrder']) {
-    const order = network.lines.find((line) => line.id === '9')[key]
-    assert.deepEqual(order.slice(order.indexOf('berrini'), order.indexOf('berrini') + 3), ['berrini', 'l17-morumbi', 'granja-julieta'])
-  }
+  const order = network.lines.find((line) => line.id === '9').stationOrder
+  assert.deepEqual(order.slice(order.indexOf('berrini'), order.indexOf('berrini') + 3), ['berrini', 'l17-morumbi', 'granja-julieta'])
   assert.equal(network.stations.find((station) => station.id === 'sao-paulo-morumbi').linePhases['17'], 'estudo')
 })
 
@@ -31,7 +29,7 @@ test('reaplicar a revisão é idempotente e mantém a geometria da bifurcação'
   const reapplied = applyReviewedGoldLine(structuredClone(network))
   assert.deepEqual(reapplied, network)
   for (const line of reapplied.lines) {
-    for (const id of [...line.stationOrder, ...(line.geoOrder ?? [])]) assert.ok(reapplied.stations.some((station) => station.id === id), `${line.id}: ${id}`)
+    for (const id of line.stationOrder) assert.ok(reapplied.stations.some((station) => station.id === id), `${line.id}: ${id}`)
   }
 })
 

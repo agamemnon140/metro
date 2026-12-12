@@ -96,3 +96,10 @@ O relato do usuário revelou erros de dados que a validação visual não cobria
 Foram corrigidas as fases, a bifurcação em Brooklin Paulista e a integração com
 a Linha 9 em Morumbi. O painel agora separa os ramais e as extensões futuras.
 Fontes, limites e testes estão em [docs/revisao-linha-17.md](docs/revisao-linha-17.md).
+
+## Revisão posterior — cadastro único
+
+Diagrama e Geográfico usavam cadastros de estações diferentes e divergiam em
+cinco linhas. Os dois modos passaram a desenhar os mesmos registros, a fase é
+por linha em todas elas, e a ponta oeste do diagrama foi reposicionada.
+Detalhes, fontes e pendências em [docs/revisao-cadastro-unico.md](docs/revisao-cadastro-unico.md).

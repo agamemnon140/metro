@@ -1,0 +1,7427 @@
+{
+  "version": "0.4.1",
+  "updatedAt": "2026-07-05",
+  "viewBox": {
+    "width": 1738,
+    "height": 1275
+  },
+  "lines": [
+    {
+      "id": "1",
+      "number": "1",
+      "name": "Azul",
+      "fullName": "Linha 1–Azul",
+      "color": "#0455a1",
+      "operator": "metro",
+      "kind": "metro",
+      "status": "operacao",
+      "drawn": true,
+      "newsQuery": "Linha 1-Azul Metrô SP",
+      "stationOrder": [
+        "tucuruvi",
+        "parada-inglesa",
+        "jardim-sao-paulo",
+        "santana",
+        "carandiru",
+        "portuguesa-tiete",
+        "armenia",
+        "tiradentes",
+        "luz",
+        "sao-bento",
+        "se",
+        "liberdade",
+        "sao-joaquim",
+        "vergueiro",
+        "paraiso",
+        "ana-rosa",
+        "vila-mariana",
+        "santa-cruz",
+        "praca-da-arvore",
+        "saude",
+        "sao-judas",
+        "conceicao",
+        "jabaquara"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-10",
+          "text": "Linha totalmente operacional, da Tucuruvi (Zona Norte) ao Jabaquara (Zona Sul), com integração à CPTM na Luz e às Linhas 2, 3 e 4."
+        }
+      ],
+      "geoOrder": [
+        "tucuruvi",
+        "parada-inglesa",
+        "jardim-sao-paulo-ayrton-senna",
+        "santana",
+        "carandiru",
+        "portuguesa-tiete",
+        "armenia",
+        "tiradentes",
+        "luz",
+        "sao-bento",
+        "se",
+        "japao-liberdade",
+        "sao-joaquim",
+        "vergueiro",
+        "paraiso",
+        "ana-rosa",
+        "vila-mariana",
+        "santa-cruz",
+        "praca-da-arvore",
+        "saude",
+        "sao-judas",
+        "conceicao",
+        "jabaquara"
+      ]
+    },
+    {
+      "id": "2",
+      "number": "2",
+      "name": "Verde",
+      "fullName": "Linha 2–Verde",
+      "color": "#007a33",
+      "operator": "metro",
+      "kind": "metro",
+      "status": "expansao",
+      "drawn": true,
+      "newsQuery": "Linha 2-Verde Metrô SP expansão",
+      "stationOrder": [
+        "vila-madalena",
+        "sumare",
+        "clinicas",
+        "consolacao",
+        "trianon-masp",
+        "brigadeiro",
+        "paraiso",
+        "ana-rosa",
+        "chacara-klabin",
+        "santos-imigrantes",
+        "alto-do-ipiranga",
+        "sacoma",
+        "tamanduatei",
+        "vila-prudente",
+        "l2-orfanato",
+        "l2-santa-clara",
+        "l2-analia-franco",
+        "l2-vila-formosa",
+        "l2-santa-isabel",
+        "l2-guilherme-giorgi",
+        "l2-aricanduva",
+        "penha"
+      ],
+      "updates": [
+        {
+          "date": "2026-05-20",
+          "text": "Expansão da Vila Prudente até a Penha (integração com a Linha 3-Vermelha) em obras, com novas estações na Zona Leste."
+        },
+        {
+          "date": "2026-02-12",
+          "text": "Trecho atual opera de Vila Madalena a Vila Prudente, com baldeação para as Linhas 1 e 4."
+        }
+      ],
+      "geoOrder": [
+        "vila-madalena",
+        "sumare",
+        "clinicas",
+        "consolacao",
+        "trianon-masp",
+        "brigadeiro",
+        "paraiso",
+        "ana-rosa",
+        "chacara-klabin",
+        "santos-imigrantes",
+        "alto-do-ipiranga",
+        "sacoma",
+        "tamanduatei",
+        "vila-prudente",
+        "l2-orfanato",
+        "l2-santa-clara",
+        "l2-analia-franco",
+        "l2-vila-formosa",
+        "l2-santa-isabel",
+        "l2-guilherme-giorgi",
+        "l2-aricanduva",
+        "penha"
+      ]
+    },
+    {
+      "id": "3",
+      "number": "3",
+      "name": "Vermelha",
+      "fullName": "Linha 3–Vermelha",
+      "color": "#ee372f",
+      "operator": "metro",
+      "kind": "metro",
+      "status": "operacao",
+      "drawn": true,
+      "newsQuery": "Linha 3-Vermelha Metrô SP",
+      "stationOrder": [
+        "palmeiras-barra-funda",
+        "marechal-deodoro",
+        "santa-cecilia",
+        "republica",
+        "anhangabau",
+        "se",
+        "pedro-ii",
+        "bras",
+        "bresser-mooca",
+        "belem",
+        "tatuape",
+        "carrao",
+        "penha",
+        "vila-matilde",
+        "guilhermina-esperanca",
+        "patriarca",
+        "artur-alvim",
+        "corinthians-itaquera"
+      ],
+      "updates": [
+        {
+          "date": "2026-03-05",
+          "text": "Eixo Leste-Oeste da rede, de Palmeiras-Barra Funda a Corinthians-Itaquera, com grandes baldeações na Sé, Brás e Tatuapé."
+        }
+      ],
+      "geoOrder": [
+        "corinthians-itaquera",
+        "artur-alvim",
+        "patriarca-vila-re",
+        "guilhermina-esperanca",
+        "vila-matilde",
+        "penha",
+        "carrao",
+        "tatuape",
+        "belem",
+        "bresser-mooca",
+        "bras",
+        "pedro-ii",
+        "se",
+        "anhangabau",
+        "republica",
+        "santa-cecilia",
+        "marechal-deodoro",
+        "palmeiras-barra-funda"
+      ]
+    },
+    {
+      "id": "4",
+      "number": "4",
+      "name": "Amarela",
+      "fullName": "Linha 4–Amarela",
+      "color": "#ffce00",
+      "textColor": "#1a1a1a",
+      "operator": "viaquatro",
+      "kind": "metro",
+      "status": "operacao",
+      "drawn": true,
+      "newsQuery": "Linha 4-Amarela Metrô SP",
+      "stationOrder": [
+        "luz",
+        "republica",
+        "higienopolis-mackenzie",
+        "consolacao",
+        "oscar-freire",
+        "fradique-coutinho",
+        "faria-lima",
+        "pinheiros",
+        "butanta",
+        "sao-paulo-morumbi",
+        "vila-sonia",
+        "l4-chacara-do-jockey",
+        "l4-taboao-da-serra"
+      ],
+      "updates": [
+        {
+          "date": "2026-01-30",
+          "text": "Operada pela ViaQuatro, liga Vila Sônia à Luz, totalmente automática (sem condutor)."
+        }
+      ],
+      "geoOrder": [
+        "luz",
+        "republica",
+        "higienopolis-mackenzie",
+        "paulista-pernambucanas",
+        "oscar-freire",
+        "fradique-coutinho",
+        "faria-lima",
+        "pinheiros",
+        "butanta",
+        "sao-paulo-morumbi",
+        "vila-sonia-professora-elizabeth-tenreiro",
+        "l4-chacara-do-jockey",
+        "l4-taboao-da-serra"
+      ]
+    },
+    {
+      "id": "5",
+      "number": "5",
+      "name": "Lilás",
+      "fullName": "Linha 5–Lilás",
+      "color": "#944199",
+      "operator": "viamobilidade",
+      "kind": "metro",
+      "status": "operacao",
+      "drawn": true,
+      "newsQuery": "Linha 5-Lilás Metrô SP",
+      "stationOrder": [
+        "capao-redondo",
+        "campo-limpo",
+        "vila-das-belezas",
+        "giovanni-gronchi",
+        "santo-amaro",
+        "largo-treze",
+        "adolfo-pinheiro",
+        "alto-da-boa-vista",
+        "borba-gato",
+        "brooklin",
+        "campo-belo",
+        "eucaliptos",
+        "moema",
+        "aacd-servidor",
+        "hospital-sao-paulo",
+        "santa-cruz",
+        "chacara-klabin"
+      ],
+      "updates": [
+        {
+          "date": "2026-01-30",
+          "text": "Operada pela ViaMobilidade, liga Capão Redondo à Chácara Klabin, com integração às Linhas 1 e 2."
+        }
+      ],
+      "geoOrder": [
+        "capao-redondo",
+        "campo-limpo",
+        "vila-das-belezas",
+        "giovanni-gronchi",
+        "santo-amaro",
+        "largo-treze",
+        "adolfo-pinheiro",
+        "alto-da-boa-vista",
+        "borba-gato",
+        "brooklin",
+        "campo-belo",
+        "eucaliptos",
+        "moema",
+        "aacd-servidor",
+        "hospital-sao-paulo",
+        "santa-cruz",
+        "chacara-klabin"
+      ]
+    },
+    {
+      "id": "6",
+      "number": "6",
+      "name": "Laranja",
+      "fullName": "Linha 6–Laranja",
+      "color": "#ef7d00",
+      "operator": "outro",
+      "kind": "metro",
+      "status": "expansao",
+      "drawn": true,
+      "newsQuery": "Linha 6-Laranja Metrô SP",
+      "stationOrder": [
+        "l6-brasilandia",
+        "l6-maristela",
+        "l6-itaberaba",
+        "l6-joao-paulo-i",
+        "l6-freguesia-do-o",
+        "l6-santa-marina",
+        "agua-branca",
+        "l6-sesc-pompeia",
+        "l6-perdizes",
+        "l6-puc-cardoso-de-almeida",
+        "l6-faap-pacaembu",
+        "higienopolis-mackenzie",
+        "l6-14-bis-saracura",
+        "l6-bela-vista",
+        "sao-joaquim"
+      ],
+      "updates": [
+        {
+          "date": "2026-07-02",
+          "text": "Inaugurado o 1º trecho (João Paulo I ↔ Perdizes, 6 estações), com conexão à 7-Rubi na Água Branca. Operação assistida: dias úteis, 10h–15h, gratuita nesta fase.",
+          "sourceUrl": "https://www.agenciasp.sp.gov.br/governo-de-sp-entrega-primeiro-trecho-da-linha-6-laranja-de-metro-com-seis-estacoes-concluidas/"
+        },
+        {
+          "date": "2026-06-01",
+          "text": "Em construção pela concessionária Linha Uni, ligará Brasilândia (Zona Norte) à Praça da Sé, com 15 estações previstas."
+        },
+        {
+          "date": "2026-03-18",
+          "text": "Tunelamento com tuneladoras (tatuzões) em andamento; primeira fase de operação estimada para os próximos anos."
+        }
+      ],
+      "geoOrder": [
+        "l6-brasilandia",
+        "l6-maristela",
+        "l6-itaberaba",
+        "l6-joao-paulo-i",
+        "l6-freguesia-do-o",
+        "l6-santa-marina",
+        "agua-branca",
+        "l6-sesc-pompeia",
+        "l6-perdizes",
+        "l6-puc-cardoso-de-almeida",
+        "l6-faap-pacaembu",
+        "higienopolis-mackenzie",
+        "l6-14-bis-saracura",
+        "l6-bela-vista",
+        "sao-joaquim"
+      ]
+    },
+    {
+      "id": "7",
+      "number": "7",
+      "name": "Rubi",
+      "fullName": "Linha 7–Rubi",
+      "color": "#c80d35",
+      "operator": "cptm",
+      "kind": "trem",
+      "status": "operacao",
+      "drawn": true,
+      "newsQuery": "Linha 7-Rubi CPTM SP",
+      "stationOrder": [
+        "luz",
+        "palmeiras-barra-funda",
+        "lapa",
+        "pirituba",
+        "perus",
+        "franco-da-rocha",
+        "francisco-morato",
+        "campo-limpo-paulista",
+        "jundiai"
+      ],
+      "updates": [
+        {
+          "date": "2026-01-30",
+          "text": "Linha da CPTM ligando a Luz a Francisco Morato e Jundiaí."
+        }
+      ],
+      "geoOrder": [
+        "jundiai",
+        "varzea-paulista",
+        "campo-limpo-paulista",
+        "botujuru",
+        "francisco-morato",
+        "baltazar-fidelis",
+        "franco-da-rocha",
+        "caieiras",
+        "perus",
+        "vila-aurora",
+        "jaragua",
+        "vila-clarice",
+        "pirituba",
+        "piqueri",
+        "lapa-linha-7",
+        "agua-branca",
+        "palmeiras-barra-funda"
+      ]
+    },
+    {
+      "id": "8",
+      "number": "8",
+      "name": "Diamante",
+      "fullName": "Linha 8–Diamante",
+      "color": "#7d8083",
+      "operator": "viamobilidade",
+      "kind": "trem",
+      "status": "operacao",
+      "drawn": true,
+      "newsQuery": "Linha 8-Diamante CPTM SP",
+      "stationOrder": [
+        "palmeiras-barra-funda",
+        "lapa",
+        "osasco",
+        "carapicuiba",
+        "barueri",
+        "jandira",
+        "itapevi",
+        "amador-bueno"
+      ],
+      "updates": [
+        {
+          "date": "2026-01-30",
+          "text": "Operada pela ViaMobilidade, liga Júlio Prestes a Itapevi/Amador Bueno."
+        }
+      ],
+      "geoOrder": [
+        "julio-prestes",
+        "palmeiras-barra-funda",
+        "lapa",
+        "domingos-de-moraes",
+        "imperatriz-leopoldina",
+        "presidente-altino",
+        "osasco",
+        "comandante-sampaio",
+        "quitauna",
+        "general-miguel-costa",
+        "carapicuiba",
+        "santa-terezinha",
+        "antonio-joao",
+        "barueri",
+        "jardim-belval",
+        "jardim-silveira",
+        "jandira",
+        "sagrado-coracao",
+        "engenheiro-cardoso",
+        "itapevi"
+      ]
+    },
+    {
+      "id": "9",
+      "number": "9",
+      "name": "Esmeralda",
+      "fullName": "Linha 9–Esmeralda",
+      "color": "#00a08a",
+      "operator": "viamobilidade",
+      "kind": "trem",
+      "status": "operacao",
+      "drawn": true,
+      "newsQuery": "Linha 9-Esmeralda CPTM SP",
+      "stationOrder": [
+        "osasco",
+        "presidente-altino",
+        "cidade-universitaria",
+        "pinheiros",
+        "hebraica-reboucas",
+        "cidade-jardim",
+        "vila-olimpia",
+        "berrini",
+        "l17-morumbi",
+        "granja-julieta",
+        "joao-dias",
+        "santo-amaro",
+        "socorro",
+        "jurubatuba",
+        "grajau"
+      ],
+      "updates": [
+        {
+          "date": "2026-01-30",
+          "text": "Operada pela ViaMobilidade ao longo da Marginal Pinheiros, de Osasco a Bruno Covas/Mendes-Vila Natal."
+        }
+      ],
+      "geoOrder": [
+        "osasco",
+        "presidente-altino",
+        "ceasa",
+        "villa-lobos-jaguare",
+        "cidade-universitaria",
+        "pinheiros",
+        "hebraica-reboucas",
+        "cidade-jardim",
+        "vila-olimpia",
+        "berrini",
+        "l17-morumbi",
+        "granja-julieta",
+        "joao-dias",
+        "santo-amaro",
+        "socorro",
+        "jurubatuba",
+        "autodromo",
+        "primavera-interlagos",
+        "grajau",
+        "mendes-vila-natal",
+        "varginha"
+      ]
+    },
+    {
+      "id": "10",
+      "number": "10",
+      "name": "Turquesa",
+      "fullName": "Linha 10–Turquesa",
+      "color": "#00a4b7",
+      "operator": "cptm",
+      "kind": "trem",
+      "status": "operacao",
+      "drawn": true,
+      "newsQuery": "Linha 10-Turquesa CPTM SP",
+      "stationOrder": [
+        "bras",
+        "juventus-mooca",
+        "ipiranga",
+        "tamanduatei",
+        "sao-caetano",
+        "santo-andre",
+        "maua",
+        "ribeirao-pires",
+        "rio-grande-da-serra"
+      ],
+      "updates": [
+        {
+          "date": "2026-01-30",
+          "text": "Linha da CPTM ligando o Brás a Rio Grande da Serra, no ABC paulista."
+        }
+      ],
+      "geoOrder": [
+        "rio-grande-da-serra",
+        "ribeirao-pires",
+        "guapituba",
+        "maua",
+        "capuava",
+        "prefeito-celso-daniel-santo-andre",
+        "prefeito-saladino",
+        "utinga",
+        "sao-caetano-do-sul",
+        "tamanduatei",
+        "ipiranga",
+        "juventus-mooca",
+        "bras",
+        "luz",
+        "palmeiras-barra-funda"
+      ]
+    },
+    {
+      "id": "11",
+      "number": "11",
+      "name": "Coral",
+      "fullName": "Linha 11–Coral",
+      "color": "#f04e37",
+      "operator": "cptm",
+      "kind": "trem",
+      "status": "operacao",
+      "drawn": true,
+      "newsQuery": "Linha 11-Coral CPTM SP",
+      "stationOrder": [
+        "luz",
+        "bras",
+        "tatuape",
+        "corinthians-itaquera",
+        "guaianases",
+        "ferraz-de-vasconcelos",
+        "poa",
+        "suzano",
+        "mogi-das-cruzes",
+        "estudantes"
+      ],
+      "updates": [
+        {
+          "date": "2026-01-30",
+          "text": "Linha da CPTM (Expresso Leste) ligando a Luz a Estudantes, em Mogi das Cruzes."
+        }
+      ],
+      "geoOrder": [
+        "estudantes",
+        "mogi-das-cruzes",
+        "braz-cubas",
+        "jundiapeba",
+        "suzano",
+        "calmon-viana",
+        "poa",
+        "ferraz-de-vasconcelos",
+        "antonio-gianetti-neto",
+        "guaianases",
+        "jose-bonifacio",
+        "dom-bosco",
+        "corinthians-itaquera",
+        "tatuape",
+        "bras",
+        "luz",
+        "palmeiras-barra-funda"
+      ]
+    },
+    {
+      "id": "12",
+      "number": "12",
+      "name": "Safira",
+      "fullName": "Linha 12–Safira",
+      "color": "#133c8d",
+      "operator": "cptm",
+      "kind": "trem",
+      "status": "operacao",
+      "drawn": true,
+      "newsQuery": "Linha 12-Safira CPTM SP",
+      "stationOrder": [
+        "bras",
+        "tatuape",
+        "engenheiro-goulart",
+        "sao-miguel-paulista",
+        "itaim-paulista",
+        "itaquaquecetuba",
+        "calmon-viana"
+      ],
+      "updates": [
+        {
+          "date": "2026-01-30",
+          "text": "Linha da CPTM ligando o Brás a Calmon Viana, em Poá."
+        }
+      ],
+      "geoOrder": [
+        "bras",
+        "tatuape",
+        "engenheiro-goulart",
+        "usp-leste",
+        "comendador-ermelino",
+        "sao-miguel-paulista",
+        "jardim-helena-vila-mara",
+        "itaim-paulista",
+        "jardim-romano",
+        "engenheiro-manoel-feio",
+        "itaquaquecetuba",
+        "aracare",
+        "calmon-viana"
+      ]
+    },
+    {
+      "id": "13",
+      "number": "13",
+      "name": "Jade",
+      "fullName": "Linha 13–Jade",
+      "color": "#00a94f",
+      "operator": "cptm",
+      "kind": "trem",
+      "status": "operacao",
+      "drawn": true,
+      "newsQuery": "Linha 13-Jade CPTM aeroporto Guarulhos",
+      "stationOrder": [
+        "engenheiro-goulart",
+        "guarulhos-cecap",
+        "aeroporto-guarulhos"
+      ],
+      "updates": [
+        {
+          "date": "2026-01-30",
+          "text": "Linha da CPTM que conecta Engenheiro Goulart ao Aeroporto de Guarulhos (Aeroporto-Guarulhos)."
+        }
+      ],
+      "geoOrder": [
+        "engenheiro-goulart",
+        "guarulhos-cecap",
+        "aeroporto-guarulhos"
+      ]
+    },
+    {
+      "id": "15",
+      "number": "15",
+      "name": "Prata",
+      "fullName": "Linha 15–Prata",
+      "color": "#9b9b9b",
+      "textColor": "#1a1a1a",
+      "operator": "metro",
+      "kind": "monotrilho",
+      "status": "expansao",
+      "drawn": true,
+      "newsQuery": "Linha 15-Prata monotrilho Metrô SP",
+      "stationOrder": [
+        "ipiranga",
+        "vila-prudente",
+        "oratorio",
+        "sao-lucas",
+        "camilo-haddad",
+        "vila-tolstoi",
+        "vila-uniao",
+        "jardim-planalto",
+        "sapopemba",
+        "fazenda-da-juta",
+        "sao-mateus",
+        "jardim-colonial",
+        "l15-boa-esperanca",
+        "l15-jacu-pessego",
+        "l15-jardim-marilia",
+        "l15-jardim-pedra-branca",
+        "l15-cidade-tiradentes-l15",
+        "l15-hospital-cidade-tiradentes"
+      ],
+      "updates": [
+        {
+          "date": "2026-05-02",
+          "text": "Monotrilho em expansão na Zona Leste, com extensão prevista até Jacu-Pêssego."
+        },
+        {
+          "date": "2026-02-01",
+          "text": "Trecho atual opera de Vila Prudente a Jardim Colonial."
+        }
+      ],
+      "geoOrder": [
+        "ipiranga",
+        "vila-prudente",
+        "oratorio",
+        "sao-lucas",
+        "camilo-haddad",
+        "vila-tolstoi",
+        "vila-uniao",
+        "jardim-planalto",
+        "sapopemba",
+        "fazenda-da-juta",
+        "sao-mateus",
+        "jardim-colonial",
+        "l15-boa-esperanca",
+        "l15-jacu-pessego",
+        "l15-jardim-marilia",
+        "l15-jardim-pedra-branca",
+        "l15-cidade-tiradentes-l15",
+        "l15-hospital-cidade-tiradentes"
+      ]
+    },
+    {
+      "id": "17",
+      "number": "17",
+      "name": "Ouro",
+      "fullName": "Linha 17–Ouro",
+      "color": "#c9a227",
+      "textColor": "#1a1a1a",
+      "operator": "metro",
+      "kind": "monotrilho",
+      "status": "operacao",
+      "drawn": true,
+      "newsQuery": "Linha 17-Ouro monotrilho Congonhas obras",
+      "stationOrder": [
+        "l17-morumbi",
+        "l17-chucri-zaidan",
+        "l17-vila-cordeiro",
+        "campo-belo",
+        "l17-vereador-jose-diniz",
+        "l17-brooklin-paulista",
+        "l17-aeroporto-de-congonhas",
+        "l17-washington-luis",
+        "sao-paulo-morumbi",
+        "l17-estadio-morumbi",
+        "l17-americo-maurano",
+        "l17-paraisopolis",
+        "l17-panamby",
+        "l17-vila-paulista",
+        "l17-vila-babilonia",
+        "l17-cidade-leonor",
+        "l17-hospital-saboia",
+        "jabaquara"
+      ],
+      "updates": [
+        {
+          "date": "2026-06-30",
+          "text": "Oito estações em operação na primeira fase. A linha se divide em Brooklin Paulista, com destinos Aeroporto de Congonhas e Washington Luís. Integrações com a Linha 9 em Morumbi e a Linha 5 em Campo Belo. As extensões permanecem futuras.",
+          "sourceUrl": "https://prefeitura.sp.gov.br/w/primeira-fase-da-linha-17-ouro-%C3%A9-conclu%C3%ADda-com-inaugura%C3%A7%C3%A3o-da-esta%C3%A7%C3%A3o-washington-lu%C3%ADs-na-zona-sul"
+        }
+      ],
+      "geoOrder": [
+        "l17-morumbi",
+        "l17-chucri-zaidan",
+        "l17-vila-cordeiro",
+        "campo-belo",
+        "l17-vereador-jose-diniz",
+        "l17-brooklin-paulista",
+        "l17-aeroporto-de-congonhas",
+        "l17-washington-luis",
+        "sao-paulo-morumbi",
+        "l17-estadio-morumbi",
+        "l17-americo-maurano",
+        "l17-paraisopolis",
+        "l17-panamby",
+        "l17-vila-paulista",
+        "l17-vila-babilonia",
+        "l17-cidade-leonor",
+        "l17-hospital-saboia",
+        "jabaquara"
+      ],
+      "routes": [
+        {
+          "name": "Trecho comum · Morumbi a Brooklin Paulista",
+          "phase": "operando",
+          "stationIds": [
+            "l17-morumbi",
+            "l17-chucri-zaidan",
+            "l17-vila-cordeiro",
+            "campo-belo",
+            "l17-vereador-jose-diniz",
+            "l17-brooklin-paulista"
+          ]
+        },
+        {
+          "name": "Ramal Aeroporto de Congonhas",
+          "phase": "operando",
+          "stationIds": [
+            "l17-brooklin-paulista",
+            "l17-aeroporto-de-congonhas"
+          ]
+        },
+        {
+          "name": "Ramal Washington Luís",
+          "phase": "operando",
+          "stationIds": [
+            "l17-brooklin-paulista",
+            "l17-washington-luis"
+          ]
+        },
+        {
+          "name": "Extensão prevista · São Paulo–Morumbi",
+          "phase": "estudo",
+          "stationIds": [
+            "sao-paulo-morumbi",
+            "l17-estadio-morumbi",
+            "l17-americo-maurano",
+            "l17-paraisopolis",
+            "l17-panamby",
+            "l17-morumbi"
+          ]
+        },
+        {
+          "name": "Extensão prevista · Jabaquara",
+          "phase": "estudo",
+          "stationIds": [
+            "l17-washington-luis",
+            "l17-vila-paulista",
+            "l17-vila-babilonia",
+            "l17-cidade-leonor",
+            "l17-hospital-saboia",
+            "jabaquara"
+          ]
+        }
+      ],
+      "serviceSummary": "Morumbi ↔ Aeroporto de Congonhas / Washington Luís"
+    },
+    {
+      "id": "19",
+      "number": "19",
+      "name": "Celeste",
+      "fullName": "Linha 19–Celeste",
+      "color": "#7fc9e6",
+      "textColor": "#1a1a1a",
+      "operator": "metro",
+      "kind": "metro",
+      "status": "contratacao",
+      "drawn": true,
+      "newsQuery": "Linha 19-Celeste Metrô SP",
+      "stationOrder": [
+        "campo-belo",
+        "l19-jesuino-maciel",
+        "l19-alvorada",
+        "l19-helio-pellegrino",
+        "l19-itaim-bibi",
+        "l19-parque-ibirapuera",
+        "l19-jardim-paulista",
+        "brigadeiro",
+        "l19-bela-vista",
+        "anhangabau",
+        "sao-bento",
+        "l19-cerealistas",
+        "l19-silva-teles",
+        "l19-catumbi",
+        "l19-vila-maria",
+        "l19-santo-eduardo",
+        "l19-cerejeiras",
+        "l19-vila-sabrina",
+        "l19-jardim-julieta",
+        "l19-itapegica",
+        "l19-dutra",
+        "l19-vila-augusta",
+        "l19-guarulhos-centro",
+        "l19-bosque-maia"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-15",
+          "text": "Em contratação: ligará Campo Belo (SP) ao Bosque Maia (Guarulhos), cruzando a região central."
+        }
+      ],
+      "geoOrder": [
+        "campo-belo",
+        "l19-jesuino-maciel",
+        "l19-alvorada",
+        "l19-helio-pellegrino",
+        "l19-itaim-bibi",
+        "l19-parque-ibirapuera",
+        "l19-jardim-paulista",
+        "brigadeiro",
+        "l19-bela-vista",
+        "anhangabau",
+        "sao-bento",
+        "l19-cerealistas",
+        "l19-silva-teles",
+        "l19-catumbi",
+        "l19-vila-maria",
+        "l19-santo-eduardo",
+        "l19-cerejeiras",
+        "l19-vila-sabrina",
+        "l19-jardim-julieta",
+        "l19-itapegica",
+        "l19-dutra",
+        "l19-vila-augusta",
+        "l19-guarulhos-centro",
+        "l19-bosque-maia"
+      ]
+    },
+    {
+      "id": "20",
+      "number": "20",
+      "name": "Rosa",
+      "fullName": "Linha 20–Rosa",
+      "color": "#e6699f",
+      "operator": "metro",
+      "kind": "metro",
+      "status": "elaboracao",
+      "drawn": true,
+      "newsQuery": "Linha 20-Rosa Metrô SP",
+      "stationOrder": [
+        "l20-santa-marina",
+        "lapa",
+        "l20-vila-romana",
+        "l20-cerro-cora",
+        "l20-girassol",
+        "l20-teodoro-sampaio",
+        "fradique-coutinho",
+        "l20-tabapua",
+        "l20-jesuino-cardoso",
+        "l20-helio-pellegrino",
+        "moema",
+        "l20-rubem-berta",
+        "l20-indianopolis",
+        "saude",
+        "l20-abraao-de-morais",
+        "l20-cursino",
+        "l20-jardim-climax",
+        "l20-liviero",
+        "l20-taboao-pauliceia",
+        "l20-rudge-ramos",
+        "l20-afonsina",
+        "l20-principe-de-gales",
+        "l20-portugal",
+        "santo-andre"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-15",
+          "text": "Em elaboração (projeto básico): prevista para ligar a Lapa (SP) a Santo André (ABC), atravessando a cidade."
+        }
+      ],
+      "geoOrder": [
+        "l20-santa-marina",
+        "lapa",
+        "l20-vila-romana",
+        "l20-cerro-cora",
+        "l20-girassol",
+        "l20-teodoro-sampaio",
+        "fradique-coutinho",
+        "l20-tabapua",
+        "l20-jesuino-cardoso",
+        "l20-helio-pellegrino",
+        "moema",
+        "l20-rubem-berta",
+        "l20-indianopolis",
+        "saude",
+        "l20-abraao-de-morais",
+        "l20-cursino",
+        "l20-jardim-climax",
+        "l20-liviero",
+        "l20-taboao-pauliceia",
+        "l20-rudge-ramos",
+        "l20-afonsina",
+        "l20-principe-de-gales",
+        "l20-portugal",
+        "santo-andre"
+      ]
+    },
+    {
+      "id": "22",
+      "number": "22",
+      "name": "Marrom",
+      "fullName": "Linha 22–Marrom",
+      "color": "#7a4a2e",
+      "operator": "metro",
+      "kind": "metro",
+      "status": "elaboracao",
+      "drawn": true,
+      "newsQuery": "Linha 22-Marrom Metrô SP",
+      "stationOrder": [
+        "sumare",
+        "l22-teodoro-sampaio",
+        "faria-lima",
+        "hebraica-reboucas",
+        "l22-vital-brasil",
+        "l22-usp",
+        "l22-rio-pequeno",
+        "l22-jardim-esmeralda",
+        "l22-jardim-ester",
+        "l22-jardim-boa-vista",
+        "l22-victor-civita",
+        "l22-santa-maria",
+        "l22-granja-viana",
+        "l22-mesopotamia",
+        "l22-estrada-de-embu",
+        "l22-parque-alexandra",
+        "l22-sabia",
+        "l22-santo-antonio",
+        "l22-cotia-centro"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-15",
+          "text": "Em elaboração (projeto básico): prevista para conectar Cotia/Taboão da Serra à região oeste da capital."
+        }
+      ],
+      "geoOrder": [
+        "sumare",
+        "l22-teodoro-sampaio",
+        "faria-lima",
+        "hebraica-reboucas",
+        "l22-vital-brasil",
+        "l22-usp",
+        "l22-rio-pequeno",
+        "l22-jardim-esmeralda",
+        "l22-jardim-ester",
+        "l22-jardim-boa-vista",
+        "l22-victor-civita",
+        "l22-santa-maria",
+        "l22-granja-viana",
+        "l22-mesopotamia",
+        "l22-estrada-de-embu",
+        "l22-parque-alexandra",
+        "l22-sabia",
+        "l22-santo-antonio",
+        "l22-cotia-centro"
+      ]
+    },
+    {
+      "id": "16",
+      "number": "16",
+      "name": "Violeta",
+      "fullName": "Linha 16–Violeta",
+      "color": "#7b2d8e",
+      "operator": "metro",
+      "kind": "metro",
+      "status": "elaboracao",
+      "drawn": true,
+      "newsQuery": "Linha 16 Metrô SP",
+      "stationOrder": [
+        "l16-teodoro-sampaio",
+        "oscar-freire",
+        "l16-nove-de-julho",
+        "l16-jardim-paulista",
+        "l16-parque-ibirapuera",
+        "l16-dante-pazzanese",
+        "ana-rosa",
+        "l16-parque-aclimacao",
+        "l16-parque-independencia",
+        "l16-sao-carlos",
+        "l16-paes-de-barros",
+        "l16-vila-bertioga",
+        "l16-alvaro-ramos",
+        "l16-regente-feijo",
+        "l16-analia-franco",
+        "l16-abel-ferreira",
+        "l16-renata",
+        "l16-cipriano-rodrigues",
+        "l16-vila-antonieta",
+        "l16-rio-das-pedras",
+        "l16-jardim-brasilia",
+        "l16-santa-marcelina",
+        "l16-colonia",
+        "l16-fazenda-do-carmo",
+        "l16-cidade-tiradentes"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-15",
+          "text": "Em elaboração (projeto básico). Cor e traçado definitivo ainda não oficializados."
+        }
+      ],
+      "geoOrder": [
+        "l16-teodoro-sampaio",
+        "oscar-freire",
+        "l16-nove-de-julho",
+        "l16-jardim-paulista",
+        "l16-parque-ibirapuera",
+        "l16-dante-pazzanese",
+        "ana-rosa",
+        "l16-parque-aclimacao",
+        "l16-parque-independencia",
+        "l16-sao-carlos",
+        "l16-paes-de-barros",
+        "l16-vila-bertioga",
+        "l16-alvaro-ramos",
+        "l16-regente-feijo",
+        "l16-analia-franco",
+        "l16-abel-ferreira",
+        "l16-renata",
+        "l16-cipriano-rodrigues",
+        "l16-vila-antonieta",
+        "l16-rio-das-pedras",
+        "l16-jardim-brasilia",
+        "l16-santa-marcelina",
+        "l16-colonia",
+        "l16-fazenda-do-carmo",
+        "l16-cidade-tiradentes"
+      ]
+    },
+    {
+      "id": "24",
+      "number": "24",
+      "name": "(em estudo)",
+      "fullName": "Linha 24",
+      "color": "#9aa0a6",
+      "operator": "metro",
+      "kind": "metro",
+      "status": "estudo",
+      "drawn": false,
+      "newsQuery": "Linha 24 Metrô SP",
+      "stationOrder": [],
+      "updates": [
+        {
+          "date": "2026-04-15",
+          "text": "Em estudo funcional (preliminar). Traçado e estações ainda não definidos."
+        }
+      ],
+      "geoOrder": []
+    },
+    {
+      "id": "25",
+      "number": "25",
+      "name": "(em estudo)",
+      "fullName": "Linha 25",
+      "color": "#b0b6bc",
+      "operator": "metro",
+      "kind": "metro",
+      "status": "estudo",
+      "drawn": false,
+      "newsQuery": "Linha 25 Metrô SP",
+      "stationOrder": [],
+      "updates": [
+        {
+          "date": "2026-04-15",
+          "text": "Em estudo funcional (preliminar). Traçado e estações ainda não definidos."
+        }
+      ],
+      "geoOrder": []
+    },
+    {
+      "id": "26",
+      "number": "26",
+      "name": "(em estudo)",
+      "fullName": "Linha 26",
+      "color": "#c2c7cc",
+      "operator": "metro",
+      "kind": "metro",
+      "status": "estudo",
+      "drawn": false,
+      "newsQuery": "Linha 26 Metrô SP",
+      "stationOrder": [],
+      "updates": [
+        {
+          "date": "2026-04-15",
+          "text": "Em estudo preliminar (especulativo). Traçado e estações ainda não definidos."
+        }
+      ],
+      "geoOrder": []
+    },
+    {
+      "id": "21",
+      "number": "21",
+      "name": "Vinho",
+      "fullName": "Linha 21–Vinho",
+      "color": "#6e2639",
+      "operator": "metro",
+      "kind": "metro",
+      "status": "estudo",
+      "drawn": true,
+      "newsQuery": "Linha 21-Vinho Metrô SP",
+      "stationOrder": [
+        "l21-diadema",
+        "l21-taboao-pauliceia",
+        "l21-estrada-das-lagrimas",
+        "l21-sao-caetano-do-sul",
+        "l21-sao-lucas-l21",
+        "l21-cipriano-rodrigues-l21",
+        "l21-aricanduva-parque-do-carmo"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-15",
+          "text": "Novo eixo em estudo (Diadema ↔ Aricanduva), perimetral leste. Estações aproximadas."
+        }
+      ],
+      "geoOrder": [
+        "l21-diadema",
+        "l21-taboao-pauliceia",
+        "l21-estrada-das-lagrimas",
+        "l21-sao-caetano-do-sul",
+        "l21-sao-lucas-l21",
+        "l21-cipriano-rodrigues-l21",
+        "l21-aricanduva-parque-do-carmo"
+      ]
+    },
+    {
+      "id": "23",
+      "number": "23",
+      "name": "Limão",
+      "fullName": "Linha 23–Limão",
+      "color": "#9fc131",
+      "operator": "metro",
+      "kind": "metro",
+      "status": "estudo",
+      "drawn": true,
+      "newsQuery": "Linha 23-Limão Metrô SP",
+      "stationOrder": [
+        "l23-cohab-raposo",
+        "l23-osasco-l23",
+        "l23-presidente-altino-l23",
+        "l23-lapa-l23",
+        "l23-barra-funda-l23",
+        "l23-pari",
+        "l23-tatuape-l23"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-15",
+          "text": "Em estudo (Cohab Raposo ↔ Osasco ↔ Tatuapé). Estações aproximadas."
+        }
+      ],
+      "geoOrder": [
+        "l23-cohab-raposo",
+        "l23-osasco-l23",
+        "l23-presidente-altino-l23",
+        "l23-lapa-l23",
+        "l23-barra-funda-l23",
+        "l23-pari",
+        "l23-tatuape-l23"
+      ]
+    },
+    {
+      "id": "tic-norte",
+      "number": "N",
+      "name": "TIC Norte",
+      "fullName": "TIC Norte (SP–Campinas)",
+      "color": "#1f6f3c",
+      "operator": "outro",
+      "kind": "trem",
+      "status": "construcao",
+      "drawn": true,
+      "intercity": true,
+      "newsQuery": "TIC Norte (SP–Campinas)",
+      "stationOrder": [
+        "palmeiras-barra-funda",
+        "jundiai",
+        "ltic-norte-campinas"
+      ],
+      "geoOrder": [
+        "palmeiras-barra-funda",
+        "jundiai",
+        "ltic-norte-campinas"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-01",
+          "text": "TIC Norte (SP–Campinas) — trem intercidades em planejamento/contratação. Traçado e estações aproximados."
+        }
+      ]
+    },
+    {
+      "id": "tim",
+      "number": "M",
+      "name": "TIM",
+      "fullName": "Trem Intermetropolitano (Jundiaí–Campinas)",
+      "color": "#4a9e6b",
+      "operator": "outro",
+      "kind": "trem",
+      "status": "construcao",
+      "drawn": true,
+      "intercity": true,
+      "newsQuery": "Trem Intermetropolitano (Jundiaí–Campinas)",
+      "stationOrder": [
+        "jundiai",
+        "ltim-louveira",
+        "ltim-vinhedo",
+        "ltim-valinhos",
+        "ltim-campinas"
+      ],
+      "geoOrder": [
+        "jundiai",
+        "ltim-louveira",
+        "ltim-vinhedo",
+        "ltim-valinhos",
+        "ltim-campinas"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-01",
+          "text": "Trem Intermetropolitano (Jundiaí–Campinas) — trem intercidades em planejamento/contratação. Traçado e estações aproximados."
+        }
+      ]
+    },
+    {
+      "id": "tic-oeste",
+      "number": "O",
+      "name": "TIC Oeste",
+      "fullName": "TIC Oeste (SP–Sorocaba)",
+      "color": "#8a5fb0",
+      "operator": "outro",
+      "kind": "trem",
+      "status": "elaboracao",
+      "drawn": true,
+      "intercity": true,
+      "newsQuery": "TIC Oeste (SP–Sorocaba)",
+      "stationOrder": [
+        "palmeiras-barra-funda",
+        "carapicuiba",
+        "amador-bueno",
+        "ltic-oeste-sao-roque",
+        "ltic-oeste-sorocaba"
+      ],
+      "geoOrder": [
+        "palmeiras-barra-funda",
+        "carapicuiba",
+        "amador-bueno",
+        "ltic-oeste-sao-roque",
+        "ltic-oeste-sorocaba"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-01",
+          "text": "TIC Oeste (SP–Sorocaba) — trem intercidades em planejamento/contratação. Traçado e estações aproximados."
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "tucuruvi",
+      "name": "Tucuruvi",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 60
+      },
+      "geo": {
+        "lat": -23.48005,
+        "lng": -46.60328
+      },
+      "labelTier": 1
+    },
+    {
+      "id": "parada-inglesa",
+      "name": "Parada Inglesa",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 98
+      },
+      "geo": {
+        "lat": -23.48745,
+        "lng": -46.60907
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "jardim-sao-paulo",
+      "name": "Jardim São Paulo–Ayrton Senna",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 136
+      },
+      "geo": {
+        "lat": -23.492,
+        "lng": -46.606
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "santana",
+      "name": "Santana",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 174
+      },
+      "geo": {
+        "lat": -23.50305,
+        "lng": -46.6248
+      },
+      "labelTier": 2
+    },
+    {
+      "id": "carandiru",
+      "name": "Carandiru",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 212
+      },
+      "geo": {
+        "lat": -23.50916,
+        "lng": -46.62497
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "portuguesa-tiete",
+      "name": "Portuguesa–Tietê",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 250
+      },
+      "geo": {
+        "lat": -23.51655,
+        "lng": -46.6252
+      },
+      "labelTier": 2
+    },
+    {
+      "id": "armenia",
+      "name": "Armênia",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 288
+      },
+      "geo": {
+        "lat": -23.52547,
+        "lng": -46.62939
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "tiradentes",
+      "name": "Tiradentes",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 326
+      },
+      "geo": {
+        "lat": -23.53091,
+        "lng": -46.63234
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "luz",
+      "name": "Luz",
+      "lineIds": [
+        "1",
+        "10",
+        "11",
+        "4",
+        "7"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 817.2,
+        "y": 364
+      },
+      "geo": {
+        "lat": -23.53624,
+        "lng": -46.63455
+      },
+      "labelTier": 1,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -14,
+        "y": 0
+      }
+    },
+    {
+      "id": "sao-bento",
+      "name": "São Bento",
+      "lineIds": [
+        "1",
+        "19"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 817.2,
+        "y": 402
+      },
+      "geo": {
+        "lat": -23.5441,
+        "lng": -46.63417
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "se",
+      "name": "Sé",
+      "lineIds": [
+        "1",
+        "3"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 817.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.55045,
+        "lng": -46.63288
+      },
+      "labelTier": 1,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -14,
+        "y": 6
+      }
+    },
+    {
+      "id": "liberdade",
+      "name": "Liberdade",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 478
+      },
+      "geo": {
+        "lat": -23.5585,
+        "lng": -46.6345
+      },
+      "labelTier": 2
+    },
+    {
+      "id": "sao-joaquim",
+      "name": "São Joaquim",
+      "lineIds": [
+        "1",
+        "6"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 817.2,
+        "y": 516
+      },
+      "geo": {
+        "lat": -23.56162,
+        "lng": -46.63863
+      },
+      "labelTier": 2
+    },
+    {
+      "id": "vergueiro",
+      "name": "Vergueiro",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 554
+      },
+      "geo": {
+        "lat": -23.5687,
+        "lng": -46.63993
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "paraiso",
+      "name": "Paraíso",
+      "lineIds": [
+        "1",
+        "2"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 817.2,
+        "y": 592
+      },
+      "geo": {
+        "lat": -23.5753,
+        "lng": -46.64094
+      },
+      "labelTier": 1,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -14,
+        "y": 0
+      }
+    },
+    {
+      "id": "ana-rosa",
+      "name": "Ana Rosa",
+      "lineIds": [
+        "1",
+        "16",
+        "2"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 817.2,
+        "y": 630
+      },
+      "geo": {
+        "lat": -23.58142,
+        "lng": -46.63853
+      },
+      "labelTier": 1,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -14,
+        "y": 0
+      }
+    },
+    {
+      "id": "vila-mariana",
+      "name": "Vila Mariana",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 668
+      },
+      "geo": {
+        "lat": -23.58918,
+        "lng": -46.63469
+      },
+      "labelTier": 2
+    },
+    {
+      "id": "santa-cruz",
+      "name": "Santa Cruz",
+      "lineIds": [
+        "1",
+        "5"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 817.2,
+        "y": 706
+      },
+      "geo": {
+        "lat": -23.59853,
+        "lng": -46.63723
+      },
+      "labelTier": 1
+    },
+    {
+      "id": "praca-da-arvore",
+      "name": "Praça da Árvore",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 744
+      },
+      "geo": {
+        "lat": -23.61044,
+        "lng": -46.63794
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "saude",
+      "name": "Saúde",
+      "lineIds": [
+        "1",
+        "20"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 817.2,
+        "y": 782
+      },
+      "geo": {
+        "lat": -23.61822,
+        "lng": -46.6392
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "sao-judas",
+      "name": "São Judas",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 820
+      },
+      "geo": {
+        "lat": -23.62579,
+        "lng": -46.64093
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "conceicao",
+      "name": "Conceição",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 817.2,
+        "y": 858
+      },
+      "geo": {
+        "lat": -23.63499,
+        "lng": -46.64131
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "jabaquara",
+      "name": "Jabaquara",
+      "lineIds": [
+        "1",
+        "17"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 817.2,
+        "y": 896
+      },
+      "geo": {
+        "lat": -23.64634,
+        "lng": -46.64106
+      },
+      "labelTier": 1,
+      "linePhases": {
+        "17": "estudo"
+      }
+    },
+    {
+      "id": "palmeiras-barra-funda",
+      "name": "Palmeiras–Barra Funda",
+      "lineIds": [
+        "10",
+        "11",
+        "3",
+        "7",
+        "8",
+        "tic-norte",
+        "tic-oeste"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 607.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.52557,
+        "lng": -46.6674
+      },
+      "labelTier": 1,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -16
+      }
+    },
+    {
+      "id": "marechal-deodoro",
+      "name": "Marechal Deodoro",
+      "lineIds": [
+        "3"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 649.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.53391,
+        "lng": -46.65578
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    {
+      "id": "santa-cecilia",
+      "name": "Santa Cecília",
+      "lineIds": [
+        "3"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 691.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.53931,
+        "lng": -46.64894
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    {
+      "id": "republica",
+      "name": "República",
+      "lineIds": [
+        "3",
+        "4"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 733.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.54402,
+        "lng": -46.64264
+      },
+      "labelTier": 1,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -16
+      }
+    },
+    {
+      "id": "anhangabau",
+      "name": "Anhangabaú",
+      "lineIds": [
+        "19",
+        "3"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 775.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.54794,
+        "lng": -46.639
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    {
+      "id": "pedro-ii",
+      "name": "Pedro II",
+      "lineIds": [
+        "3"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 859.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.54967,
+        "lng": -46.62594
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "bras",
+      "name": "Brás",
+      "lineIds": [
+        "10",
+        "11",
+        "12",
+        "3"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 901.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.54777,
+        "lng": -46.61582
+      },
+      "labelTier": 1,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "bresser-mooca",
+      "name": "Bresser–Mooca",
+      "lineIds": [
+        "3"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 943.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.54628,
+        "lng": -46.60707
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    {
+      "id": "belem",
+      "name": "Belém",
+      "lineIds": [
+        "3"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 985.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.54281,
+        "lng": -46.58957
+      },
+      "labelTier": 2,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    {
+      "id": "tatuape",
+      "name": "Tatuapé",
+      "lineIds": [
+        "11",
+        "12",
+        "3"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 1027.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.54041,
+        "lng": -46.57648
+      },
+      "labelTier": 1,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -16
+      }
+    },
+    {
+      "id": "carrao",
+      "name": "Carrão",
+      "lineIds": [
+        "3"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1069.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.53781,
+        "lng": -46.5643
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "penha",
+      "name": "Penha",
+      "lineIds": [
+        "2",
+        "3"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 1111.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.53345,
+        "lng": -46.54253
+      },
+      "labelTier": 2,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    {
+      "id": "vila-matilde",
+      "name": "Vila Matilde",
+      "lineIds": [
+        "3"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1153.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.53183,
+        "lng": -46.53083
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "guilhermina-esperanca",
+      "name": "Guilhermina–Esperança",
+      "lineIds": [
+        "3"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1195.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.52927,
+        "lng": -46.51668
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    {
+      "id": "patriarca",
+      "name": "Patriarca",
+      "lineIds": [
+        "3"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1237.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.536,
+        "lng": -46.511
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "artur-alvim",
+      "name": "Artur Alvim",
+      "lineIds": [
+        "3"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1279.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.5402,
+        "lng": -46.48462
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    {
+      "id": "corinthians-itaquera",
+      "name": "Corinthians–Itaquera",
+      "lineIds": [
+        "11",
+        "3"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 1321.2,
+        "y": 440
+      },
+      "geo": {
+        "lat": -23.54221,
+        "lng": -46.47109
+      },
+      "labelTier": 1,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 24
+      }
+    },
+    {
+      "id": "vila-madalena",
+      "name": "Vila Madalena",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 577.2,
+        "y": 352
+      },
+      "geo": {
+        "lat": -23.54646,
+        "lng": -46.69081
+      },
+      "labelTier": 1,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -14,
+        "y": 0
+      }
+    },
+    {
+      "id": "sumare",
+      "name": "Sumaré",
+      "lineIds": [
+        "2",
+        "22"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 617.2,
+        "y": 392
+      },
+      "geo": {
+        "lat": -23.55099,
+        "lng": -46.67769
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -14,
+        "y": 0
+      }
+    },
+    {
+      "id": "clinicas",
+      "name": "Clínicas",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 657.2,
+        "y": 432
+      },
+      "geo": {
+        "lat": -23.55402,
+        "lng": -46.67094
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -14,
+        "y": 0
+      }
+    },
+    {
+      "id": "consolacao",
+      "name": "Consolação",
+      "lineIds": [
+        "2",
+        "4"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 697.2,
+        "y": 472
+      },
+      "geo": {
+        "lat": -23.55787,
+        "lng": -46.66059
+      },
+      "labelTier": 1,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -14,
+        "y": 0
+      }
+    },
+    {
+      "id": "trianon-masp",
+      "name": "Trianon–Masp",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 737.2,
+        "y": 512
+      },
+      "geo": {
+        "lat": -23.56336,
+        "lng": -46.65427
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -14,
+        "y": 0
+      }
+    },
+    {
+      "id": "brigadeiro",
+      "name": "Brigadeiro",
+      "lineIds": [
+        "19",
+        "2"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 777.2,
+        "y": 552
+      },
+      "geo": {
+        "lat": -23.56868,
+        "lng": -46.64777
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -14,
+        "y": 0
+      }
+    },
+    {
+      "id": "chacara-klabin",
+      "name": "Chácara Klabin",
+      "lineIds": [
+        "2",
+        "5"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 857.2,
+        "y": 670
+      },
+      "geo": {
+        "lat": -23.59295,
+        "lng": -46.63091
+      },
+      "labelTier": 1,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 14,
+        "y": 0
+      }
+    },
+    {
+      "id": "santos-imigrantes",
+      "name": "Santos–Imigrantes",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 897.2,
+        "y": 710
+      },
+      "geo": {
+        "lat": -23.59614,
+        "lng": -46.62034
+      },
+      "labelTier": 3,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 14,
+        "y": 0
+      }
+    },
+    {
+      "id": "alto-do-ipiranga",
+      "name": "Alto do Ipiranga",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 937.2,
+        "y": 750
+      },
+      "geo": {
+        "lat": -23.60229,
+        "lng": -46.6126
+      },
+      "labelTier": 3,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 14,
+        "y": 0
+      }
+    },
+    {
+      "id": "sacoma",
+      "name": "Sacomã",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 977.2,
+        "y": 790
+      },
+      "geo": {
+        "lat": -23.60131,
+        "lng": -46.60257
+      },
+      "labelTier": 3,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 14,
+        "y": 0
+      }
+    },
+    {
+      "id": "tamanduatei",
+      "name": "Tamanduateí",
+      "lineIds": [
+        "10",
+        "2"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 1017.2,
+        "y": 830
+      },
+      "geo": {
+        "lat": -23.59283,
+        "lng": -46.58953
+      },
+      "labelTier": 1,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 14,
+        "y": 0
+      }
+    },
+    {
+      "id": "vila-prudente",
+      "name": "Vila Prudente",
+      "lineIds": [
+        "15",
+        "2"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 1057.2,
+        "y": 870
+      },
+      "geo": {
+        "lat": -23.58444,
+        "lng": -46.58192
+      },
+      "labelTier": 1,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 14,
+        "y": -6
+      }
+    },
+    {
+      "id": "higienopolis-mackenzie",
+      "name": "Higienópolis–Mackenzie",
+      "lineIds": [
+        "4",
+        "6"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 715.2,
+        "y": 456
+      },
+      "geo": {
+        "lat": -23.54894,
+        "lng": -46.6523
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": -2
+      }
+    },
+    {
+      "id": "oscar-freire",
+      "name": "Oscar Freire",
+      "lineIds": [
+        "16",
+        "4"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 657.2,
+        "y": 512
+      },
+      "geo": {
+        "lat": -23.56068,
+        "lng": -46.67196
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "fradique-coutinho",
+      "name": "Fradique Coutinho",
+      "lineIds": [
+        "20",
+        "4"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 617.2,
+        "y": 552
+      },
+      "geo": {
+        "lat": -23.56622,
+        "lng": -46.68419
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "faria-lima",
+      "name": "Faria Lima",
+      "lineIds": [
+        "22",
+        "4"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 577.2,
+        "y": 592
+      },
+      "geo": {
+        "lat": -23.5672,
+        "lng": -46.69402
+      },
+      "labelTier": 2,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "pinheiros",
+      "name": "Pinheiros",
+      "lineIds": [
+        "4",
+        "9"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 537.2,
+        "y": 632
+      },
+      "geo": {
+        "lat": -23.56738,
+        "lng": -46.7028
+      },
+      "labelTier": 1,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -12,
+        "y": 0
+      }
+    },
+    {
+      "id": "butanta",
+      "name": "Butantã",
+      "lineIds": [
+        "4"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 497.2,
+        "y": 672
+      },
+      "geo": {
+        "lat": -23.57182,
+        "lng": -46.70809
+      },
+      "labelTier": 2,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "sao-paulo-morumbi",
+      "name": "São Paulo–Morumbi",
+      "lineIds": [
+        "17",
+        "4"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 457.2,
+        "y": 712
+      },
+      "geo": {
+        "lat": -23.58622,
+        "lng": -46.72381
+      },
+      "labelTier": 2,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      },
+      "linePhases": {
+        "17": "estudo"
+      }
+    },
+    {
+      "id": "vila-sonia",
+      "name": "Vila Sônia",
+      "lineIds": [
+        "4"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 417.2,
+        "y": 752
+      },
+      "geo": {
+        "lat": -23.598,
+        "lng": -46.733
+      },
+      "labelTier": 1,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -12,
+        "y": 0
+      }
+    },
+    {
+      "id": "capao-redondo",
+      "name": "Capão Redondo",
+      "lineIds": [
+        "5"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 437.2,
+        "y": 1080
+      },
+      "geo": {
+        "lat": -23.65886,
+        "lng": -46.76775
+      },
+      "labelTier": 1,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "campo-limpo",
+      "name": "Campo Limpo",
+      "lineIds": [
+        "5"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 477.2,
+        "y": 1080
+      },
+      "geo": {
+        "lat": -23.64888,
+        "lng": -46.75873
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "vila-das-belezas",
+      "name": "Vila das Belezas",
+      "lineIds": [
+        "5"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 517.2,
+        "y": 1080
+      },
+      "geo": {
+        "lat": -23.64028,
+        "lng": -46.74577
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "giovanni-gronchi",
+      "name": "Giovanni Gronchi",
+      "lineIds": [
+        "5"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 557.2,
+        "y": 1080
+      },
+      "geo": {
+        "lat": -23.64404,
+        "lng": -46.73373
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "santo-amaro",
+      "name": "Santo Amaro",
+      "lineIds": [
+        "5",
+        "9"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 597.2,
+        "y": 1080
+      },
+      "geo": {
+        "lat": -23.65673,
+        "lng": -46.71869
+      },
+      "labelTier": 1,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "largo-treze",
+      "name": "Largo Treze",
+      "lineIds": [
+        "5"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 617.2,
+        "y": 1046
+      },
+      "geo": {
+        "lat": -23.65447,
+        "lng": -46.71012
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "adolfo-pinheiro",
+      "name": "Adolfo Pinheiro",
+      "lineIds": [
+        "5"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 637.2,
+        "y": 1012
+      },
+      "geo": {
+        "lat": -23.65008,
+        "lng": -46.70419
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "alto-da-boa-vista",
+      "name": "Alto da Boa Vista",
+      "lineIds": [
+        "5"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 657.2,
+        "y": 978
+      },
+      "geo": {
+        "lat": -23.64129,
+        "lng": -46.69917
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "borba-gato",
+      "name": "Borba Gato",
+      "lineIds": [
+        "5"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 677.2,
+        "y": 944
+      },
+      "geo": {
+        "lat": -23.63356,
+        "lng": -46.69287
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "brooklin",
+      "name": "Brooklin",
+      "lineIds": [
+        "5"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 697.2,
+        "y": 910
+      },
+      "geo": {
+        "lat": -23.62664,
+        "lng": -46.68794
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "campo-belo",
+      "name": "Campo Belo",
+      "lineIds": [
+        "17",
+        "19",
+        "5"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 717.2,
+        "y": 876
+      },
+      "geo": {
+        "lat": -23.61875,
+        "lng": -46.68225
+      },
+      "labelTier": 2,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      },
+      "linePhases": {
+        "17": "operando"
+      }
+    },
+    {
+      "id": "eucaliptos",
+      "name": "Eucaliptos",
+      "lineIds": [
+        "5"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 737.2,
+        "y": 842
+      },
+      "geo": {
+        "lat": -23.60976,
+        "lng": -46.66851
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "moema",
+      "name": "Moema",
+      "lineIds": [
+        "20",
+        "5"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 757.2,
+        "y": 808
+      },
+      "geo": {
+        "lat": -23.60386,
+        "lng": -46.66218
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "aacd-servidor",
+      "name": "AACD–Servidor",
+      "lineIds": [
+        "5"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 777.2,
+        "y": 774
+      },
+      "geo": {
+        "lat": -23.59785,
+        "lng": -46.65231
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "hospital-sao-paulo",
+      "name": "Hospital São Paulo",
+      "lineIds": [
+        "5"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 797.2,
+        "y": 740
+      },
+      "geo": {
+        "lat": -23.59821,
+        "lng": -46.64557
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "oratorio",
+      "name": "Oratório",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1097.2,
+        "y": 882
+      },
+      "geo": {
+        "lat": -23.587,
+        "lng": -46.571
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 20
+      }
+    },
+    {
+      "id": "sao-lucas",
+      "name": "São Lucas",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1137.2,
+        "y": 894
+      },
+      "geo": {
+        "lat": -23.59,
+        "lng": -46.561
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 20
+      }
+    },
+    {
+      "id": "camilo-haddad",
+      "name": "Camilo Haddad",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1177.2,
+        "y": 906
+      },
+      "geo": {
+        "lat": -23.593,
+        "lng": -46.556
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 20
+      }
+    },
+    {
+      "id": "vila-tolstoi",
+      "name": "Vila Tolstói",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1217.2,
+        "y": 918
+      },
+      "geo": {
+        "lat": -23.595,
+        "lng": -46.55
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 20
+      }
+    },
+    {
+      "id": "vila-uniao",
+      "name": "Vila União",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1257.2,
+        "y": 930
+      },
+      "geo": {
+        "lat": -23.598,
+        "lng": -46.544
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 20
+      }
+    },
+    {
+      "id": "jardim-planalto",
+      "name": "Jardim Planalto",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1297.2,
+        "y": 930
+      },
+      "geo": {
+        "lat": -23.6,
+        "lng": -46.538
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 20
+      }
+    },
+    {
+      "id": "sapopemba",
+      "name": "Sapopemba",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1337.2,
+        "y": 930
+      },
+      "geo": {
+        "lat": -23.603,
+        "lng": -46.532
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 20
+      }
+    },
+    {
+      "id": "fazenda-da-juta",
+      "name": "Fazenda da Juta",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1377.2,
+        "y": 930
+      },
+      "geo": {
+        "lat": -23.605,
+        "lng": -46.526
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 20
+      }
+    },
+    {
+      "id": "sao-mateus",
+      "name": "São Mateus",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1417.2,
+        "y": 930
+      },
+      "geo": {
+        "lat": -23.608,
+        "lng": -46.518
+      },
+      "labelTier": 2,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 20
+      }
+    },
+    {
+      "id": "jardim-colonial",
+      "name": "Jardim Colonial",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1457.2,
+        "y": 930
+      },
+      "geo": {
+        "lat": -23.612,
+        "lng": -46.51
+      },
+      "labelTier": 1,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 20
+      }
+    },
+    {
+      "id": "lapa",
+      "name": "Lapa",
+      "lineIds": [
+        "20",
+        "7",
+        "8"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 567.2,
+        "y": 380
+      },
+      "geo": {
+        "lat": -23.51962,
+        "lng": -46.69999
+      },
+      "labelTier": 2,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "pirituba",
+      "name": "Pirituba",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 532.2,
+        "y": 340
+      },
+      "geo": {
+        "lat": -23.48833,
+        "lng": -46.72642
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "perus",
+      "name": "Perus",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 477.2,
+        "y": 275
+      },
+      "geo": {
+        "lat": -23.40524,
+        "lng": -46.75344
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "franco-da-rocha",
+      "name": "Franco da Rocha",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 439.2,
+        "y": 218
+      },
+      "geo": {
+        "lat": -23.33051,
+        "lng": -46.7267
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "francisco-morato",
+      "name": "Francisco Morato",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 423.2,
+        "y": 192
+      },
+      "geo": {
+        "lat": -23.28206,
+        "lng": -46.74239
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "campo-limpo-paulista",
+      "name": "Campo Limpo Paulista",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 397.2,
+        "y": 146
+      },
+      "geo": {
+        "lat": -23.20672,
+        "lng": -46.78535
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "jundiai",
+      "name": "Jundiaí",
+      "lineIds": [
+        "7",
+        "tic-norte",
+        "tim"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 379.2,
+        "y": 110
+      },
+      "geo": {
+        "lat": -23.19475,
+        "lng": -46.87246
+      },
+      "labelTier": 1,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "osasco",
+      "name": "Osasco",
+      "lineIds": [
+        "8",
+        "9"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 482.2,
+        "y": 470
+      },
+      "geo": {
+        "lat": -23.52776,
+        "lng": -46.77587
+      },
+      "labelTier": 1,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "carapicuiba",
+      "name": "Carapicuíba",
+      "lineIds": [
+        "8",
+        "tic-oeste"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 437.2,
+        "y": 510
+      },
+      "geo": {
+        "lat": -23.51798,
+        "lng": -46.83593
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "barueri",
+      "name": "Barueri",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 407.2,
+        "y": 540
+      },
+      "geo": {
+        "lat": -23.51263,
+        "lng": -46.87594
+      },
+      "labelTier": 2,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "jandira",
+      "name": "Jandira",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 382.2,
+        "y": 565
+      },
+      "geo": {
+        "lat": -23.52753,
+        "lng": -46.90237
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "itapevi",
+      "name": "Itapevi",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 362.2,
+        "y": 585
+      },
+      "geo": {
+        "lat": -23.54556,
+        "lng": -46.93525
+      },
+      "labelTier": 2,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "amador-bueno",
+      "name": "Amador Bueno",
+      "lineIds": [
+        "8",
+        "tic-oeste"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 345.2,
+        "y": 605
+      },
+      "geo": {
+        "lat": -23.523,
+        "lng": -46.976
+      },
+      "labelTier": 1,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "presidente-altino",
+      "name": "Presidente Altino",
+      "lineIds": [
+        "8",
+        "9"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 502.2,
+        "y": 520
+      },
+      "geo": {
+        "lat": -23.53127,
+        "lng": -46.76175
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "cidade-universitaria",
+      "name": "Cidade Universitária",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 522.2,
+        "y": 578
+      },
+      "geo": {
+        "lat": -23.55764,
+        "lng": -46.71192
+      },
+      "labelTier": 3,
+      "labelAnchor": "end",
+      "labelOffset": {
+        "x": -10,
+        "y": 0
+      }
+    },
+    {
+      "id": "hebraica-reboucas",
+      "name": "Hebraica–Rebouças",
+      "lineIds": [
+        "22",
+        "9"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 557.2,
+        "y": 685
+      },
+      "geo": {
+        "lat": -23.57406,
+        "lng": -46.6982
+      },
+      "labelTier": 3,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "cidade-jardim",
+      "name": "Cidade Jardim",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 569.2,
+        "y": 735
+      },
+      "geo": {
+        "lat": -23.58523,
+        "lng": -46.69124
+      },
+      "labelTier": 3,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "vila-olimpia",
+      "name": "Vila Olímpia",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 580.2,
+        "y": 795
+      },
+      "geo": {
+        "lat": -23.5938,
+        "lng": -46.69283
+      },
+      "labelTier": 2,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "berrini",
+      "name": "Berrini",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 588.2,
+        "y": 855
+      },
+      "geo": {
+        "lat": -23.60511,
+        "lng": -46.69699
+      },
+      "labelTier": 2,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "granja-julieta",
+      "name": "Granja Julieta",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 595.2,
+        "y": 978
+      },
+      "geo": {
+        "lat": -23.627222222222223,
+        "lng": -46.711666666666666
+      },
+      "labelTier": 3,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "joao-dias",
+      "name": "João Dias",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 597.2,
+        "y": 1028
+      },
+      "geo": {
+        "lat": -23.64042,
+        "lng": -46.72398
+      },
+      "labelTier": 3,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "socorro",
+      "name": "Socorro",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 617.2,
+        "y": 1128
+      },
+      "geo": {
+        "lat": -23.66352,
+        "lng": -46.7109
+      },
+      "labelTier": 3,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "jurubatuba",
+      "name": "Jurubatuba",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 632.2,
+        "y": 1170
+      },
+      "geo": {
+        "lat": -23.67797,
+        "lng": -46.70178
+      },
+      "labelTier": 2,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "grajau",
+      "name": "Grajaú",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 647.2,
+        "y": 1215
+      },
+      "geo": {
+        "lat": -23.73621,
+        "lng": -46.69693
+      },
+      "labelTier": 1,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "juventus-mooca",
+      "name": "Juventus–Mooca",
+      "lineIds": [
+        "10"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 942.2,
+        "y": 520
+      },
+      "geo": {
+        "lat": -23.55795,
+        "lng": -46.60834
+      },
+      "labelTier": 3,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "ipiranga",
+      "name": "Ipiranga",
+      "lineIds": [
+        "10",
+        "15"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 982.2,
+        "y": 630
+      },
+      "geo": {
+        "lat": -23.582,
+        "lng": -46.5969
+      },
+      "labelTier": 2,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "sao-caetano",
+      "name": "São Caetano–Walter Braido",
+      "lineIds": [
+        "10"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1077.2,
+        "y": 920
+      },
+      "geo": {
+        "lat": -23.623,
+        "lng": -46.556
+      },
+      "labelTier": 2,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "santo-andre",
+      "name": "Santo André",
+      "lineIds": [
+        "10",
+        "20"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 1137.2,
+        "y": 1000
+      },
+      "geo": {
+        "lat": -23.654,
+        "lng": -46.532
+      },
+      "labelTier": 1,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "maua",
+      "name": "Mauá",
+      "lineIds": [
+        "10"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1197.2,
+        "y": 1070
+      },
+      "geo": {
+        "lat": -23.66823,
+        "lng": -46.46153
+      },
+      "labelTier": 2,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "ribeirao-pires",
+      "name": "Ribeirão Pires",
+      "lineIds": [
+        "10"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1257.2,
+        "y": 1130
+      },
+      "geo": {
+        "lat": -23.71364,
+        "lng": -46.41486
+      },
+      "labelTier": 3,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "rio-grande-da-serra",
+      "name": "Rio Grande da Serra",
+      "lineIds": [
+        "10"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1317.2,
+        "y": 1180
+      },
+      "geo": {
+        "lat": -23.74343,
+        "lng": -46.39173
+      },
+      "labelTier": 1,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "guaianases",
+      "name": "Guaianases",
+      "lineIds": [
+        "11"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1377.2,
+        "y": 475
+      },
+      "geo": {
+        "lat": -23.54244,
+        "lng": -46.41552
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "ferraz-de-vasconcelos",
+      "name": "Ferraz de Vasconcelos",
+      "lineIds": [
+        "11"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1427.2,
+        "y": 490
+      },
+      "geo": {
+        "lat": -23.54107,
+        "lng": -46.3686
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "poa",
+      "name": "Poá",
+      "lineIds": [
+        "11"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1467.2,
+        "y": 505
+      },
+      "geo": {
+        "lat": -23.52567,
+        "lng": -46.34399
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "suzano",
+      "name": "Suzano",
+      "lineIds": [
+        "11"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1512.2,
+        "y": 520
+      },
+      "geo": {
+        "lat": -23.53399,
+        "lng": -46.30857
+      },
+      "labelTier": 2,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "mogi-das-cruzes",
+      "name": "Mogi das Cruzes",
+      "lineIds": [
+        "11"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1567.2,
+        "y": 538
+      },
+      "geo": {
+        "lat": -23.52185,
+        "lng": -46.19859
+      },
+      "labelTier": 1,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "estudantes",
+      "name": "Estudantes",
+      "lineIds": [
+        "11"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1617.2,
+        "y": 552
+      },
+      "geo": {
+        "lat": -23.51583,
+        "lng": -46.18518
+      },
+      "labelTier": 1,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": 22
+      }
+    },
+    {
+      "id": "engenheiro-goulart",
+      "name": "Engenheiro Goulart",
+      "lineIds": [
+        "12",
+        "13"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 1087.2,
+        "y": 380
+      },
+      "geo": {
+        "lat": -23.49768,
+        "lng": -46.51917
+      },
+      "labelTier": 1,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -16
+      }
+    },
+    {
+      "id": "sao-miguel-paulista",
+      "name": "São Miguel Paulista",
+      "lineIds": [
+        "12"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1167.2,
+        "y": 355
+      },
+      "geo": {
+        "lat": -23.49058,
+        "lng": -46.44297
+      },
+      "labelTier": 2,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    {
+      "id": "itaim-paulista",
+      "name": "Itaim Paulista",
+      "lineIds": [
+        "12"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1247.2,
+        "y": 335
+      },
+      "geo": {
+        "lat": -23.49394,
+        "lng": -46.40217
+      },
+      "labelTier": 3,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    {
+      "id": "itaquaquecetuba",
+      "name": "Itaquaquecetuba",
+      "lineIds": [
+        "12"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1327.2,
+        "y": 320
+      },
+      "geo": {
+        "lat": -23.48656,
+        "lng": -46.34722
+      },
+      "labelTier": 2,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    {
+      "id": "calmon-viana",
+      "name": "Calmon Viana",
+      "lineIds": [
+        "11",
+        "12"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 1402.2,
+        "y": 308
+      },
+      "geo": {
+        "lat": -23.52543,
+        "lng": -46.33258
+      },
+      "labelTier": 1,
+      "labelAnchor": "middle",
+      "labelOffset": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    {
+      "id": "guarulhos-cecap",
+      "name": "Guarulhos–CECAP",
+      "lineIds": [
+        "13"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1127.2,
+        "y": 320
+      },
+      "geo": {
+        "lat": -23.44676,
+        "lng": -46.49407
+      },
+      "labelTier": 3,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "aeroporto-guarulhos",
+      "name": "Aeroporto–Guarulhos",
+      "lineIds": [
+        "13"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1167.2,
+        "y": 265
+      },
+      "geo": {
+        "lat": -23.43268,
+        "lng": -46.49371
+      },
+      "labelTier": 1,
+      "labelAnchor": "start",
+      "labelOffset": {
+        "x": 12,
+        "y": 0
+      }
+    },
+    {
+      "id": "guapituba",
+      "name": "Guapituba",
+      "lineIds": [
+        "10"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.69143,
+        "lng": -46.44918
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "capuava",
+      "name": "Capuava",
+      "lineIds": [
+        "10"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.65849,
+        "lng": -46.49061
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "prefeito-celso-daniel-santo-andre",
+      "name": "Prefeito Celso Daniel - Santo André",
+      "lineIds": [
+        "10"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.65211,
+        "lng": -46.5282
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "prefeito-saladino",
+      "name": "Prefeito Saladino",
+      "lineIds": [
+        "10"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.6384,
+        "lng": -46.53675
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "utinga",
+      "name": "Utinga",
+      "lineIds": [
+        "10"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.62623,
+        "lng": -46.54411
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "sao-caetano-do-sul",
+      "name": "São Caetano do Sul",
+      "lineIds": [
+        "10"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.61008,
+        "lng": -46.57007
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "braz-cubas",
+      "name": "Braz Cubas",
+      "lineIds": [
+        "11"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.53669,
+        "lng": -46.2265
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "jundiapeba",
+      "name": "Jundiapeba",
+      "lineIds": [
+        "11"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.5426,
+        "lng": -46.25909
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "antonio-gianetti-neto",
+      "name": "Antonio Gianetti Neto",
+      "lineIds": [
+        "11"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.5546,
+        "lng": -46.38438
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "jose-bonifacio",
+      "name": "José Bonifácio",
+      "lineIds": [
+        "11"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.5393,
+        "lng": -46.43222
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "dom-bosco",
+      "name": "Dom Bosco",
+      "lineIds": [
+        "11"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.54177,
+        "lng": -46.44882
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "usp-leste",
+      "name": "USP Leste",
+      "lineIds": [
+        "12"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.48543,
+        "lng": -46.49978
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "comendador-ermelino",
+      "name": "Comendador Ermelino",
+      "lineIds": [
+        "12"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.48497,
+        "lng": -46.48172
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "jardim-helena-vila-mara",
+      "name": "Jardim Helena - Vila Mara",
+      "lineIds": [
+        "12"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.49263,
+        "lng": -46.42165
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "jardim-romano",
+      "name": "Jardim Romano",
+      "lineIds": [
+        "12"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.48475,
+        "lng": -46.38532
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "engenheiro-manoel-feio",
+      "name": "Engenheiro Manoel Feio",
+      "lineIds": [
+        "12"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.47894,
+        "lng": -46.36661
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "aracare",
+      "name": "Aracaré",
+      "lineIds": [
+        "12"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.50049,
+        "lng": -46.33909
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "jardim-sao-paulo-ayrton-senna",
+      "name": "Jardim São Paulo - Ayrton Senna",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.49236,
+        "lng": -46.61717
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "japao-liberdade",
+      "name": "Japão - Liberdade",
+      "lineIds": [
+        "1"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.55496,
+        "lng": -46.63576
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "patriarca-vila-re",
+      "name": "Patriarca • Vila Ré",
+      "lineIds": [
+        "3"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.53106,
+        "lng": -46.50148
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "paulista-pernambucanas",
+      "name": "Paulista - Pernambucanas",
+      "lineIds": [
+        "4"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.55522,
+        "lng": -46.66231
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "vila-sonia-professora-elizabeth-tenreiro",
+      "name": "Vila Sônia - Professora Elizabeth Tenreiro",
+      "lineIds": [
+        "4"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.59342,
+        "lng": -46.73482
+      },
+      "labelTier": 1
+    },
+    {
+      "id": "varzea-paulista",
+      "name": "Várzea Paulista",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.20888,
+        "lng": -46.8292
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "botujuru",
+      "name": "Botujuru",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.23592,
+        "lng": -46.76754
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "baltazar-fidelis",
+      "name": "Baltazar Fidélis",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.31065,
+        "lng": -46.72253
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "caieiras",
+      "name": "Caieiras",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.36661,
+        "lng": -46.75214
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "vila-aurora",
+      "name": "Vila Aurora",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.43799,
+        "lng": -46.74719
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "jaragua",
+      "name": "Jaraguá",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.45544,
+        "lng": -46.73853
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "vila-clarice",
+      "name": "Vila Clarice",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.4699,
+        "lng": -46.74424
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "piqueri",
+      "name": "Piqueri",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.50242,
+        "lng": -46.71492
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "lapa-linha-7",
+      "name": "Lapa (Linha 7)",
+      "lineIds": [
+        "7"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.51754,
+        "lng": -46.70405
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "agua-branca",
+      "name": "Água Branca",
+      "lineIds": [
+        "6",
+        "7"
+      ],
+      "interchange": true,
+      "geo": {
+        "lat": -23.52131,
+        "lng": -46.6883
+      },
+      "labelTier": 1,
+      "schematic": {
+        "x": 652.4,
+        "y": 380.9
+      }
+    },
+    {
+      "id": "julio-prestes",
+      "name": "Júlio Prestes",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.53306,
+        "lng": -46.6405
+      },
+      "labelTier": 1
+    },
+    {
+      "id": "domingos-de-moraes",
+      "name": "Domingos de Moraes",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.51872,
+        "lng": -46.72147
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "imperatriz-leopoldina",
+      "name": "Imperatriz Leopoldina",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.52425,
+        "lng": -46.73835
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "comandante-sampaio",
+      "name": "Comandante Sampaio",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.52545,
+        "lng": -46.79723
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "quitauna",
+      "name": "Quitaúna",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.52265,
+        "lng": -46.80707
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "general-miguel-costa",
+      "name": "General Miguel Costa",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.52337,
+        "lng": -46.81581
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "santa-terezinha",
+      "name": "Santa Terezinha",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.51656,
+        "lng": -46.84802
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "antonio-joao",
+      "name": "Antônio João",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.51631,
+        "lng": -46.85976
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "jardim-belval",
+      "name": "Jardim Belval",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.51479,
+        "lng": -46.88949
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "jardim-silveira",
+      "name": "Jardim Silveira",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.52345,
+        "lng": -46.89359
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "sagrado-coracao",
+      "name": "Sagrado Coração",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.52909,
+        "lng": -46.91726
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "engenheiro-cardoso",
+      "name": "Engenheiro Cardoso",
+      "lineIds": [
+        "8"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.53519,
+        "lng": -46.92862
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "ceasa",
+      "name": "Ceasa",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.53819,
+        "lng": -46.74181
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "villa-lobos-jaguare",
+      "name": "Villa Lobos - Jaguaré",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.54646,
+        "lng": -46.73239
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "autodromo",
+      "name": "Autódromo",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.70601,
+        "lng": -46.68839
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "primavera-interlagos",
+      "name": "Primavera-Interlagos",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.72347,
+        "lng": -46.6918
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "mendes-vila-natal",
+      "name": "Mendes-Vila Natal",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.75422,
+        "lng": -46.7093
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "varginha",
+      "name": "Varginha",
+      "lineIds": [
+        "9"
+      ],
+      "interchange": false,
+      "geo": {
+        "lat": -23.77019,
+        "lng": -46.71202
+      },
+      "labelTier": 1
+    },
+    {
+      "id": "l6-brasilandia",
+      "name": "Brasilândia",
+      "lineIds": [
+        "6"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 614.9,
+        "y": 205.1
+      },
+      "geo": {
+        "lat": -23.46,
+        "lng": -46.69
+      },
+      "labelTier": 1,
+      "phase": "construcao",
+      "eta": "2026–2027"
+    },
+    {
+      "id": "l6-maristela",
+      "name": "Maristela",
+      "lineIds": [
+        "6"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 621.1,
+        "y": 233.9
+      },
+      "geo": {
+        "lat": -23.47,
+        "lng": -46.688
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2026–2027"
+    },
+    {
+      "id": "l6-itaberaba",
+      "name": "Itaberaba",
+      "lineIds": [
+        "6"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 617.9,
+        "y": 257.9
+      },
+      "geo": {
+        "lat": -23.478,
+        "lng": -46.69
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2026–2027"
+    },
+    {
+      "id": "l6-joao-paulo-i",
+      "name": "João Paulo I",
+      "lineIds": [
+        "6"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 626.4,
+        "y": 286.4
+      },
+      "geo": {
+        "lat": -23.488,
+        "lng": -46.687
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "l6-freguesia-do-o",
+      "name": "Freguesia do Ó",
+      "lineIds": [
+        "6"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 621.3,
+        "y": 316.5
+      },
+      "geo": {
+        "lat": -23.498,
+        "lng": -46.69
+      },
+      "labelTier": 2
+    },
+    {
+      "id": "l6-santa-marina",
+      "name": "Santa Marina",
+      "lineIds": [
+        "6"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 642.3,
+        "y": 364.3
+      },
+      "geo": {
+        "lat": -23.515,
+        "lng": -46.682
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "l6-sesc-pompeia",
+      "name": "SESC-Pompeia",
+      "lineIds": [
+        "6"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 662.4,
+        "y": 397.4
+      },
+      "geo": {
+        "lat": -23.527,
+        "lng": -46.674
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "l6-perdizes",
+      "name": "Perdizes",
+      "lineIds": [
+        "6"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 668.3,
+        "y": 420.3
+      },
+      "geo": {
+        "lat": -23.535,
+        "lng": -46.672
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "l6-puc-cardoso-de-almeida",
+      "name": "PUC-Cardoso de Almeida",
+      "lineIds": [
+        "6"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 680.9,
+        "y": 442.4
+      },
+      "geo": {
+        "lat": -23.543,
+        "lng": -46.667
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2026–2027"
+    },
+    {
+      "id": "l6-faap-pacaembu",
+      "name": "FAAP-Pacaembu",
+      "lineIds": [
+        "6"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 692.9,
+        "y": 452.9
+      },
+      "geo": {
+        "lat": -23.547,
+        "lng": -46.662
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2026–2027"
+    },
+    {
+      "id": "l6-14-bis-saracura",
+      "name": "14 Bis-Saracura",
+      "lineIds": [
+        "6"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 770.6,
+        "y": 488.6
+      },
+      "geo": {
+        "lat": -23.557,
+        "lng": -46.645
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2026–2027"
+    },
+    {
+      "id": "l6-bela-vista",
+      "name": "Bela Vista",
+      "lineIds": [
+        "6"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 800.7,
+        "y": 506.3
+      },
+      "geo": {
+        "lat": -23.562,
+        "lng": -46.642
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2026–2027"
+    },
+    {
+      "id": "l15-boa-esperanca",
+      "name": "Boa Esperança",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1568.4,
+        "y": 881.7
+      },
+      "geo": {
+        "lat": -23.6,
+        "lng": -46.46
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2027"
+    },
+    {
+      "id": "l15-jacu-pessego",
+      "name": "Jacu-Pêssego",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1580.6,
+        "y": 895.1
+      },
+      "geo": {
+        "lat": -23.605,
+        "lng": -46.455
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2027"
+    },
+    {
+      "id": "l15-jardim-marilia",
+      "name": "Jardim Marília",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1612.8,
+        "y": 861.8
+      },
+      "geo": {
+        "lat": -23.595,
+        "lng": -46.44
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l15-jardim-pedra-branca",
+      "name": "Jardim Pedra Branca",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1633.8,
+        "y": 829.9
+      },
+      "geo": {
+        "lat": -23.585,
+        "lng": -46.43
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l15-cidade-tiradentes-l15",
+      "name": "Cidade Tiradentes (L15)",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1655.6,
+        "y": 812.6
+      },
+      "geo": {
+        "lat": -23.58,
+        "lng": -46.42
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l15-hospital-cidade-tiradentes",
+      "name": "Hospital Cidade Tiradentes",
+      "lineIds": [
+        "15"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1677.4,
+        "y": 795.4
+      },
+      "geo": {
+        "lat": -23.575,
+        "lng": -46.41
+      },
+      "labelTier": 1,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-teodoro-sampaio",
+      "name": "Teodoro Sampaio",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 619.9,
+        "y": 499.5
+      },
+      "geo": {
+        "lat": -23.555,
+        "lng": -46.688
+      },
+      "labelTier": 1,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-nove-de-julho",
+      "name": "Nove de Julho",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 689.2,
+        "y": 535.6
+      },
+      "geo": {
+        "lat": -23.567,
+        "lng": -46.66
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-jardim-paulista",
+      "name": "Jardim Paulista",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 711.7,
+        "y": 552.2
+      },
+      "geo": {
+        "lat": -23.572,
+        "lng": -46.652
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-parque-ibirapuera",
+      "name": "Parque Ibirapuera",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 745.3,
+        "y": 577
+      },
+      "geo": {
+        "lat": -23.585,
+        "lng": -46.655
+      },
+      "labelTier": 2,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-dante-pazzanese",
+      "name": "Dante Pazzanese",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 779.7,
+        "y": 602.3
+      },
+      "geo": {
+        "lat": -23.595,
+        "lng": -46.645
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-parque-aclimacao",
+      "name": "Parque Aclimação",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 834.9,
+        "y": 600.2
+      },
+      "geo": {
+        "lat": -23.572,
+        "lng": -46.63
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-parque-independencia",
+      "name": "Parque Independência",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 882.4,
+        "y": 633
+      },
+      "geo": {
+        "lat": -23.585,
+        "lng": -46.61
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-sao-carlos",
+      "name": "São Carlos",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 904.2,
+        "y": 615.8
+      },
+      "geo": {
+        "lat": -23.58,
+        "lng": -46.6
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-paes-de-barros",
+      "name": "Paes de Barros",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 925.2,
+        "y": 583.8
+      },
+      "geo": {
+        "lat": -23.57,
+        "lng": -46.59
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-vila-bertioga",
+      "name": "Vila Bertioga",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 935.8,
+        "y": 570.8
+      },
+      "geo": {
+        "lat": -23.566,
+        "lng": -46.585
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-alvaro-ramos",
+      "name": "Álvaro Ramos",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 950.7,
+        "y": 551.4
+      },
+      "geo": {
+        "lat": -23.56,
+        "lng": -46.578
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-regente-feijo",
+      "name": "Regente Feijó",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 980.1,
+        "y": 548
+      },
+      "geo": {
+        "lat": -23.56,
+        "lng": -46.565
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-analia-franco",
+      "name": "Anália Franco",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 987.9,
+        "y": 564.8
+      },
+      "geo": {
+        "lat": -23.566,
+        "lng": -46.562
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-abel-ferreira",
+      "name": "Abel Ferreira",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1003.9,
+        "y": 565.9
+      },
+      "geo": {
+        "lat": -23.567,
+        "lng": -46.555
+      },
+      "labelTier": 2,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-renata",
+      "name": "Renata",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1018.9,
+        "y": 549.4
+      },
+      "geo": {
+        "lat": -23.562,
+        "lng": -46.548
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-cipriano-rodrigues",
+      "name": "Cipriano Rodrigues",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1036.7,
+        "y": 541.4
+      },
+      "geo": {
+        "lat": -23.56,
+        "lng": -46.54
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-vila-antonieta",
+      "name": "Vila Antonieta",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1059,
+        "y": 532.9
+      },
+      "geo": {
+        "lat": -23.558,
+        "lng": -46.53
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-rio-das-pedras",
+      "name": "Rio das Pedras",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1086.2,
+        "y": 529.8
+      },
+      "geo": {
+        "lat": -23.558,
+        "lng": -46.518
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-jardim-brasilia",
+      "name": "Jardim Brasília",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1115.4,
+        "y": 523.5
+      },
+      "geo": {
+        "lat": -23.557,
+        "lng": -46.505
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-santa-marcelina",
+      "name": "Santa Marcelina",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1149.1,
+        "y": 513.7
+      },
+      "geo": {
+        "lat": -23.555,
+        "lng": -46.49
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-colonia",
+      "name": "Colônia",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1183.9,
+        "y": 524.4
+      },
+      "geo": {
+        "lat": -23.56,
+        "lng": -46.475
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-fazenda-do-carmo",
+      "name": "Fazenda do Carmo",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1207.3,
+        "y": 536.4
+      },
+      "geo": {
+        "lat": -23.565,
+        "lng": -46.465
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l16-cidade-tiradentes",
+      "name": "Cidade Tiradentes",
+      "lineIds": [
+        "16"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1231.7,
+        "y": 563.1
+      },
+      "geo": {
+        "lat": -23.575,
+        "lng": -46.455
+      },
+      "labelTier": 1,
+      "phase": "estudo"
+    },
+    {
+      "id": "l17-estadio-morumbi",
+      "name": "Estádio Morumbi",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 484.1,
+        "y": 752.9
+      },
+      "geo": {
+        "lat": -23.595,
+        "lng": -46.715
+      },
+      "labelTier": 3,
+      "phase": "estudo",
+      "linePhases": {
+        "17": "estudo"
+      }
+    },
+    {
+      "id": "l17-americo-maurano",
+      "name": "Américo Maurano",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 511,
+        "y": 793.8
+      },
+      "geo": {
+        "lat": -23.602,
+        "lng": -46.722
+      },
+      "labelTier": 3,
+      "phase": "estudo",
+      "linePhases": {
+        "17": "estudo"
+      }
+    },
+    {
+      "id": "l17-paraisopolis",
+      "name": "Paraisópolis",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 537.9,
+        "y": 834.7
+      },
+      "geo": {
+        "lat": -23.608,
+        "lng": -46.725
+      },
+      "labelTier": 3,
+      "phase": "estudo",
+      "linePhases": {
+        "17": "estudo"
+      }
+    },
+    {
+      "id": "l17-panamby",
+      "name": "Panamby",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 564.8000000000001,
+        "y": 875.6
+      },
+      "geo": {
+        "lat": -23.615,
+        "lng": -46.722
+      },
+      "labelTier": 3,
+      "phase": "estudo",
+      "linePhases": {
+        "17": "estudo"
+      }
+    },
+    {
+      "id": "l17-morumbi",
+      "name": "Morumbi",
+      "lineIds": [
+        "9",
+        "17"
+      ],
+      "interchange": true,
+      "schematic": {
+        "x": 591.7,
+        "y": 916.5
+      },
+      "geo": {
+        "lat": -23.621591666666667,
+        "lng": -46.70166666666667
+      },
+      "labelTier": 1,
+      "phase": "operando",
+      "linePhases": {
+        "17": "operando"
+      }
+    },
+    {
+      "id": "l17-chucri-zaidan",
+      "name": "Chucri Zaidan",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 633.5333333333334,
+        "y": 903
+      },
+      "geo": {
+        "lat": -23.613986111111114,
+        "lng": -46.695277777777775
+      },
+      "labelTier": 3,
+      "phase": "operando",
+      "linePhases": {
+        "17": "operando"
+      }
+    },
+    {
+      "id": "l17-vila-cordeiro",
+      "name": "Vila Cordeiro",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 675.3666666666667,
+        "y": 889.5
+      },
+      "geo": {
+        "lat": -23.615555555555556,
+        "lng": -46.68861111111111
+      },
+      "labelTier": 3,
+      "phase": "operando",
+      "linePhases": {
+        "17": "operando"
+      }
+    },
+    {
+      "id": "l17-vereador-jose-diniz",
+      "name": "Vereador José Diniz",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 762.2,
+        "y": 911
+      },
+      "geo": {
+        "lat": -23.622222222222224,
+        "lng": -46.67861111111111
+      },
+      "labelTier": 3,
+      "phase": "operando",
+      "linePhases": {
+        "17": "operando"
+      }
+    },
+    {
+      "id": "l17-brooklin-paulista",
+      "name": "Brooklin Paulista",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 807.2,
+        "y": 946
+      },
+      "geo": {
+        "lat": -23.629444444444445,
+        "lng": -46.67361111111111
+      },
+      "labelTier": 1,
+      "phase": "operando",
+      "linePhases": {
+        "17": "operando"
+      }
+    },
+    {
+      "id": "l17-aeroporto-de-congonhas",
+      "name": "Aeroporto de Congonhas",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 887.2,
+        "y": 921
+      },
+      "geo": {
+        "lat": -23.626944444444444,
+        "lng": -46.661763888888885
+      },
+      "labelTier": 1,
+      "phase": "operando",
+      "linePhases": {
+        "17": "operando"
+      }
+    },
+    {
+      "id": "l17-washington-luis",
+      "name": "Washington Luís",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 847.2,
+        "y": 1001
+      },
+      "geo": {
+        "lat": -23.634722222222223,
+        "lng": -46.66833333333333
+      },
+      "labelTier": 1,
+      "phase": "operando",
+      "linePhases": {
+        "17": "operando"
+      }
+    },
+    {
+      "id": "l17-vila-paulista",
+      "name": "Vila Paulista",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 841.2,
+        "y": 980
+      },
+      "geo": {
+        "lat": -23.635,
+        "lng": -46.642
+      },
+      "labelTier": 3,
+      "phase": "estudo",
+      "linePhases": {
+        "17": "estudo"
+      }
+    },
+    {
+      "id": "l17-vila-babilonia",
+      "name": "Vila Babilônia",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 835.2,
+        "y": 959
+      },
+      "geo": {
+        "lat": -23.64,
+        "lng": -46.638
+      },
+      "labelTier": 3,
+      "phase": "estudo",
+      "linePhases": {
+        "17": "estudo"
+      }
+    },
+    {
+      "id": "l17-cidade-leonor",
+      "name": "Cidade Leonor",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 829.2,
+        "y": 938
+      },
+      "geo": {
+        "lat": -23.643,
+        "lng": -46.632
+      },
+      "labelTier": 3,
+      "phase": "estudo",
+      "linePhases": {
+        "17": "estudo"
+      }
+    },
+    {
+      "id": "l17-hospital-saboia",
+      "name": "Hospital Sabóia",
+      "lineIds": [
+        "17"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 823.2,
+        "y": 917
+      },
+      "geo": {
+        "lat": -23.646,
+        "lng": -46.628
+      },
+      "labelTier": 3,
+      "phase": "estudo",
+      "linePhases": {
+        "17": "estudo"
+      }
+    },
+    {
+      "id": "l19-jesuino-maciel",
+      "name": "Jesuíno Maciel",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 729.2,
+        "y": 811.4
+      },
+      "geo": {
+        "lat": -23.615,
+        "lng": -46.665
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l19-alvorada",
+      "name": "Alvorada",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 736.5,
+        "y": 771.6
+      },
+      "geo": {
+        "lat": -23.605,
+        "lng": -46.665
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l19-helio-pellegrino",
+      "name": "Hélio Pellegrino",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 740.7,
+        "y": 748.9
+      },
+      "geo": {
+        "lat": -23.6,
+        "lng": -46.668
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l19-itaim-bibi",
+      "name": "Itaim Bibi",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 749.5,
+        "y": 701.6
+      },
+      "geo": {
+        "lat": -23.59,
+        "lng": -46.675
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l19-parque-ibirapuera",
+      "name": "Parque Ibirapuera",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 762.7,
+        "y": 630.5
+      },
+      "geo": {
+        "lat": -23.586,
+        "lng": -46.656
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l19-jardim-paulista",
+      "name": "Jardim Paulista",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 772.4,
+        "y": 577.7
+      },
+      "geo": {
+        "lat": -23.573,
+        "lng": -46.653
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l19-bela-vista",
+      "name": "Bela Vista",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 776.4,
+        "y": 506.6
+      },
+      "geo": {
+        "lat": -23.56,
+        "lng": -46.645
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l19-cerealistas",
+      "name": "Cerealistas",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 821.1,
+        "y": 383.5
+      },
+      "geo": {
+        "lat": -23.538,
+        "lng": -46.632
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l19-silva-teles",
+      "name": "Silva Teles",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 825.1,
+        "y": 374.2
+      },
+      "geo": {
+        "lat": -23.535,
+        "lng": -46.63
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l19-catumbi",
+      "name": "Catumbi",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 828.8,
+        "y": 359
+      },
+      "geo": {
+        "lat": -23.53,
+        "lng": -46.628
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l19-vila-maria",
+      "name": "Vila Maria",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 833.6,
+        "y": 323.1
+      },
+      "geo": {
+        "lat": -23.518,
+        "lng": -46.625
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l19-santo-eduardo",
+      "name": "Santo Eduardo",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 854,
+        "y": 320.7
+      },
+      "geo": {
+        "lat": -23.518,
+        "lng": -46.616
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l19-cerejeiras",
+      "name": "Cerejeiras",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 871.2,
+        "y": 304
+      },
+      "geo": {
+        "lat": -23.513,
+        "lng": -46.608
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l19-vila-sabrina",
+      "name": "Vila Sabrina",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 888.5,
+        "y": 287.2
+      },
+      "geo": {
+        "lat": -23.508,
+        "lng": -46.6
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l19-jardim-julieta",
+      "name": "Jardim Julieta",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 914,
+        "y": 254.8
+      },
+      "geo": {
+        "lat": -23.498,
+        "lng": -46.588
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l19-itapegica",
+      "name": "Itapegica",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 948.6,
+        "y": 221.3
+      },
+      "geo": {
+        "lat": -23.488,
+        "lng": -46.572
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l19-dutra",
+      "name": "Dutra",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 983.8,
+        "y": 199.5
+      },
+      "geo": {
+        "lat": -23.482,
+        "lng": -46.556
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l19-vila-augusta",
+      "name": "Vila Augusta",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1006.3,
+        "y": 155.6
+      },
+      "geo": {
+        "lat": -23.468,
+        "lng": -46.545
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l19-guarulhos-centro",
+      "name": "Guarulhos Centro",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1030.2,
+        "y": 135.1
+      },
+      "geo": {
+        "lat": -23.462,
+        "lng": -46.534
+      },
+      "labelTier": 1,
+      "phase": "estudo"
+    },
+    {
+      "id": "l19-bosque-maia",
+      "name": "Bosque Maia",
+      "lineIds": [
+        "19"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1030.8,
+        "y": 105.5
+      },
+      "geo": {
+        "lat": -23.452,
+        "lng": -46.533
+      },
+      "labelTier": 1,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-santa-marina",
+      "name": "Santa Marina",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 606.1,
+        "y": 363.3
+      },
+      "geo": {
+        "lat": -23.5155,
+        "lng": -46.6825
+      },
+      "labelTier": 1,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-vila-romana",
+      "name": "Vila Romana",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 574.3,
+        "y": 404.5
+      },
+      "geo": {
+        "lat": -23.525,
+        "lng": -46.695
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-cerro-cora",
+      "name": "Cerro Corá",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 584.8,
+        "y": 440.4
+      },
+      "geo": {
+        "lat": -23.535,
+        "lng": -46.692
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-girassol",
+      "name": "Girassol",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 595,
+        "y": 475.7
+      },
+      "geo": {
+        "lat": -23.545,
+        "lng": -46.69
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-teodoro-sampaio",
+      "name": "Teodoro Sampaio",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 605.7,
+        "y": 512.4
+      },
+      "geo": {
+        "lat": -23.5555,
+        "lng": -46.6885
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-tabapua",
+      "name": "Tabapuã",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 684,
+        "y": 674.2
+      },
+      "geo": {
+        "lat": -23.585,
+        "lng": -46.675
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-jesuino-cardoso",
+      "name": "Jesuíno Cardoso",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 719.7,
+        "y": 739.4
+      },
+      "geo": {
+        "lat": -23.595,
+        "lng": -46.67
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-helio-pellegrino",
+      "name": "Hélio Pellegrino",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 742.5,
+        "y": 781.2
+      },
+      "geo": {
+        "lat": -23.601,
+        "lng": -46.666
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-rubem-berta",
+      "name": "Rubem Berta",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 791.3,
+        "y": 793.2
+      },
+      "geo": {
+        "lat": -23.608,
+        "lng": -46.645
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-indianopolis",
+      "name": "Indianópolis",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 804.1,
+        "y": 787.7
+      },
+      "geo": {
+        "lat": -23.612,
+        "lng": -46.64
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-abraao-de-morais",
+      "name": "Abraão de Morais",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 838.4,
+        "y": 796.4
+      },
+      "geo": {
+        "lat": -23.625,
+        "lng": -46.635
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-cursino",
+      "name": "Cursino",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 866.7,
+        "y": 815.7
+      },
+      "geo": {
+        "lat": -23.63,
+        "lng": -46.625
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-jardim-climax",
+      "name": "Jardim Clímax",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 899.7,
+        "y": 838.2
+      },
+      "geo": {
+        "lat": -23.638,
+        "lng": -46.615
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-liviero",
+      "name": "Liviero",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 941.6,
+        "y": 866.8
+      },
+      "geo": {
+        "lat": -23.645,
+        "lng": -46.6
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-taboao-pauliceia",
+      "name": "Taboão-Paulicéia",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1005.9,
+        "y": 910.6
+      },
+      "geo": {
+        "lat": -23.66,
+        "lng": -46.58
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-rudge-ramos",
+      "name": "Rudge Ramos",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1045.6,
+        "y": 937.6
+      },
+      "geo": {
+        "lat": -23.665,
+        "lng": -46.565
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-afonsina",
+      "name": "Afonsina",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1082.9,
+        "y": 963
+      },
+      "geo": {
+        "lat": -23.665,
+        "lng": -46.55
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-principe-de-gales",
+      "name": "Príncipe de Gales",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1111.3,
+        "y": 982.3
+      },
+      "geo": {
+        "lat": -23.66,
+        "lng": -46.54
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l20-portugal",
+      "name": "Portugal",
+      "lineIds": [
+        "20"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1126.2,
+        "y": 992.5
+      },
+      "geo": {
+        "lat": -23.657,
+        "lng": -46.535
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l21-diadema",
+      "name": "Diadema",
+      "lineIds": [
+        "21"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 873.4,
+        "y": 989.3
+      },
+      "geo": {
+        "lat": -23.686,
+        "lng": -46.62
+      },
+      "labelTier": 1,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l21-taboao-pauliceia",
+      "name": "Taboão-Paulicéia",
+      "lineIds": [
+        "21"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 959.6,
+        "y": 902.6
+      },
+      "geo": {
+        "lat": -23.66,
+        "lng": -46.58
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l21-estrada-das-lagrimas",
+      "name": "Estrada das Lágrimas",
+      "lineIds": [
+        "21"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1001.5,
+        "y": 838.7
+      },
+      "geo": {
+        "lat": -23.64,
+        "lng": -46.56
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l21-sao-caetano-do-sul",
+      "name": "São Caetano do Sul",
+      "lineIds": [
+        "21"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1010.3,
+        "y": 793.4
+      },
+      "geo": {
+        "lat": -23.625,
+        "lng": -46.555
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l21-sao-lucas-l21",
+      "name": "São Lucas (L21)",
+      "lineIds": [
+        "21"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 959.2,
+        "y": 696
+      },
+      "geo": {
+        "lat": -23.59,
+        "lng": -46.575
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l21-cipriano-rodrigues-l21",
+      "name": "Cipriano Rodrigues (L21)",
+      "lineIds": [
+        "21"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1047.2,
+        "y": 641.6
+      },
+      "geo": {
+        "lat": -23.575,
+        "lng": -46.535
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l21-aricanduva-parque-do-carmo",
+      "name": "Aricanduva/Parque do Carmo",
+      "lineIds": [
+        "21"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1077.8,
+        "y": 579
+      },
+      "geo": {
+        "lat": -23.555,
+        "lng": -46.52
+      },
+      "labelTier": 1,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l22-teodoro-sampaio",
+      "name": "Teodoro Sampaio",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 596.2,
+        "y": 497.2
+      },
+      "geo": {
+        "lat": -23.5565,
+        "lng": -46.69
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-vital-brasil",
+      "name": "Vital Brasil",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 518.5,
+        "y": 677.5
+      },
+      "geo": {
+        "lat": -23.57,
+        "lng": -46.715
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-usp",
+      "name": "USP",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 483.8,
+        "y": 669.7
+      },
+      "geo": {
+        "lat": -23.566,
+        "lng": -46.73
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-rio-pequeno",
+      "name": "Rio Pequeno",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 449.9,
+        "y": 673.6
+      },
+      "geo": {
+        "lat": -23.566,
+        "lng": -46.745
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-jardim-esmeralda",
+      "name": "Jardim Esmeralda",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 417.4,
+        "y": 703.9
+      },
+      "geo": {
+        "lat": -23.575,
+        "lng": -46.76
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-jardim-ester",
+      "name": "Jardim Ester",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 395.6,
+        "y": 721.2
+      },
+      "geo": {
+        "lat": -23.58,
+        "lng": -46.77
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-jardim-boa-vista",
+      "name": "Jardim Boa Vista",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 373.8,
+        "y": 738.5
+      },
+      "geo": {
+        "lat": -23.585,
+        "lng": -46.78
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-victor-civita",
+      "name": "Victor Civita",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 339.9,
+        "y": 742.4
+      },
+      "geo": {
+        "lat": -23.585,
+        "lng": -46.795
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-santa-maria",
+      "name": "Santa Maria",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 306.7,
+        "y": 761
+      },
+      "geo": {
+        "lat": -23.59,
+        "lng": -46.81
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-granja-viana",
+      "name": "Granja Viana",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 238,
+        "y": 754.2
+      },
+      "geo": {
+        "lat": -23.585,
+        "lng": -46.84
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-mesopotamia",
+      "name": "Mesopotâmia",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 194.4,
+        "y": 788.7
+      },
+      "geo": {
+        "lat": -23.595,
+        "lng": -46.86
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-estrada-de-embu",
+      "name": "Estrada de Embu",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 161.3,
+        "y": 807.3
+      },
+      "geo": {
+        "lat": -23.6,
+        "lng": -46.875
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-parque-alexandra",
+      "name": "Parque Alexandra",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 128.1,
+        "y": 825.9
+      },
+      "geo": {
+        "lat": -23.605,
+        "lng": -46.89
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-sabia",
+      "name": "Sabiá",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 94.7,
+        "y": 838.6
+      },
+      "geo": {
+        "lat": -23.608,
+        "lng": -46.905
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-santo-antonio",
+      "name": "Santo Antônio",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 65.6,
+        "y": 847.9
+      },
+      "geo": {
+        "lat": -23.61,
+        "lng": -46.918
+      },
+      "labelTier": 3,
+      "phase": "estudo"
+    },
+    {
+      "id": "l22-cotia-centro",
+      "name": "Cotia (Centro)",
+      "lineIds": [
+        "22"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 60,
+        "y": 830.8
+      },
+      "geo": {
+        "lat": -23.604,
+        "lng": -46.92
+      },
+      "labelTier": 1,
+      "phase": "estudo"
+    },
+    {
+      "id": "l23-cohab-raposo",
+      "name": "Cohab Raposo",
+      "lineIds": [
+        "23"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 494.2,
+        "y": 735
+      },
+      "geo": {
+        "lat": -23.585,
+        "lng": -46.78
+      },
+      "labelTier": 1,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l23-osasco-l23",
+      "name": "Osasco (L23)",
+      "lineIds": [
+        "23"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 458.1,
+        "y": 582.8
+      },
+      "geo": {
+        "lat": -23.532,
+        "lng": -46.792
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l23-presidente-altino-l23",
+      "name": "Presidente Altino (L23)",
+      "lineIds": [
+        "23"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 517.7,
+        "y": 587.7
+      },
+      "geo": {
+        "lat": -23.536,
+        "lng": -46.766
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l23-lapa-l23",
+      "name": "Lapa (L23)",
+      "lineIds": [
+        "23"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 664.4,
+        "y": 523.5
+      },
+      "geo": {
+        "lat": -23.52,
+        "lng": -46.7
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l23-barra-funda-l23",
+      "name": "Barra Funda (L23)",
+      "lineIds": [
+        "23"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 744.8,
+        "y": 534.9
+      },
+      "geo": {
+        "lat": -23.527,
+        "lng": -46.665
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l23-pari",
+      "name": "Pari",
+      "lineIds": [
+        "23"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 869.5,
+        "y": 523.4
+      },
+      "geo": {
+        "lat": -23.528,
+        "lng": -46.61
+      },
+      "labelTier": 3,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l23-tatuape-l23",
+      "name": "Tatuapé (L23)",
+      "lineIds": [
+        "23"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 948.5,
+        "y": 549.7
+      },
+      "geo": {
+        "lat": -23.54,
+        "lng": -46.576
+      },
+      "labelTier": 1,
+      "phase": "especulacao"
+    },
+    {
+      "id": "l2-orfanato",
+      "name": "Orfanato",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1063.8,
+        "y": 817.5
+      },
+      "geo": {
+        "lat": -23.58,
+        "lng": -46.575
+      },
+      "labelTier": 1,
+      "phase": "construcao",
+      "eta": "2025–2028"
+    },
+    {
+      "id": "l2-santa-clara",
+      "name": "Santa Clara",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1071.9,
+        "y": 753
+      },
+      "geo": {
+        "lat": -23.573,
+        "lng": -46.568
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2025–2028"
+    },
+    {
+      "id": "l2-analia-franco",
+      "name": "Anália Franco",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1079.5,
+        "y": 692.6
+      },
+      "geo": {
+        "lat": -23.566,
+        "lng": -46.562
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2025–2028"
+    },
+    {
+      "id": "l2-vila-formosa",
+      "name": "Vila Formosa",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1086.6,
+        "y": 635.8
+      },
+      "geo": {
+        "lat": -23.559,
+        "lng": -46.557
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2025–2028"
+    },
+    {
+      "id": "l2-santa-isabel",
+      "name": "Santa Isabel",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1094.5,
+        "y": 573.2
+      },
+      "geo": {
+        "lat": -23.551,
+        "lng": -46.552
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2025–2028"
+    },
+    {
+      "id": "l2-guilherme-giorgi",
+      "name": "Guilherme Giorgi",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1100.5,
+        "y": 525.5
+      },
+      "geo": {
+        "lat": -23.545,
+        "lng": -46.548
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2025–2028"
+    },
+    {
+      "id": "l2-aricanduva",
+      "name": "Aricanduva",
+      "lineIds": [
+        "2"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 1106.1,
+        "y": 480.7
+      },
+      "geo": {
+        "lat": -23.539,
+        "lng": -46.545
+      },
+      "labelTier": 3,
+      "phase": "construcao",
+      "eta": "2025–2028"
+    },
+    {
+      "id": "l4-chacara-do-jockey",
+      "name": "Chácara do Jockey",
+      "lineIds": [
+        "4"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 390.5,
+        "y": 763.9
+      },
+      "geo": {
+        "lat": -23.601,
+        "lng": -46.745
+      },
+      "labelTier": 1,
+      "phase": "construcao",
+      "eta": "2028"
+    },
+    {
+      "id": "l4-taboao-da-serra",
+      "name": "Taboão da Serra",
+      "lineIds": [
+        "4"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 358.1,
+        "y": 794.2
+      },
+      "geo": {
+        "lat": -23.61,
+        "lng": -46.76
+      },
+      "labelTier": 1,
+      "phase": "construcao",
+      "eta": "2028"
+    },
+    {
+      "id": "ltic-norte-campinas",
+      "name": "Campinas",
+      "lineIds": [
+        "tic-norte"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": -107.6,
+        "y": -688.8
+      },
+      "geo": {
+        "lat": -22.905,
+        "lng": -47.066
+      },
+      "labelTier": 1
+    },
+    {
+      "id": "ltim-louveira",
+      "name": "Louveira",
+      "lineIds": [
+        "tim"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 296.5,
+        "y": -198.4
+      },
+      "geo": {
+        "lat": -23.087,
+        "lng": -46.901
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "ltim-vinhedo",
+      "name": "Vinhedo",
+      "lineIds": [
+        "tim"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 119.4,
+        "y": -346.2
+      },
+      "geo": {
+        "lat": -23.03,
+        "lng": -46.975
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "ltim-valinhos",
+      "name": "Valinhos",
+      "lineIds": [
+        "tim"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": 61.8,
+        "y": -516.6
+      },
+      "geo": {
+        "lat": -22.97,
+        "lng": -46.996
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "ltim-campinas",
+      "name": "Campinas",
+      "lineIds": [
+        "tim"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": -107.6,
+        "y": -688.8
+      },
+      "geo": {
+        "lat": -22.905,
+        "lng": -47.066
+      },
+      "labelTier": 1
+    },
+    {
+      "id": "ltic-oeste-sao-roque",
+      "name": "São Roque",
+      "lineIds": [
+        "tic-oeste"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": -13.8,
+        "y": 664.2
+      },
+      "geo": {
+        "lat": -23.529,
+        "lng": -47.135
+      },
+      "labelTier": 3
+    },
+    {
+      "id": "ltic-oeste-sorocaba",
+      "name": "Sorocaba",
+      "lineIds": [
+        "tic-oeste"
+      ],
+      "interchange": false,
+      "schematic": {
+        "x": -749.6,
+        "y": 669.6
+      },
+      "geo": {
+        "lat": -23.502,
+        "lng": -47.458
+      },
+      "labelTier": 1
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import type { Station } from '@/types/network'
-import { linesForStation, isOperatingConnection } from '@/lib/network'
+import { linesForStation, isOperatingConnection, transferPartners } from '@/lib/network'
+import { lineTextColor } from '@/lib/colors'
 import { googleMapsUrl, appleMapsUrl } from '@/lib/deeplinks'
 import { detectPlatform } from '@/lib/platform'
 import { useSelection } from '@/hooks/useSelection'
@@ -15,6 +16,8 @@ const PHASE_META: Record<string, { label: string; tone: string }> = {
 export function StationPanel({ station }: { station: Station }) {
   const clear = useSelection((s) => s.clear)
   const selectLine = useSelection((s) => s.selectLine)
+  const selectStation = useSelection((s) => s.selectStation)
+  const partners = transferPartners(station)
   const lines = linesForStation(station)
   const platform = detectPlatform()
   const phase = station.phase && station.phase !== 'operando' ? PHASE_META[station.phase] : null
@@ -91,6 +94,24 @@ export function StationPanel({ station }: { station: Station }) {
           ))}
         </div>
       </section>
+
+      {partners.length > 0 && (
+        <section className="mb-4">
+          <h3 className="text-xs font-semibold text-gray-600 dark:text-gray-400 mb-2">Transferência a pé</h3>
+          <div className="flex flex-wrap gap-2">
+            {partners.map((partner) => (
+              <button key={partner.id} onClick={() => selectStation(partner.id)}
+                className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-gray-200 dark:border-gray-700 px-2 py-1 hover:bg-gray-50 dark:hover:bg-gray-800 active:scale-[0.98] transition">
+                {linesForStation(partner).map((line) => (
+                  <span key={line.id} title={line.fullName} className="inline-flex h-6 min-w-6 shrink-0 items-center justify-center rounded-md px-1 text-xs font-bold"
+                    style={{ backgroundColor: line.color, color: lineTextColor(line) }}>{line.number}</span>
+                ))}
+                <span className="truncate text-sm text-gray-800 dark:text-gray-100">Estação {partner.name}</span>
+              </button>
+            ))}
+          </div>
+        </section>
+      )}
 
       {platform === 'apple' ? appleBtn : googleBtn}
       </>}

@@ -1,6 +1,6 @@
 ﻿import { ExternalLink } from 'lucide-react'
 import type { Line } from '@/types/network'
-import { stationsForLine, getStation, isOperatingConnection } from '@/lib/network'
+import { network, stationsForLine, getStation, isOperatingConnection } from '@/lib/network'
 import { lineTextColor } from '@/lib/colors'
 import { metroCptmLineUrl, googleNewsUrl } from '@/lib/deeplinks'
 import { formatDate } from '@/constants/statusLabels'
@@ -14,8 +14,11 @@ const INDICATIVE_STATUS = new Set(['contratacao', 'elaboracao', 'estudo'])
 
 export function LinePanel({ line }: { line: Line }) {
   const clear = useSelection((s) => s.clear)
-  const stations = stationsForLine(line, 'geographic')
-  const operatingCount = stations.filter((station) => isOperatingConnection(station, line)).length
+  const stations = stationsForLine(line)
+  // Em operação NESTA linha: extensões em obra e ligações previstas ficam de fora.
+  const operating = stations.filter((station) => isOperatingConnection(station, line))
+  const plannedCount = stations.length - operating.length
+  const ends = operating.length >= 2 ? operating : stations
 
   return (
     <Panel key={line.id} accent={line.color} onClose={clear}
@@ -33,9 +36,9 @@ export function LinePanel({ line }: { line: Line }) {
         <div>
           <div className="flex flex-wrap items-center gap-2">
             <StatusBadge status={line.status} />
-            <span className="text-xs text-gray-500 dark:text-gray-400">{line.routes ? `${operatingCount} em operação · ${stations.length - operatingCount} previstas` : `${stations.length} estações`}</span>
+            <span className="text-xs text-gray-500 dark:text-gray-400">{operating.length > 0 && plannedCount > 0 ? `${operating.length} em operação · ${plannedCount} previstas` : `${stations.length} estações`}</span>
           </div>
-          {stations.length > 0 && <p className="mt-3 text-sm leading-relaxed text-gray-600 dark:text-gray-300">{line.serviceSummary ?? `${stations[0].name} ↔ ${stations[stations.length - 1].name}`}</p>}
+          {stations.length > 0 && <p className="mt-3 text-sm leading-relaxed text-gray-600 dark:text-gray-300">{line.serviceSummary ?? `${ends[0].name} ↔ ${ends[ends.length - 1].name}`}</p>}
           {INDICATIVE_STATUS.has(line.status) && <p className="mt-3 rounded-xl bg-amber-50 px-3 py-2 text-xs leading-relaxed text-amber-900 dark:bg-amber-950/40 dark:text-amber-200">Linha futura: traçado e estações indicativos, para localização aproximada.</p>}
         </div>
       }>
@@ -66,6 +69,7 @@ export function LinePanel({ line }: { line: Line }) {
           <a href={googleNewsUrl(line.newsQuery)} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center justify-between rounded-xl px-3 text-sm text-gray-600 hover:bg-gray-50 dark:text-gray-300 dark:hover:bg-gray-800">Buscar no Google Notícias <ExternalLink size={16} aria-hidden="true" /></a>
         </div>
       </section>
+      <p className="mt-5 text-xs text-gray-500 dark:text-gray-400">Dados da rede revisados em {formatDate(network.updatedAt)}.</p>
     </Panel>
   )
 }

@@ -1,6 +1,6 @@
 import type { Line, Station } from '@/types/network'
-import type { Layers } from './network'
-import { isPhaseVisible } from './network'
+import type { Layers, Phase } from './network'
+import { isLineShown, isPhaseShown, phaseForLine } from './network'
 
 export type TrackStyle = 'operating' | 'construction' | 'project'
 
@@ -12,13 +12,17 @@ export const TRACK_STYLES: Record<TrackStyle, { label: string; dash?: string }> 
 
 const rank: Record<TrackStyle, number> = { operating: 0, construction: 1, project: 2 }
 
-function stationStyle(station: Station): TrackStyle {
-  if (station.phase === 'construcao') return 'construction'
-  if (station.phase === 'estudo' || station.phase === 'especulacao') return 'project'
+function styleForPhase(phase: Phase): TrackStyle {
+  if (phase === 'construcao') return 'construction'
+  if (phase === 'estudo' || phase === 'especulacao') return 'project'
   return 'operating'
 }
 
-/** Split at phase changes, keeping the boundary station in both adjoining runs. */
+/**
+ * Split at phase changes, keeping the boundary station in both adjoining runs.
+ * The phase is the station's phase ON THIS LINE: a station already operating on
+ * another line can still be under construction here (e.g. Ipiranga on Line 15).
+ */
 export function lineSegments(line: Line, stations: Station[], layers: Layers): { style: TrackStyle; stations: Station[] }[] {
   if (line.routes) {
     const byId = new Map(stations.map((station) => [station.id, station]))
@@ -26,7 +30,7 @@ export function lineSegments(line: Line, stations: Station[], layers: Layers): {
       const ordered = route.stationIds.map((id) => {
         const station = byId.get(id)
         if (!station) throw new Error(`Estação ausente no trecho ${route.name}: ${id}`)
-        return { ...station, phase: route.phase }
+        return { ...station, phase: route.phase, linePhases: { ...station.linePhases, [line.id]: route.phase } }
       })
       return lineSegments({ ...line, routes: undefined }, ordered, layers)
     })
@@ -36,20 +40,19 @@ export function lineSegments(line: Line, stations: Station[], layers: Layers): {
 
   // Intercity services have their own visibility toggle. Shared operating
   // stations must not reveal a future urban line while its layer is hidden.
-  if (line.intercity ? !layers.intercity :
-    baseline === 'construction' ? !layers.construction :
-    baseline === 'project' ? !layers.study && !layers.speculation : false) return []
+  if (!isLineShown({ ...line, drawn: true }, layers)) return []
 
   const runs: { style: TrackStyle; stations: Station[] }[] = []
   let current: (typeof runs)[number] | undefined
   for (let i = 1; i < stations.length; i++) {
     const a = stations[i - 1]
     const b = stations[i]
-    if (!isPhaseVisible(a, layers) || !isPhaseVisible(b, layers)) {
+    const phases = [phaseForLine(a, line), phaseForLine(b, line)]
+    if (!phases.every((phase) => isPhaseShown(phase, layers))) {
       current = undefined
       continue
     }
-    const style = [baseline, stationStyle(a), stationStyle(b)]
+    const style = [baseline, ...phases.map(styleForPhase)]
       .reduce((result, candidate) => rank[candidate] > rank[result] ? candidate : result)
     if (current?.style === style) current.stations.push(b)
     else {

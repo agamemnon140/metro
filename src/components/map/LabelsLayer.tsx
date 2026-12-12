@@ -5,7 +5,7 @@ import { useZoom } from '@/hooks/useZoomLevel'
 import { useViewMode } from '@/hooks/useViewMode'
 import { useSelection } from '@/hooks/useSelection'
 import { useLabelMode } from '@/hooks/useLabelMode'
-import { getLine, isStationVisibleOnLine } from '@/lib/network'
+import { getLine, isStationVisibleOnLine, isVisibleInterchange, transferPartners, visibleTerminalIds } from '@/lib/network'
 import { useLayers } from '@/hooks/useLayers'
 
 interface Box {
@@ -17,7 +17,7 @@ interface Box {
 
 /**
  * Rótulos com tamanho de tela ~constante (contra-escala pelo zoom), centrados
- * acima da estação e com anti-colisão. Padrão: só baldeações (hubs). "Todos"
+ * acima da estação e com anti-colisão. Padrão: baldeações e terminais. "Todos"
  * revela as demais conforme há espaço; ao focar uma linha, mostra as dela.
  */
 export function LabelsLayer({ stations, viewportScale }: { stations: Station[]; viewportScale: number }) {
@@ -36,13 +36,18 @@ export function LabelsLayer({ stations, viewportScale }: { stations: Station[]; 
     const padX = fs * 0.4
     const lift = fs * 0.95 // distância do nome acima da estação
 
+    // Baldeação conta pelas linhas visíveis: uma ligação só prevista não
+    // destaca a estação enquanto a camada dela estiver desligada.
+    const hubs = new Set(stations.filter((s) => isVisibleInterchange(s, layers)).map((s) => s.id))
+    // No modo padrão, os terminais também levam nome: dizem para onde cada linha vai.
+    const terminals = visibleTerminalIds(layers)
     let cands: Station[]
     if (labelMode === 'off') cands = []
     else if (focusLine) cands = stations.filter((s) => isStationVisibleOnLine(s, getLine(focusLine)!, layers))
-    else if (labelMode === 'hubs') cands = stations.filter((s) => s.interchange || s.id === focusStation)
+    else if (labelMode === 'hubs') cands = stations.filter((s) => hubs.has(s.id) || terminals.has(s.id) || s.id === focusStation)
     else cands = stations
 
-    const prio = (s: Station) => s.id === focusStation ? -1 : (s.interchange ? 0 : s.labelTier ?? 3)
+    const prio = (s: Station) => s.id === focusStation ? -1 : hubs.has(s.id) ? 0 : terminals.has(s.id) ? 0.5 : s.labelTier ?? 3
     cands = [...cands].sort((a, b) => prio(a) - prio(b))
 
     const placed: Box[] = []
@@ -53,7 +58,11 @@ export function LabelsLayer({ stations, viewportScale }: { stations: Station[]; 
       const w = s.name.length * charW + padX * 2
       const cx = p.x
       // Try above, then below; focusing a line must still avoid collisions.
-      for (const y of [p.y - lift, p.y + lift]) {
+      // Next to a walking transfer, start on the side away from the partner
+      // station so the name does not cover it.
+      const partner = transferPartners(s)[0]
+      const partnerAbove = partner ? pointFor(partner, mode).y < p.y : false
+      for (const y of partnerAbove ? [p.y + lift, p.y - lift] : [p.y - lift, p.y + lift]) {
         const gap = fs * 0.15
         const box: Box = { x1: cx - w / 2 - gap, y1: y - h / 2 - gap, x2: cx + w / 2 + gap, y2: y + h / 2 + gap }
         const hit = placed.some(
@@ -65,10 +74,10 @@ export function LabelsLayer({ stations, viewportScale }: { stations: Station[]; 
         break
       }
     }
-    return { items: out, fs }
+    return { items: out, fs, hubs }
   }, [stations, scale, viewportScale, mode, focusLine, focusStation, labelMode, layers])
 
-  const { items, fs } = result
+  const { items, fs, hubs } = result
 
   return (
     <g pointerEvents="none" data-station-labels>
@@ -90,7 +99,7 @@ export function LabelsLayer({ stations, viewportScale }: { stations: Station[]; 
             fontSize={fs}
             textAnchor="middle"
             dominantBaseline="central"
-            fontWeight={s.interchange ? 700 : 500}
+            fontWeight={hubs.has(s.id) ? 700 : 500}
             fill="var(--map-label-text)"
             stroke={s.id === focusStation ? 'none' : 'var(--map-surface)'}
             strokeWidth={fs * 0.22}

@@ -44,7 +44,8 @@ export function applyReviewedGoldLine(network) {
     { name: 'Extensão prevista · Jabaquara', phase: 'estudo', stationIds: ['l17-washington-luis', 'l17-vila-paulista', 'l17-vila-babilonia', 'l17-cidade-leonor', 'l17-hospital-saboia', 'jabaquara'] },
   ]
   gold.stationOrder = [...new Set(gold.routes.flatMap((route) => route.stationIds))]
-  gold.geoOrder = [...gold.stationOrder]
+  // Uma única ordem por linha (docs/revisao-cadastro-unico.md).
+  delete gold.geoOrder
   gold.serviceSummary = 'Morumbi ↔ Aeroporto de Congonhas / Washington Luís'
   gold.status = 'operacao'
   gold.updates = [{
@@ -67,8 +68,10 @@ export function applyReviewedGoldLine(network) {
   morumbi.lineIds = ['9', '17']
   morumbi.interchange = true
   morumbi.labelTier = 1
+  // A saída do gerador ainda traz geoOrder; a rede revisada só tem stationOrder.
   for (const key of ['stationOrder', 'geoOrder']) {
-    const order = (emerald[key] ?? emerald.stationOrder).filter((id) => id !== morumbi.id)
+    if (!emerald[key]) continue
+    const order = emerald[key].filter((id) => id !== morumbi.id)
     const after = order.indexOf('berrini')
     if (after < 0) throw new Error('Berrini ausente na Linha 9')
     order.splice(after + 1, 0, morumbi.id)

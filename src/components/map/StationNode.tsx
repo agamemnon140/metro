@@ -1,5 +1,5 @@
 import type { Station } from '@/types/network'
-import { getLine, isStationVisibleOnLine } from '@/lib/network'
+import { getLine, isStationVisibleOnLine, isVisibleInterchange, visibleLines as linesShown } from '@/lib/network'
 import { pointFor } from '@/lib/coords'
 import { useSelection } from '@/hooks/useSelection'
 import { useViewMode } from '@/hooks/useViewMode'
@@ -23,8 +23,8 @@ export function StationNode({ station }: Props) {
   const focusLine = selection?.kind === 'line' ? selection.id : null
   const dimmed = focusLine !== null && !isStationVisibleOnLine(station, getLine(focusLine)!, layers)
 
-  const visibleLines = station.lineIds.map(getLine).filter((line) => line && isStationVisibleOnLine(station, line, layers))
-  const interchange = visibleLines.length > 1 || (station.interchange && station.lineIds.length === 1)
+  const visibleLines = linesShown(station, layers)
+  const interchange = isVisibleInterchange(station, layers)
   const firstLine = visibleLines[0]
   const color = firstLine?.color ?? '#444'
   const future = Boolean(station.phase && station.phase !== 'operando')

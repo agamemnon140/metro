@@ -1,7 +1,7 @@
 // Tipos do modelo de dados da rede metroferroviária de São Paulo.
-// O dado guarda DUAS coordenadas por estação: schematic (x/y do diagrama) e
-// geo (lat/lng reais). A renderização hoje usa schematic; geo serve aos
-// deep-links de mapa e a uma futura visão geográfica — sem mudar o schema.
+// Cadastro único: cada estação é um registro, com DUAS coordenadas — schematic
+// (x/y do diagrama) e geo (lat/lng reais) — e cada linha tem uma única ordem de
+// estações. Os modos Diagrama e Geográfico desenham os mesmos registros.
 
 // Maturidade do projeto, da mais consolidada à mais preliminar:
 // operação → expansão (linha opera, trecho novo em obras) → construção →
@@ -20,6 +20,9 @@ export type Operator =
   | 'cptm'
   | 'viamobilidade'
   | 'viaquatro'
+  | 'linhauni'
+  | 'tic'
+  | 'trivia'
   | 'outro'
 
 export type RailKind = 'metro' | 'trem' | 'monotrilho'
@@ -42,10 +45,7 @@ export interface Station {
   lineIds: string[]
   /** baldeação: >1 linha ou hub oficial de transferência */
   interchange: boolean
-  /**
-   * posição no diagrama esquemático. Opcional: estações sem posição
-   * esquemática aparecem só na visão geográfica (dataset completo do OSM).
-   */
+  /** posição no diagrama esquemático; toda estação tem uma (testado) */
   schematic?: SchematicPoint
   /** coordenada real (semeada de OSM/Wikidata) — usada nos mapas */
   geo: GeoPoint
@@ -86,13 +86,8 @@ export interface Line {
   operator: Operator
   kind: RailKind
   status: LineStatus
-  /** ordem das estações no diagrama esquemático (subconjunto curado) */
+  /** ordem completa das estações da linha, a mesma nos dois modos do mapa */
   stationOrder: string[]
-  /**
-   * ordem completa das estações para a visão geográfica (todas as estações,
-   * vindas do OSM). Se ausente, usa-se stationOrder.
-   */
-  geoOrder?: string[]
   /** Trechos independentes: não conectar automaticamente o fim de um ao próximo. */
   routes?: { name: string; phase: NonNullable<Station['phase']>; stationIds: string[] }[]
   serviceSummary?: string
@@ -106,6 +101,12 @@ export interface Line {
   intercity?: boolean
 }
 
+/** Transferência a pé entre duas estações distintas (ex.: Paulista ↔ Consolação). */
+export interface Transfer {
+  stationIds: [string, string]
+  note?: string
+}
+
 export interface NetworkData {
   version: string
   /** ISO da última atualização do dataset */
@@ -114,4 +115,5 @@ export interface NetworkData {
   viewBox: { width: number; height: number }
   lines: Line[]
   stations: Station[]
+  transfers?: Transfer[]
 }

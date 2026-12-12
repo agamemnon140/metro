@@ -6,8 +6,8 @@ esquemático ilustrativo, mostrando os cruzamentos entre as linhas.
 ## Funcionalidades
 
 - **Diagrama esquemático** (SVG) com o código de cores oficial de cada linha.
-- **Pan + zoom**: nomes das estações aparecem conforme o nível de zoom
-  (baldeações e terminais sempre visíveis).
+- **Pan + zoom**: por padrão aparecem os nomes das baldeações e dos terminais;
+  o menu Exibição mostra todos.
 - **Clique numa estação** → abre o ponto no **Google Maps** ou **Apple Maps**.
 - **Clique numa linha** → status (operação / construção / expansão / planejamento),
   atualizações curadas e botão para as **últimas notícias** daquela linha.
@@ -16,9 +16,7 @@ esquemático ilustrativo, mostrando os cruzamentos entre as linhas.
 ## Escopo
 
 Rede integrada completa: Metrô (1, 2, 3, 4, 5, 15), CPTM (7–13), monotrilhos e
-linhas futuras (6, 17, 19, 20, 22). No MVP, as linhas 1-Azul, 2-Verde e
-3-Vermelha já estão desenhadas; as demais têm dados/status e entram no diagrama
-progressivamente (basta editar `src/data/network.json`).
+linhas futuras (16, 19 a 23), além dos trens intercidades.
 
 ## Stack
 
@@ -48,6 +46,19 @@ ficam em `test-results/`.
 
 ## Dados
 
-Todo o modelo da rede vive em `src/data/network.json` (estático, sem backend).
-Cada estação guarda a posição no diagrama (`schematic`) **e** coordenadas reais
-(`geo`), o que permite adicionar uma visão geográfica no futuro sem refazer dados.
+O modelo da rede vive em `src/data/network.json` (estático, sem backend). É um
+cadastro único: cada estação é um registro, com posição no diagrama
+(`schematic`) e coordenada real (`geo`), e cada linha tem uma única ordem de
+estações. Os modos Diagrama e Geográfico desenham os mesmos registros.
+
+Esse arquivo é gerado. Para mudar os dados, edite as revisões em
+`scripts/lib/` e reaplique:
+
+```bash
+npm run data:review   # scripts/data/network.generated.json + revisões -> src/data/network.json
+npm run test:data     # invariantes do cadastro
+```
+
+Cada revisão tem um documento com diagnóstico, fontes datadas e limites:
+[Linha 17](./docs/revisao-linha-17.md) e
+[cadastro único](./docs/revisao-cadastro-unico.md).

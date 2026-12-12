@@ -5,6 +5,7 @@ import { OPERATOR_META } from '@/constants/operators'
 import { lineTextColor } from '@/lib/colors'
 import { useSelection } from '@/hooks/useSelection'
 import { StatusBadge } from './StatusBadge'
+import { formatDate } from '@/constants/statusLabels'
 
 const lines = [...network.lines].sort((a, b) =>
   Number(Boolean(a.intercity)) - Number(Boolean(b.intercity)) ||
@@ -59,6 +60,7 @@ export function Legend() {
               </li>
             ))}
           </ul>
+          <p className="px-2 pt-3 pb-1 text-xs text-gray-500 dark:text-gray-400">Dados da rede revisados em {formatDate(network.updatedAt)}.</p>
         </div>
       )}
     </div>

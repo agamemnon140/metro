@@ -22,7 +22,7 @@ export function LinePath({ line }: Props) {
   // ocultas (bloco desligado) quebram o traço; cada trecho ganha cantos
   // arredondados (fillet) — os pontos das estações não mudam.
   const runs = useMemo(() => {
-    const sts = stationsForLine(line, mode)
+    const sts = stationsForLine(line)
     const radius = mode === 'geographic' ? 5 : 9
     return lineSegments(line, sts, layers).map((run) => ({
       d: roundedPath(run.stations.map((s) => pointFor(s, mode)), radius),

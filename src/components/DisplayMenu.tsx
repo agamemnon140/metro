@@ -57,7 +57,7 @@ export function DisplayMenu() {
           <label htmlFor="station-labels" className="block text-sm font-semibold mb-2">Nomes das estações</label>
           <select id="station-labels" value={labelMode} onChange={(e) => setLabelMode(e.target.value as LabelMode)}
             className="w-full min-h-11 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 px-3 text-sm">
-            <option value="hubs">Baldeações</option>
+            <option value="hubs">Baldeações e terminais</option>
             <option value="todos">Todas</option>
             <option value="off">Ocultar</option>
           </select>

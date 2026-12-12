@@ -12,6 +12,7 @@ import { useLayers } from '@/hooks/useLayers'
 import { LinePath } from './LinePath'
 import { RiversLayer } from './RiversLayer'
 import { StationNode } from './StationNode'
+import { TransfersLayer } from './TransfersLayer'
 import { LabelsLayer } from './LabelsLayer'
 import { MapControls } from './MapControls'
 
@@ -21,7 +22,7 @@ export function NetworkMap() {
   const mode = useViewMode((s) => s.mode)
   const layers = useLayers()
   const lines = drawnLines(layers)
-  const stations = drawnStations(mode, layers)
+  const stations = drawnStations(layers)
   const defaultBox = viewBoxFor(mode)
   const points = stations.map((s) => pointFor(s, mode))
   const fitGeographic = mode === 'geographic' && points.length > 0
@@ -83,6 +84,7 @@ export function NetworkMap() {
                   <LinePath key={line.id} line={line} />
                 ))}
               </g>
+              <TransfersLayer stations={stations} />
               <g>
                 {stations.map((s) => (
                   <StationNode key={s.id} station={s} />

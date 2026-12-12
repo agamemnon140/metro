@@ -1,15 +1,17 @@
-// Pipeline de dados: network.curated.json + OSM (scratch/osm.json) -> network.json
+// Pipeline de dados: network.curated.json + OSM (scratch/osm.json)
+//   -> scripts/data/network.generated.json -> (revisões) -> src/data/network.json
 //
 // - OSM: linhas operacionais (estações reais ordenadas + coordenadas).
 // - MANUAL: linhas definidas à mão (6/16/19/20/22) com estações reais/projeto.
-// - Linha 17: revisão documentada aplicada por reviewed-gold-line.mjs ao resultado.
+// - Revisões documentadas (Linha 17, cadastro único) aplicadas ao resultado por
+//   scripts/lib/reviews.mjs; a saída sem revisão fica em scripts/data/.
 // - EXTENSIONS: estações de expansão (futuras) anexadas a linhas operacionais (2/4).
 // - INTERCITY: trens intercidades (TIC/TIM) — toggle próprio.
 // - Estações novas não inauguradas recebem future=true (gated por "Projetos").
 // - Posição esquemática: interpolação entre âncoras + re-base afim (contínuo).
 
 import { readFileSync, writeFileSync } from 'node:fs'
-import { applyReviewedGoldLine } from './lib/reviewed-gold-line.mjs'
+import { applyReviews } from './lib/reviews.mjs'
 
 const osm = JSON.parse(readFileSync('scratch/osm.json', 'utf8'))
 const net = JSON.parse(readFileSync('src/data/network.curated.json', 'utf8'))
@@ -352,7 +354,11 @@ const stationsOut = [...stations.values()].map((s) => {
   return out
 })
 
-const reviewedNetwork = applyReviewedGoldLine({ version: '0.4.1', updatedAt: net.updatedAt, viewBox, lines, stations: stationsOut })
+// A saída do gerador fica no repositório; as revisões documentadas são
+// aplicadas sobre ela (também por `npm run data:review`, sem o OSM).
+const generated = { version: '0.4.1', updatedAt: net.updatedAt, viewBox, lines, stations: stationsOut }
+writeFileSync('scripts/data/network.generated.json', JSON.stringify(generated, null, 2) + '\n')
+const reviewedNetwork = applyReviews(structuredClone(generated))
 writeFileSync('src/data/network.json', JSON.stringify(reviewedNetwork, null, 2) + '\n')
 
 const byPhase = (p) => stationsOut.filter((s) => (s.phase ?? 'operando') === p).length
