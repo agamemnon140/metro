@@ -95,19 +95,6 @@ test('não há estação cadastrada duas vezes', () => {
   // Mesmo nome só com justificativa, par a par.
   const homonyms = new Set([
     'lapa|lapa-linha-7', // duas estações Lapa (linhas 7 e 8), sem integração entre si
-    // Pendência: integrações previstas entre linhas futuras, ainda em registros
-    // separados e com coordenada aproximada. Fundir quando houver traçado oficial.
-    'l19-bela-vista|l6-bela-vista',
-    'l16-teodoro-sampaio|l20-teodoro-sampaio', 'l16-teodoro-sampaio|l22-teodoro-sampaio', 'l20-teodoro-sampaio|l22-teodoro-sampaio',
-    'l16-jardim-paulista|l19-jardim-paulista', 'l16-parque-ibirapuera|l19-parque-ibirapuera',
-    'l16-analia-franco|l2-analia-franco', 'l19-helio-pellegrino|l20-helio-pellegrino',
-    'l20-taboao-pauliceia|l21-taboao-pauliceia',
-  ])
-  // Pendência do mesmo tipo: cópias de estações existentes criadas para linhas
-  // em estudo ou especulação, reconhecíveis pelo sufixo no nome.
-  const pendingCopies = new Set([
-    'l23-osasco-l23', 'l23-presidente-altino-l23', 'l23-lapa-l23', 'l23-barra-funda-l23', 'l23-tatuape-l23',
-    'l21-sao-lucas-l21', 'l21-cipriano-rodrigues-l21', 'l15-cidade-tiradentes-l15',
   ])
   const isFuture = (station) => station.phase === 'estudo' || station.phase === 'especulacao'
   const all = network.stations
@@ -127,8 +114,33 @@ test('não há estação cadastrada duas vezes', () => {
   assert.deepEqual([...homonyms].filter((pair) => !seen.has(pair)), [], 'par homônimo listado que não existe mais')
   for (const station of all) {
     assert.doesNotMatch(station.name, / - | • /, `${station.id}: separador fora do padrão`)
-    if (/\((L|Linha) ?\d+\)$/.test(station.name)) {
-      assert.ok(pendingCopies.has(station.id) && isFuture(station), `${station.id}: sufixo de linha no nome`)
+    // Cópias de uma estação para outra linha levavam o sufixo "(L23)", "(Linha 7)".
+    assert.doesNotMatch(station.name, /\((L|Linha) ?\d+\)$/, `${station.id}: sufixo de linha no nome`)
+  }
+})
+
+test('integrações previstas ficam na estação existente, com a fase de cada linha', () => {
+  const cases = [
+    ['sao-lucas', '21', 'especulacao'], ['sao-caetano', '21', 'especulacao'], ['l2-analia-franco', '16', 'estudo'],
+    ['l6-bela-vista', '19', 'especulacao'], ['l6-santa-marina', '20', 'estudo'], ['jardim-paulista', '19', 'especulacao'],
+  ]
+  for (const [stationId, lineId, phase] of cases) {
+    const station = stations.get(stationId)
+    assert.ok(station.lineIds.includes(lineId), `${stationId} na Linha ${lineId}`)
+    assert.equal(phaseOn(station, lineId), phase, `${stationId} na Linha ${lineId}`)
+  }
+  assert.deepEqual(stations.get('teodoro-sampaio').lineIds.slice().sort(), ['16', '20', '22'])
+  // Linha 23: traçado divulgado não é o que estava desenhado; fica fora do mapa até haver estações localizadas.
+  assert.equal(line('23').drawn, false)
+  assert.deepEqual(line('23').stationOrder, [])
+})
+
+test('cada linha tem descrição, e os marcos são datados e têm fonte', () => {
+  for (const l of network.lines) {
+    assert.ok(l.description?.length > 20, `Linha ${l.id} sem descrição`)
+    for (const update of l.updates) {
+      assert.match(update.date, /^\d{4}-\d{2}-\d{2}$/, `Linha ${l.id}`)
+      assert.match(update.sourceUrl ?? '', /^https:\/\//, `Linha ${l.id}: marco sem fonte`)
     }
   }
 })

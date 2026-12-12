@@ -6,7 +6,9 @@
   "description": "Visualizador da rede metroferroviária integrada de São Paulo (PWA)",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node scripts/fetch-news.mjs",
     "build": "tsc -b && vite build",
+    "news": "node scripts/fetch-news.mjs",
     "preview": "vite preview",
     "typecheck": "tsc -b --noEmit",
     "test:ui": "playwright test",

@@ -17,6 +17,14 @@ export default defineConfig(({ command }) => {
         includeAssets: ['favicon.svg', 'icons/apple-touch-icon.png'],
         workbox: {
           globPatterns: ['**/*.{js,css,html,svg,png,woff2,json}'],
+          // O feed de notícias muda a cada build: busca na rede primeiro e
+          // usa a última cópia quando estiver offline.
+          globIgnores: ['**/news.json'],
+          runtimeCaching: [{
+            urlPattern: /\/news\.json$/,
+            handler: 'NetworkFirst',
+            options: { cacheName: 'news', networkTimeoutSeconds: 4 },
+          }],
         },
         manifest: {
           name: 'Rede Metroferroviária SP',

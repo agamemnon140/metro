@@ -36,7 +36,9 @@ test('reaplicar a revisão é idempotente e mantém a geometria da bifurcação'
 test('a fonte curada antiga também recebe as oito estações e os ramais corrigidos', () => {
   const curated = JSON.parse(readFileSync(new URL('../src/data/network.curated.json', import.meta.url), 'utf8'))
   const corrected = applyReviewedGoldLine(curated)
-  assert.deepEqual(corrected.lines.find((line) => line.id === '17'), network.lines.find((line) => line.id === '17'))
+  // A descrição vem da revisão do cadastro único, aplicada depois desta.
+  const { description: _description, ...published } = network.lines.find((line) => line.id === '17')
+  assert.deepEqual(corrected.lines.find((line) => line.id === '17'), published)
   for (const route of corrected.lines.find((line) => line.id === '17').routes) {
     for (const id of route.stationIds) assert.ok(corrected.stations.find((station) => station.id === id)?.schematic)
   }

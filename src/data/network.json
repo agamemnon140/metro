@@ -42,12 +42,8 @@
         "conceicao",
         "jabaquara"
       ],
-      "updates": [
-        {
-          "date": "2026-04-10",
-          "text": "Linha totalmente operacional, da Tucuruvi (Zona Norte) ao Jabaquara (Zona Sul), com integração à CPTM na Luz e às Linhas 2, 3 e 4."
-        }
-      ]
+      "updates": [],
+      "description": "Liga Tucuruvi, na Zona Norte, ao Jabaquara, na Zona Sul, pelo centro."
     },
     {
       "id": "2",
@@ -89,12 +85,9 @@
           "date": "2026-08-21",
           "text": "Expansão até a Penha em duas etapas: Orfanato, Santa Clara, Anália Franco e Vila Formosa previstas para 2027; Santa Isabel, Guilherme Giorgi, Aricanduva e Penha, para 2028.",
           "sourceUrl": "https://diariodotransporte.com.br/2026/08/21/prefeitura-de-sao-paulo-libera-dois-alvaras-relacionados-as-intervencoes-da-linha-2-verde-do-metro/"
-        },
-        {
-          "date": "2026-02-12",
-          "text": "Trecho atual opera de Vila Madalena a Vila Prudente, com 14 estações."
         }
-      ]
+      ],
+      "description": "Liga Vila Madalena a Vila Prudente pela Avenida Paulista. Extensão até a Penha em obras."
     },
     {
       "id": "3",
@@ -127,12 +120,8 @@
         "marechal-deodoro",
         "palmeiras-barra-funda"
       ],
-      "updates": [
-        {
-          "date": "2026-03-05",
-          "text": "Eixo Leste-Oeste da rede, de Palmeiras-Barra Funda a Corinthians-Itaquera, com grandes baldeações na Sé, Brás e Tatuapé."
-        }
-      ]
+      "updates": [],
+      "description": "Eixo leste–oeste, de Palmeiras–Barra Funda a Corinthians–Itaquera."
     },
     {
       "id": "4",
@@ -161,12 +150,8 @@
         "l4-chacara-do-jockey",
         "l4-taboao-da-serra"
       ],
-      "updates": [
-        {
-          "date": "2026-01-30",
-          "text": "Operada pela ViaQuatro, liga Vila Sônia à Luz, totalmente automática (sem condutor)."
-        }
-      ]
+      "updates": [],
+      "description": "Liga a Luz a Vila Sônia, com trens sem condutor. Extensão até Taboão da Serra em implantação."
     },
     {
       "id": "5",
@@ -198,12 +183,8 @@
         "santa-cruz",
         "chacara-klabin"
       ],
-      "updates": [
-        {
-          "date": "2026-01-30",
-          "text": "Operada pela ViaMobilidade, liga Capão Redondo à Chácara Klabin, com integração às Linhas 1 e 2."
-        }
-      ]
+      "updates": [],
+      "description": "Liga Capão Redondo a Chácara Klabin."
     },
     {
       "id": "6",
@@ -235,20 +216,22 @@
       ],
       "updates": [
         {
+          "date": "2026-11-10",
+          "text": "Governo admite novo adiamento: Brasilândia e Itaberaba–Hospital Vila Penteado devem abrir em janeiro de 2027.",
+          "sourceUrl": "https://www.bnewssaopaulo.com.br/noticias/politica/tarcisio-de-freitas-admite-novo-adiamento-das-estacoes-brasilandia-e-itaberaba-da-linha-6-laranja.html"
+        },
+        {
           "date": "2026-11-02",
-          "text": "Brasilândia e Itaberaba–Hospital Vila Penteado, antes previstas para outubro, ficam para o fim de 2026. Maristela e o trecho Perdizes ↔ São Joaquim seguem previstos para 2027.",
+          "text": "Brasilândia e Itaberaba–Hospital Vila Penteado, antes previstas para outubro, são adiadas. Maristela e o trecho Perdizes ↔ São Joaquim seguem previstos para 2027.",
           "sourceUrl": "https://diariodotransporte.com.br/2026/11/02/estacoes-brasilandia-e-itaberaba-hospital-vila-penteado-da-linha-6-laranja-tem-entregas-adiadas-para-fim-de-2026/"
         },
         {
           "date": "2026-07-02",
           "text": "Inaugurado o 1º trecho (João Paulo I ↔ Perdizes, 6 estações), com conexão à 7-Rubi na Água Branca. Operação assistida: dias úteis, 10h–15h, gratuita nesta fase.",
           "sourceUrl": "https://www.agenciasp.sp.gov.br/governo-de-sp-entrega-primeiro-trecho-da-linha-6-laranja-de-metro-com-seis-estacoes-concluidas/"
-        },
-        {
-          "date": "2026-06-01",
-          "text": "Concessão da Linha Uni: ligará Brasilândia (Zona Norte) a São Joaquim (Linha 1), com 15 estações."
         }
-      ]
+      ],
+      "description": "Ligará Brasilândia a São Joaquim, com 15 estações. Seis já operam, de João Paulo I a Perdizes."
     },
     {
       "id": "7",
@@ -291,7 +274,8 @@
           "text": "Fim do Serviço 710: a linha passa a terminar em Palmeiras–Barra Funda, e não mais na Luz.",
           "sourceUrl": "https://www.dgabc.com.br/Noticia/4253790/linha-10-turquesa-da-cptm-passa-a-ter-a-barra-funda-como-terminal-nesta-quinta-28"
         }
-      ]
+      ],
+      "description": "Liga Palmeiras–Barra Funda a Jundiaí."
     },
     {
       "id": "8",
@@ -336,7 +320,8 @@
           "sourceUrl": "https://www.al.sp.gov.br/noticia/?id=493263"
         }
       ],
-      "serviceSummary": "Júlio Prestes ↔ Itapevi · extensão Itapevi ↔ Amador Bueno"
+      "serviceSummary": "Júlio Prestes ↔ Itapevi · extensão Itapevi ↔ Amador Bueno",
+      "description": "Liga Júlio Prestes a Itapevi, com extensão operacional até Amador Bueno."
     },
     {
       "id": "9",
@@ -378,7 +363,8 @@
           "text": "Varginha passa a funcionar em horário integral, com viagens diretas desde Osasco.",
           "sourceUrl": "https://diariodotransporte.com.br/2025/10/24/estacao-varginha-da-linha-9-esmeralda-inicia-atendimento-integral-neste-sabado-25/amp/"
         }
-      ]
+      ],
+      "description": "Liga Osasco a Varginha, ao longo do rio Pinheiros."
     },
     {
       "id": "10",
@@ -414,7 +400,8 @@
           "text": "Fim do Serviço 710: a linha passa a terminar em Palmeiras–Barra Funda, passando por Brás e Luz. É a única linha ainda operada pela CPTM.",
           "sourceUrl": "https://www.dgabc.com.br/Noticia/4253790/linha-10-turquesa-da-cptm-passa-a-ter-a-barra-funda-como-terminal-nesta-quinta-28"
         }
-      ]
+      ],
+      "description": "Liga Palmeiras–Barra Funda a Rio Grande da Serra, pelo ABC."
     },
     {
       "id": "11",
@@ -462,7 +449,8 @@
           "text": "Linha volta a operar em toda a extensão, de Estudantes a Palmeiras–Barra Funda.",
           "sourceUrl": "https://diariodotransporte.com.br/2026/01/04/linha-11-coral-volta-a-operar-em-toda-extensao-a-partir-desta-segunda-feira-05/"
         }
-      ]
+      ],
+      "description": "Liga Palmeiras–Barra Funda a Estudantes, em Mogi das Cruzes."
     },
     {
       "id": "12",
@@ -501,7 +489,8 @@
           "text": "Trivia Trens assume as linhas 11, 12 e 13 e o Expresso Aeroporto. Três dias depois, após uma série de falhas, a CPTM volta a operar os ramais.",
           "sourceUrl": "https://diariodotransporte.com.br/2026/07/20/trivia-trens-assume-operacoes-das-linhas-11-coral-12-safira-13-jade-e-servico-expresso-aeroporto-a-partir-desta-terca-feira-21/"
         }
-      ]
+      ],
+      "description": "Liga o Brás a Calmon Viana, em Poá."
     },
     {
       "id": "13",
@@ -530,7 +519,8 @@
           "text": "Trivia Trens assume as linhas 11, 12 e 13 e o Expresso Aeroporto. Três dias depois, após uma série de falhas, a CPTM volta a operar os ramais.",
           "sourceUrl": "https://diariodotransporte.com.br/2026/07/20/trivia-trens-assume-operacoes-das-linhas-11-coral-12-safira-13-jade-e-servico-expresso-aeroporto-a-partir-desta-terca-feira-21/"
         }
-      ]
+      ],
+      "description": "Liga Engenheiro Goulart ao Aeroporto de Guarulhos."
     },
     {
       "id": "15",
@@ -561,19 +551,17 @@
         "l15-jacu-pessego",
         "l15-jardim-marilia",
         "l15-jardim-pedra-branca",
-        "l15-cidade-tiradentes-l15",
+        "cidade-tiradentes",
         "l15-hospital-cidade-tiradentes"
       ],
       "updates": [
         {
-          "date": "2026-05-02",
-          "text": "Monotrilho em expansão na Zona Leste, com extensão prevista até Jacu-Pêssego."
-        },
-        {
-          "date": "2026-02-01",
-          "text": "Trecho atual opera de Vila Prudente a Jardim Colonial."
+          "date": "2026-07-30",
+          "text": "Estação Ipiranga segue em obras, com entrega prevista para 2028. A ligação Vila Prudente ↔ Ipiranga ainda não opera.",
+          "sourceUrl": "https://www.metrocptm.com.br/obras-da-linha-15-prata-ate-ipiranga-segue-com-a-implantacao-de-pilares/"
         }
-      ]
+      ],
+      "description": "Monotrilho da Zona Leste, de Vila Prudente a Jardim Colonial. Extensões em obras até Ipiranga e Jacu-Pêssego."
     },
     {
       "id": "17",
@@ -668,7 +656,8 @@
           ]
         }
       ],
-      "serviceSummary": "Morumbi ↔ Aeroporto de Congonhas / Washington Luís"
+      "serviceSummary": "Morumbi ↔ Aeroporto de Congonhas / Washington Luís",
+      "description": "Monotrilho da Zona Sul, entre Morumbi, Aeroporto de Congonhas e Washington Luís."
     },
     {
       "id": "19",
@@ -686,12 +675,12 @@
         "campo-belo",
         "l19-jesuino-maciel",
         "l19-alvorada",
-        "l19-helio-pellegrino",
+        "helio-pellegrino",
         "l19-itaim-bibi",
-        "l19-parque-ibirapuera",
-        "l19-jardim-paulista",
+        "parque-ibirapuera",
+        "jardim-paulista",
         "brigadeiro",
-        "l19-bela-vista",
+        "l6-bela-vista",
         "anhangabau",
         "sao-bento",
         "l19-cerealistas",
@@ -710,10 +699,12 @@
       ],
       "updates": [
         {
-          "date": "2026-04-15",
-          "text": "Em contratação: ligará Campo Belo (SP) ao Bosque Maia (Guarulhos), cruzando a região central."
+          "date": "2026-10-16",
+          "text": "Governador diz que os contratos de obras devem ser assinados em breve; o Metrô cita 2027 para o início das obras.",
+          "sourceUrl": "https://www.metrocptm.com.br/linha-19-celeste-teve-ter-contratos-de-obras-assinados-logo-diz-tarcisio/"
         }
-      ]
+      ],
+      "description": "Ligará o Anhangabaú ao Bosque Maia, em Guarulhos. Os contratos de obras ainda não foram assinados."
     },
     {
       "id": "20",
@@ -732,11 +723,11 @@
         "l20-vila-romana",
         "l20-cerro-cora",
         "l20-girassol",
-        "l20-teodoro-sampaio",
+        "teodoro-sampaio",
         "fradique-coutinho",
         "l20-tabapua",
         "l20-jesuino-cardoso",
-        "l20-helio-pellegrino",
+        "helio-pellegrino",
         "moema",
         "l20-rubem-berta",
         "l20-indianopolis",
@@ -745,7 +736,7 @@
         "l20-cursino",
         "l20-jardim-climax",
         "l20-liviero",
-        "l20-taboao-pauliceia",
+        "taboao-pauliceia",
         "l20-rudge-ramos",
         "l20-afonsina",
         "l20-principe-de-gales",
@@ -754,10 +745,12 @@
       ],
       "updates": [
         {
-          "date": "2026-04-15",
-          "text": "Em elaboração (projeto básico): prevista para ligar a Lapa (SP) a Santo André (ABC), atravessando a cidade."
+          "date": "2026-11-05",
+          "text": "Metrô assume a condução das obras e promete início em 2028.",
+          "sourceUrl": "https://www.metrocptm.com.br/metro-de-sp-assume-protagonismo-nas-obras-da-linha-20-rosa-e-promete-inicio-em-2028/"
         }
-      ]
+      ],
+      "description": "Prevista entre a Lapa e Santo André. Em projeto; o Metrô fala em iniciar as obras em 2028."
     },
     {
       "id": "22",
@@ -772,7 +765,7 @@
       "newsQuery": "Linha 22-Marrom Metrô SP",
       "stationOrder": [
         "sumare",
-        "l22-teodoro-sampaio",
+        "teodoro-sampaio",
         "faria-lima",
         "hebraica-reboucas",
         "l22-vital-brasil",
@@ -793,10 +786,12 @@
       ],
       "updates": [
         {
-          "date": "2026-04-15",
-          "text": "Em elaboração (projeto básico): prevista para conectar Cotia/Taboão da Serra à região oeste da capital."
+          "date": "2026-09-02",
+          "sourceUrl": "https://www.metrocptm.com.br/metro-de-sp-traz-mais-detalhes-sobre-as-novas-linhas-21-vinho-22-marrom-e-23-limao/",
+          "text": "Metrô detalha o projeto: cerca de 29 km e 19 estações, entre Cotia e a estação Sumaré."
         }
-      ]
+      ],
+      "description": "Prevista entre Sumaré e Cotia, com 19 estações. Em projeto básico."
     },
     {
       "id": "16",
@@ -810,11 +805,11 @@
       "drawn": true,
       "newsQuery": "Linha 16 Metrô SP",
       "stationOrder": [
-        "l16-teodoro-sampaio",
+        "teodoro-sampaio",
         "oscar-freire",
         "l16-nove-de-julho",
-        "l16-jardim-paulista",
-        "l16-parque-ibirapuera",
+        "jardim-paulista",
+        "parque-ibirapuera",
         "l16-dante-pazzanese",
         "ana-rosa",
         "l16-parque-aclimacao",
@@ -824,24 +819,26 @@
         "l16-vila-bertioga",
         "l16-alvaro-ramos",
         "l16-regente-feijo",
-        "l16-analia-franco",
+        "l2-analia-franco",
         "l16-abel-ferreira",
         "l16-renata",
-        "l16-cipriano-rodrigues",
+        "cipriano-rodrigues",
         "l16-vila-antonieta",
         "l16-rio-das-pedras",
         "l16-jardim-brasilia",
         "l16-santa-marcelina",
         "l16-colonia",
         "l16-fazenda-do-carmo",
-        "l16-cidade-tiradentes"
+        "cidade-tiradentes"
       ],
       "updates": [
         {
-          "date": "2026-04-15",
-          "text": "Em elaboração (projeto básico). Cor e traçado definitivo ainda não oficializados."
+          "date": "2026-11-04",
+          "text": "Governo muda a localização da estação Ana Rosa da linha e cancela desapropriações.",
+          "sourceUrl": "https://www.metrocptm.com.br/governo-muda-localizacao-da-estacao-ana-rosa-da-linha-16-violeta-e-cancela-desapropriacoes/"
         }
-      ]
+      ],
+      "description": "Prevista entre a região de Pinheiros e Cidade Tiradentes. Em estudo, com licenciamento ambiental em análise."
     },
     {
       "id": "24",
@@ -855,12 +852,8 @@
       "drawn": false,
       "newsQuery": "Linha 24 Metrô SP",
       "stationOrder": [],
-      "updates": [
-        {
-          "date": "2026-04-15",
-          "text": "Em estudo funcional (preliminar). Traçado e estações ainda não definidos."
-        }
-      ]
+      "updates": [],
+      "description": "Em estudo preliminar. Traçado e estações ainda não definidos."
     },
     {
       "id": "25",
@@ -874,12 +867,8 @@
       "drawn": false,
       "newsQuery": "Linha 25 Metrô SP",
       "stationOrder": [],
-      "updates": [
-        {
-          "date": "2026-04-15",
-          "text": "Em estudo funcional (preliminar). Traçado e estações ainda não definidos."
-        }
-      ]
+      "updates": [],
+      "description": "Em estudo preliminar. Traçado e estações ainda não definidos."
     },
     {
       "id": "26",
@@ -893,12 +882,8 @@
       "drawn": false,
       "newsQuery": "Linha 26 Metrô SP",
       "stationOrder": [],
-      "updates": [
-        {
-          "date": "2026-04-15",
-          "text": "Em estudo preliminar (especulativo). Traçado e estações ainda não definidos."
-        }
-      ]
+      "updates": [],
+      "description": "Em estudo preliminar. Traçado e estações ainda não definidos."
     },
     {
       "id": "21",
@@ -913,19 +898,26 @@
       "newsQuery": "Linha 21-Vinho Metrô SP",
       "stationOrder": [
         "l21-diadema",
-        "l21-taboao-pauliceia",
+        "taboao-pauliceia",
         "l21-estrada-das-lagrimas",
-        "l21-sao-caetano-do-sul",
-        "l21-sao-lucas-l21",
-        "l21-cipriano-rodrigues-l21",
+        "sao-caetano",
+        "sao-lucas",
+        "cipriano-rodrigues",
         "l21-aricanduva-parque-do-carmo"
       ],
       "updates": [
         {
-          "date": "2026-04-15",
-          "text": "Novo eixo em estudo (Diadema ↔ Aricanduva), perimetral leste. Estações aproximadas."
+          "date": "2026-11-24",
+          "text": "Depois de uma licitação fracassada, o Metrô relança a disputa pelo anteprojeto.",
+          "sourceUrl": "https://www.metrocptm.com.br/apos-licitacao-fracassar-metro-relanca-disputa-pelo-anteprojeto-da-linha-21-vinho/"
+        },
+        {
+          "date": "2026-09-02",
+          "sourceUrl": "https://www.metrocptm.com.br/metro-de-sp-traz-mais-detalhes-sobre-as-novas-linhas-21-vinho-22-marrom-e-23-limao/",
+          "text": "Metrô detalha o projeto: 23,3 km e 21 estações, com cinco conexões com outras linhas."
         }
-      ]
+      ],
+      "description": "Prevista entre Diadema e a região do Parque do Carmo, com 21 estações. As sete do mapa são indicativas."
     },
     {
       "id": "23",
@@ -936,23 +928,22 @@
       "operator": "metro",
       "kind": "metro",
       "status": "estudo",
-      "drawn": true,
+      "drawn": false,
       "newsQuery": "Linha 23-Limão Metrô SP",
-      "stationOrder": [
-        "l23-cohab-raposo",
-        "l23-osasco-l23",
-        "l23-presidente-altino-l23",
-        "l23-lapa-l23",
-        "l23-barra-funda-l23",
-        "l23-pari",
-        "l23-tatuape-l23"
-      ],
+      "stationOrder": [],
       "updates": [
         {
-          "date": "2026-04-15",
-          "text": "Em estudo (Cohab Raposo ↔ Osasco ↔ Tatuapé). Estações aproximadas."
+          "date": "2026-09-02",
+          "sourceUrl": "https://www.metrocptm.com.br/metro-de-sp-traz-mais-detalhes-sobre-as-novas-linhas-21-vinho-22-marrom-e-23-limao/",
+          "text": "Metrô detalha o projeto: 32,5 km e 27 estações, com conexões com 12 linhas."
+        },
+        {
+          "date": "2026-04-17",
+          "text": "Divulgadas 19 das estações previstas, de Tatuapé a Mutinga, com integrações em Santo Eduardo (19), Santana (1) e Itaberaba (6).",
+          "sourceUrl": "https://www.metrocptm.com.br/quais-sao-as-estacoes-previstas-na-linha-23-limao-do-metro/"
         }
-      ]
+      ],
+      "description": "Arco previsto do oeste da Grande São Paulo ao Tatuapé, com 27 estações, passando por Pirituba, Itaberaba e Santana. As estações ainda não têm localização publicada; por isso a linha não está desenhada no mapa."
     },
     {
       "id": "tic-norte",
@@ -973,10 +964,12 @@
       ],
       "updates": [
         {
-          "date": "2026-04-01",
-          "text": "TIC Norte (SP–Campinas) — trem intercidades em planejamento/contratação. Traçado e estações aproximados."
+          "date": "2026-10-10",
+          "text": "Obras de modernização da Linha 7 e de implantação do TIC Eixo Norte em andamento.",
+          "sourceUrl": "https://diariodotransporte.com.br/2026/10/10/linha-7-rubi-tera-operacao-diferenciada-neste-domingo-11/"
         }
-      ]
+      ],
+      "description": "Trem expresso previsto entre São Paulo e Campinas, com parada em Jundiaí."
     },
     {
       "id": "tim",
@@ -997,12 +990,8 @@
         "ltim-valinhos",
         "ltic-norte-campinas"
       ],
-      "updates": [
-        {
-          "date": "2026-04-01",
-          "text": "Trem Intermetropolitano (Jundiaí–Campinas) — trem intercidades em planejamento/contratação. Traçado e estações aproximados."
-        }
-      ]
+      "updates": [],
+      "description": "Trem parador previsto entre Jundiaí e Campinas, parte da concessão do TIC Eixo Norte."
     },
     {
       "id": "tic-oeste",
@@ -1023,12 +1012,8 @@
         "ltic-oeste-sao-roque",
         "ltic-oeste-sorocaba"
       ],
-      "updates": [
-        {
-          "date": "2026-04-01",
-          "text": "TIC Oeste (SP–Sorocaba) — trem intercidades em planejamento/contratação. Traçado e estações aproximados."
-        }
-      ]
+      "updates": [],
+      "description": "Trem intercidades previsto entre São Paulo e Sorocaba."
     }
   ],
   "stations": [
@@ -2673,9 +2658,10 @@
       "id": "sao-lucas",
       "name": "São Lucas",
       "lineIds": [
-        "15"
+        "15",
+        "21"
       ],
-      "interchange": false,
+      "interchange": true,
       "schematic": {
         "x": 1137.2,
         "y": 894
@@ -2689,6 +2675,9 @@
       "labelOffset": {
         "x": 0,
         "y": 20
+      },
+      "linePhases": {
+        "21": "especulacao"
       }
     },
     {
@@ -3454,9 +3443,10 @@
       "id": "sao-caetano",
       "name": "São Caetano do Sul–Prefeito Walter Braido",
       "lineIds": [
-        "10"
+        "10",
+        "21"
       ],
-      "interchange": false,
+      "interchange": true,
       "schematic": {
         "x": 1077.2,
         "y": 920
@@ -3470,6 +3460,9 @@
       "labelOffset": {
         "x": 12,
         "y": 0
+      },
+      "linePhases": {
+        "21": "especulacao"
       }
     },
     {
@@ -4616,7 +4609,7 @@
       },
       "labelTier": 1,
       "phase": "construcao",
-      "eta": "fim de 2026"
+      "eta": "janeiro de 2027"
     },
     {
       "id": "l6-maristela",
@@ -4654,7 +4647,7 @@
       },
       "labelTier": 3,
       "phase": "construcao",
-      "eta": "fim de 2026"
+      "eta": "janeiro de 2027"
     },
     {
       "id": "l6-joao-paulo-i",
@@ -4791,8 +4784,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 770.6,
-        "y": 488.6
+        "x": 745.7,
+        "y": 474
       },
       "geo": {
         "lat": -23.557,
@@ -4806,12 +4799,13 @@
       "id": "l6-bela-vista",
       "name": "Bela Vista",
       "lineIds": [
-        "6"
+        "6",
+        "19"
       ],
-      "interchange": false,
+      "interchange": true,
       "schematic": {
-        "x": 800.7,
-        "y": 506.3
+        "x": 776.2,
+        "y": 491.9
       },
       "geo": {
         "lat": -23.562,
@@ -4819,7 +4813,10 @@
       },
       "labelTier": 3,
       "phase": "construcao",
-      "eta": "2º semestre de 2027"
+      "eta": "2º semestre de 2027",
+      "linePhases": {
+        "19": "especulacao"
+      }
     },
     {
       "id": "l15-boa-esperanca",
@@ -4896,12 +4893,13 @@
       "phase": "estudo"
     },
     {
-      "id": "l15-cidade-tiradentes-l15",
-      "name": "Cidade Tiradentes (L15)",
+      "id": "cidade-tiradentes",
+      "name": "Cidade Tiradentes",
       "lineIds": [
-        "15"
+        "15",
+        "16"
       ],
-      "interchange": false,
+      "interchange": true,
       "schematic": {
         "x": 1655.6,
         "y": 812.6
@@ -4910,7 +4908,7 @@
         "lat": -23.58,
         "lng": -46.42
       },
-      "labelTier": 3,
+      "labelTier": 1,
       "phase": "estudo"
     },
     {
@@ -4932,15 +4930,17 @@
       "phase": "estudo"
     },
     {
-      "id": "l16-teodoro-sampaio",
+      "id": "teodoro-sampaio",
       "name": "Teodoro Sampaio",
       "lineIds": [
-        "16"
+        "16",
+        "20",
+        "22"
       ],
-      "interchange": false,
+      "interchange": true,
       "schematic": {
-        "x": 619.9,
-        "y": 499.5
+        "x": 591.6,
+        "y": 518
       },
       "geo": {
         "lat": -23.555,
@@ -4957,8 +4957,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 689.2,
-        "y": 535.6
+        "x": 712.9,
+        "y": 555.2
       },
       "geo": {
         "lat": -23.567,
@@ -4968,40 +4968,48 @@
       "phase": "estudo"
     },
     {
-      "id": "l16-jardim-paulista",
+      "id": "jardim-paulista",
       "name": "Jardim Paulista",
       "lineIds": [
-        "16"
+        "16",
+        "19"
       ],
-      "interchange": false,
+      "interchange": true,
       "schematic": {
-        "x": 711.7,
-        "y": 552.2
+        "x": 768.6,
+        "y": 598.3
       },
       "geo": {
         "lat": -23.572,
         "lng": -46.652
       },
       "labelTier": 3,
-      "phase": "estudo"
+      "phase": "estudo",
+      "linePhases": {
+        "19": "especulacao"
+      }
     },
     {
-      "id": "l16-parque-ibirapuera",
+      "id": "parque-ibirapuera",
       "name": "Parque Ibirapuera",
       "lineIds": [
-        "16"
+        "16",
+        "19"
       ],
-      "interchange": false,
+      "interchange": true,
       "schematic": {
-        "x": 745.3,
-        "y": 577
+        "x": 760.1,
+        "y": 644.6
       },
       "geo": {
         "lat": -23.585,
         "lng": -46.655
       },
       "labelTier": 2,
-      "phase": "estudo"
+      "phase": "estudo",
+      "linePhases": {
+        "19": "especulacao"
+      }
     },
     {
       "id": "l16-dante-pazzanese",
@@ -5011,8 +5019,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 779.7,
-        "y": 602.3
+        "x": 788.7,
+        "y": 637.3
       },
       "geo": {
         "lat": -23.595,
@@ -5029,8 +5037,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 834.9,
-        "y": 600.2
+        "x": 850,
+        "y": 637.8
       },
       "geo": {
         "lat": -23.572,
@@ -5047,8 +5055,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 882.4,
-        "y": 633
+        "x": 882.8,
+        "y": 645.7
       },
       "geo": {
         "lat": -23.585,
@@ -5065,8 +5073,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 904.2,
-        "y": 615.8
+        "x": 915.6,
+        "y": 653.5
       },
       "geo": {
         "lat": -23.58,
@@ -5083,8 +5091,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 925.2,
-        "y": 583.8
+        "x": 948.4,
+        "y": 661.3
       },
       "geo": {
         "lat": -23.57,
@@ -5101,8 +5109,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 935.8,
-        "y": 570.8
+        "x": 981.1,
+        "y": 669.1
       },
       "geo": {
         "lat": -23.566,
@@ -5119,8 +5127,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 950.7,
-        "y": 551.4
+        "x": 1013.9,
+        "y": 677
       },
       "geo": {
         "lat": -23.56,
@@ -5137,30 +5145,12 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 980.1,
-        "y": 548
+        "x": 1046.7,
+        "y": 684.8
       },
       "geo": {
         "lat": -23.56,
         "lng": -46.565
-      },
-      "labelTier": 3,
-      "phase": "estudo"
-    },
-    {
-      "id": "l16-analia-franco",
-      "name": "Anália Franco",
-      "lineIds": [
-        "16"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 987.9,
-        "y": 564.8
-      },
-      "geo": {
-        "lat": -23.566,
-        "lng": -46.562
       },
       "labelTier": 3,
       "phase": "estudo"
@@ -5173,8 +5163,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1003.9,
-        "y": 565.9
+        "x": 1137.1,
+        "y": 704.6
       },
       "geo": {
         "lat": -23.567,
@@ -5191,8 +5181,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1018.9,
-        "y": 549.4
+        "x": 1194.7,
+        "y": 716.6
       },
       "geo": {
         "lat": -23.562,
@@ -5202,22 +5192,26 @@
       "phase": "estudo"
     },
     {
-      "id": "l16-cipriano-rodrigues",
+      "id": "cipriano-rodrigues",
       "name": "Cipriano Rodrigues",
       "lineIds": [
-        "16"
+        "16",
+        "21"
       ],
-      "interchange": false,
+      "interchange": true,
       "schematic": {
-        "x": 1036.7,
-        "y": 541.4
+        "x": 1252.3,
+        "y": 728.6
       },
       "geo": {
         "lat": -23.56,
         "lng": -46.54
       },
       "labelTier": 3,
-      "phase": "estudo"
+      "phase": "estudo",
+      "linePhases": {
+        "21": "especulacao"
+      }
     },
     {
       "id": "l16-vila-antonieta",
@@ -5227,8 +5221,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1059,
-        "y": 532.9
+        "x": 1309.9,
+        "y": 740.6
       },
       "geo": {
         "lat": -23.558,
@@ -5245,8 +5239,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1086.2,
-        "y": 529.8
+        "x": 1367.6,
+        "y": 752.6
       },
       "geo": {
         "lat": -23.558,
@@ -5263,8 +5257,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1115.4,
-        "y": 523.5
+        "x": 1425.2,
+        "y": 764.6
       },
       "geo": {
         "lat": -23.557,
@@ -5281,8 +5275,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1149.1,
-        "y": 513.7
+        "x": 1482.8,
+        "y": 776.6
       },
       "geo": {
         "lat": -23.555,
@@ -5299,8 +5293,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1183.9,
-        "y": 524.4
+        "x": 1540.4,
+        "y": 788.6
       },
       "geo": {
         "lat": -23.56,
@@ -5317,32 +5311,14 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1207.3,
-        "y": 536.4
+        "x": 1598,
+        "y": 800.6
       },
       "geo": {
         "lat": -23.565,
         "lng": -46.465
       },
       "labelTier": 3,
-      "phase": "estudo"
-    },
-    {
-      "id": "l16-cidade-tiradentes",
-      "name": "Cidade Tiradentes",
-      "lineIds": [
-        "16"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 1231.7,
-        "y": 563.1
-      },
-      "geo": {
-        "lat": -23.575,
-        "lng": -46.455
-      },
-      "labelTier": 1,
       "phase": "estudo"
     },
     {
@@ -5669,8 +5645,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 729.2,
-        "y": 811.4
+        "x": 725.8,
+        "y": 829.7
       },
       "geo": {
         "lat": -23.615,
@@ -5687,30 +5663,12 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 736.5,
-        "y": 771.6
+        "x": 734.3,
+        "y": 783.4
       },
       "geo": {
         "lat": -23.605,
         "lng": -46.665
-      },
-      "labelTier": 3,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l19-helio-pellegrino",
-      "name": "Hélio Pellegrino",
-      "lineIds": [
-        "19"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 740.7,
-        "y": 748.9
-      },
-      "geo": {
-        "lat": -23.6,
-        "lng": -46.668
       },
       "labelTier": 3,
       "phase": "especulacao"
@@ -5723,66 +5681,12 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 749.5,
-        "y": 701.6
+        "x": 751.5,
+        "y": 690.9
       },
       "geo": {
         "lat": -23.59,
         "lng": -46.675
-      },
-      "labelTier": 3,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l19-parque-ibirapuera",
-      "name": "Parque Ibirapuera",
-      "lineIds": [
-        "19"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 762.7,
-        "y": 630.5
-      },
-      "geo": {
-        "lat": -23.586,
-        "lng": -46.656
-      },
-      "labelTier": 3,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l19-jardim-paulista",
-      "name": "Jardim Paulista",
-      "lineIds": [
-        "19"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 772.4,
-        "y": 577.7
-      },
-      "geo": {
-        "lat": -23.573,
-        "lng": -46.653
-      },
-      "labelTier": 3,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l19-bela-vista",
-      "name": "Bela Vista",
-      "lineIds": [
-        "19"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 776.4,
-        "y": 506.6
-      },
-      "geo": {
-        "lat": -23.56,
-        "lng": -46.645
       },
       "labelTier": 3,
       "phase": "especulacao"
@@ -6029,8 +5933,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 574.3,
-        "y": 404.5
+        "x": 563,
+        "y": 420
       },
       "geo": {
         "lat": -23.525,
@@ -6047,8 +5951,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 584.8,
-        "y": 440.4
+        "x": 560,
+        "y": 466
       },
       "geo": {
         "lat": -23.535,
@@ -6065,30 +5969,12 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 595,
-        "y": 475.7
+        "x": 566,
+        "y": 488
       },
       "geo": {
         "lat": -23.545,
         "lng": -46.69
-      },
-      "labelTier": 3,
-      "phase": "estudo"
-    },
-    {
-      "id": "l20-teodoro-sampaio",
-      "name": "Teodoro Sampaio",
-      "lineIds": [
-        "20"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 605.7,
-        "y": 512.4
-      },
-      "geo": {
-        "lat": -23.5555,
-        "lng": -46.6885
       },
       "labelTier": 3,
       "phase": "estudo"
@@ -6101,8 +5987,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 684,
-        "y": 674.2
+        "x": 659.1,
+        "y": 613.7
       },
       "geo": {
         "lat": -23.585,
@@ -6119,8 +6005,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 719.7,
-        "y": 739.4
+        "x": 701,
+        "y": 675.4
       },
       "geo": {
         "lat": -23.595,
@@ -6130,22 +6016,26 @@
       "phase": "estudo"
     },
     {
-      "id": "l20-helio-pellegrino",
+      "id": "helio-pellegrino",
       "name": "Hélio Pellegrino",
       "lineIds": [
-        "20"
+        "20",
+        "19"
       ],
-      "interchange": false,
+      "interchange": true,
       "schematic": {
-        "x": 742.5,
-        "y": 781.2
+        "x": 742.9,
+        "y": 737.1
       },
       "geo": {
         "lat": -23.601,
         "lng": -46.666
       },
       "labelTier": 3,
-      "phase": "estudo"
+      "phase": "estudo",
+      "linePhases": {
+        "19": "especulacao"
+      }
     },
     {
       "id": "l20-rubem-berta",
@@ -6155,8 +6045,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 791.3,
-        "y": 793.2
+        "x": 777.2,
+        "y": 799.3
       },
       "geo": {
         "lat": -23.608,
@@ -6173,8 +6063,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 804.1,
-        "y": 787.7
+        "x": 797.2,
+        "y": 790.7
       },
       "geo": {
         "lat": -23.612,
@@ -6191,8 +6081,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 838.4,
-        "y": 796.4
+        "x": 849.2,
+        "y": 803.8
       },
       "geo": {
         "lat": -23.625,
@@ -6209,8 +6099,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 866.7,
-        "y": 815.7
+        "x": 881.2,
+        "y": 825.6
       },
       "geo": {
         "lat": -23.63,
@@ -6227,8 +6117,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 899.7,
-        "y": 838.2
+        "x": 913.2,
+        "y": 847.4
       },
       "geo": {
         "lat": -23.638,
@@ -6245,8 +6135,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 941.6,
-        "y": 866.8
+        "x": 945.2,
+        "y": 869.2
       },
       "geo": {
         "lat": -23.645,
@@ -6256,22 +6146,26 @@
       "phase": "estudo"
     },
     {
-      "id": "l20-taboao-pauliceia",
+      "id": "taboao-pauliceia",
       "name": "Taboão-Paulicéia",
       "lineIds": [
-        "20"
+        "20",
+        "21"
       ],
-      "interchange": false,
+      "interchange": true,
       "schematic": {
-        "x": 1005.9,
-        "y": 910.6
+        "x": 977.2,
+        "y": 891
       },
       "geo": {
         "lat": -23.66,
         "lng": -46.58
       },
       "labelTier": 3,
-      "phase": "estudo"
+      "phase": "estudo",
+      "linePhases": {
+        "21": "especulacao"
+      }
     },
     {
       "id": "l20-rudge-ramos",
@@ -6281,8 +6175,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1045.6,
-        "y": 937.6
+        "x": 1009.2,
+        "y": 912.8
       },
       "geo": {
         "lat": -23.665,
@@ -6299,8 +6193,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1082.9,
-        "y": 963
+        "x": 1041.2,
+        "y": 934.6
       },
       "geo": {
         "lat": -23.665,
@@ -6317,8 +6211,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1111.3,
-        "y": 982.3
+        "x": 1073.2,
+        "y": 956.4
       },
       "geo": {
         "lat": -23.66,
@@ -6335,8 +6229,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1126.2,
-        "y": 992.5
+        "x": 1105.2,
+        "y": 978.2
       },
       "geo": {
         "lat": -23.657,
@@ -6353,32 +6247,14 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 873.4,
-        "y": 989.3
+        "x": 891,
+        "y": 977.7
       },
       "geo": {
         "lat": -23.686,
         "lng": -46.62
       },
       "labelTier": 1,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l21-taboao-pauliceia",
-      "name": "Taboão-Paulicéia",
-      "lineIds": [
-        "21"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 959.6,
-        "y": 902.6
-      },
-      "geo": {
-        "lat": -23.66,
-        "lng": -46.58
-      },
-      "labelTier": 3,
       "phase": "especulacao"
     },
     {
@@ -6389,66 +6265,12 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1001.5,
-        "y": 838.7
+        "x": 1027.2,
+        "y": 905.5
       },
       "geo": {
         "lat": -23.64,
         "lng": -46.56
-      },
-      "labelTier": 3,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l21-sao-caetano-do-sul",
-      "name": "São Caetano do Sul",
-      "lineIds": [
-        "21"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 1010.3,
-        "y": 793.4
-      },
-      "geo": {
-        "lat": -23.625,
-        "lng": -46.555
-      },
-      "labelTier": 3,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l21-sao-lucas-l21",
-      "name": "São Lucas (L21)",
-      "lineIds": [
-        "21"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 959.2,
-        "y": 696
-      },
-      "geo": {
-        "lat": -23.59,
-        "lng": -46.575
-      },
-      "labelTier": 3,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l21-cipriano-rodrigues-l21",
-      "name": "Cipriano Rodrigues (L21)",
-      "lineIds": [
-        "21"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 1047.2,
-        "y": 641.6
-      },
-      "geo": {
-        "lat": -23.575,
-        "lng": -46.535
       },
       "labelTier": 3,
       "phase": "especulacao"
@@ -6461,8 +6283,8 @@
       ],
       "interchange": false,
       "schematic": {
-        "x": 1077.8,
-        "y": 579
+        "x": 1283.4,
+        "y": 666.3
       },
       "geo": {
         "lat": -23.555,
@@ -6470,24 +6292,6 @@
       },
       "labelTier": 1,
       "phase": "especulacao"
-    },
-    {
-      "id": "l22-teodoro-sampaio",
-      "name": "Teodoro Sampaio",
-      "lineIds": [
-        "22"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 596.2,
-        "y": 497.2
-      },
-      "geo": {
-        "lat": -23.5565,
-        "lng": -46.69
-      },
-      "labelTier": 3,
-      "phase": "estudo"
     },
     {
       "id": "l22-vital-brasil",
@@ -6760,132 +6564,6 @@
       "phase": "estudo"
     },
     {
-      "id": "l23-cohab-raposo",
-      "name": "Cohab Raposo",
-      "lineIds": [
-        "23"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 494.2,
-        "y": 735
-      },
-      "geo": {
-        "lat": -23.585,
-        "lng": -46.78
-      },
-      "labelTier": 1,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l23-osasco-l23",
-      "name": "Osasco (L23)",
-      "lineIds": [
-        "23"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 458.1,
-        "y": 582.8
-      },
-      "geo": {
-        "lat": -23.532,
-        "lng": -46.792
-      },
-      "labelTier": 3,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l23-presidente-altino-l23",
-      "name": "Presidente Altino (L23)",
-      "lineIds": [
-        "23"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 517.7,
-        "y": 587.7
-      },
-      "geo": {
-        "lat": -23.536,
-        "lng": -46.766
-      },
-      "labelTier": 3,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l23-lapa-l23",
-      "name": "Lapa (L23)",
-      "lineIds": [
-        "23"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 664.4,
-        "y": 523.5
-      },
-      "geo": {
-        "lat": -23.52,
-        "lng": -46.7
-      },
-      "labelTier": 3,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l23-barra-funda-l23",
-      "name": "Barra Funda (L23)",
-      "lineIds": [
-        "23"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 744.8,
-        "y": 534.9
-      },
-      "geo": {
-        "lat": -23.527,
-        "lng": -46.665
-      },
-      "labelTier": 3,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l23-pari",
-      "name": "Pari",
-      "lineIds": [
-        "23"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 869.5,
-        "y": 523.4
-      },
-      "geo": {
-        "lat": -23.528,
-        "lng": -46.61
-      },
-      "labelTier": 3,
-      "phase": "especulacao"
-    },
-    {
-      "id": "l23-tatuape-l23",
-      "name": "Tatuapé (L23)",
-      "lineIds": [
-        "23"
-      ],
-      "interchange": false,
-      "schematic": {
-        "x": 948.5,
-        "y": 549.7
-      },
-      "geo": {
-        "lat": -23.54,
-        "lng": -46.576
-      },
-      "labelTier": 1,
-      "phase": "especulacao"
-    },
-    {
       "id": "l2-orfanato",
       "name": "Orfanato",
       "lineIds": [
@@ -6927,9 +6605,10 @@
       "id": "l2-analia-franco",
       "name": "Anália Franco",
       "lineIds": [
-        "2"
+        "2",
+        "16"
       ],
-      "interchange": false,
+      "interchange": true,
       "schematic": {
         "x": 1079.5,
         "y": 692.6
@@ -6940,7 +6619,10 @@
       },
       "labelTier": 3,
       "phase": "construcao",
-      "eta": "2027"
+      "eta": "2027",
+      "linePhases": {
+        "16": "estudo"
+      }
     },
     {
       "id": "l2-vila-formosa",

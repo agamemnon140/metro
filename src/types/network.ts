@@ -91,7 +91,9 @@ export interface Line {
   /** Trechos independentes: não conectar automaticamente o fim de um ao próximo. */
   routes?: { name: string; phase: NonNullable<Station['phase']>; stationIds: string[] }[]
   serviceSummary?: string
-  /** atualizações curadas (mais recentes primeiro) */
+  /** descrição fixa da linha, sem data */
+  description?: string
+  /** marcos: fatos datados e com fonte (mais recentes primeiro) */
   updates: LineUpdate[]
   /** consulta para o deep-link de notícias, ex.: "Linha 6-Laranja Metrô SP" */
   newsQuery: string

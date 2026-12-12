@@ -1,34 +1,19 @@
-import { useMemo } from 'react'
 import type { Line } from '@/types/network'
-import { stationsForLine } from '@/lib/network'
-import { pointFor } from '@/lib/coords'
-import { roundedPath } from '@/lib/geometry'
-import { lineSegments, TRACK_STYLES } from '@/lib/lineSegments'
+import type { LineRun } from '@/lib/linePaths'
+import { TRACK_STYLES } from '@/lib/lineSegments'
 import { useSelection } from '@/hooks/useSelection'
 import { useViewMode } from '@/hooks/useViewMode'
-import { useLayers } from '@/hooks/useLayers'
 
 interface Props {
   line: Line
+  /** trechos já calculados para todas as linhas juntas (lib/linePaths) */
+  runs: LineRun[]
 }
 
-export function LinePath({ line }: Props) {
+export function LinePath({ line, runs }: Props) {
   const selectLine = useSelection((s) => s.selectLine)
   const selection = useSelection((s) => s.selection)
   const mode = useViewMode((s) => s.mode)
-  const layers = useLayers()
-
-  // Trechos contínuos de estações visíveis (um path por trecho). Estações
-  // ocultas (bloco desligado) quebram o traço; cada trecho ganha cantos
-  // arredondados (fillet) — os pontos das estações não mudam.
-  const runs = useMemo(() => {
-    const sts = stationsForLine(line)
-    const radius = mode === 'geographic' ? 5 : 9
-    return lineSegments(line, sts, layers).map((run) => ({
-      d: roundedPath(run.stations.map((s) => pointFor(s, mode)), radius),
-      style: run.style,
-    }))
-  }, [line, mode, layers])
 
   if (!runs.length) return null
 

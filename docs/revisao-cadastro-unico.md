@@ -57,13 +57,39 @@ anteriores.
 - **Operadores e marcos.** TIC Trens (7, TIC Norte, TIM), Trivia Trens (11, 12,
   13), LinhaUni (6). Os textos sem fonte das linhas 2 e 6 a 13 deram lugar a
   marcos datados com link. Previsões da Linha 2: 2027 até Vila Formosa, 2028
-  até a Penha. Linha 6: Brasilândia e Itaberaba–Hospital Vila Penteado para o
-  fim de 2026, o restante para 2027.
+  até a Penha. Linha 6: Brasilândia e Itaberaba–Hospital Vila Penteado para
+  janeiro de 2027, o restante para 2027. Linha 15: Ipiranga em 2028.
 - **Nomes padrão.** "Baldeações e terminais": só contam como baldeação as
   linhas visíveis com as camadas ligadas, e os terminais de cada linha passam a
   ter nome. Antes, estações como Oscar Freire apareciam em destaque por causa
   de linhas futuras ocultas.
 - **Data dos dados** aparece no menu Linhas e no fim do painel de cada linha.
+
+### Segunda rodada (12/12/2026)
+
+- **Integrações previstas das linhas futuras** ficam na estação que já existe,
+  com a fase de cada linha em `linePhases`: Anália Franco (2 e 16), Bela Vista
+  (6 e 19), Cidade Tiradentes (15 e 16), Teodoro Sampaio (16, 20 e 22), Jardim
+  Paulista e Parque Ibirapuera (16 e 19), Hélio Pellegrino (19 e 20),
+  Taboão–Paulicéia (20 e 21), Cipriano Rodrigues (16 e 21), São Lucas (15 e 21)
+  e São Caetano do Sul (10 e 21). Não há mais nome com sufixo "(L23)" ou
+  "(Linha 21)". As estações das linhas 16, 19, 20 e 21 foram redistribuídas por
+  igual entre essas âncoras. O cadastro ficou com 295 estações, 193 em operação.
+- **Linha 23 saiu do mapa.** O traçado publicado é um arco pela zona norte
+  (Tatuapé, Santana, Itaberaba, Pirituba, Mutinga, rumo a Osasco; 27 estações,
+  32,5 km), diferente do que o app desenhava, e não há posição divulgada das
+  estações. A linha continua na lista, com descrição e marcos, sem traçado
+  (`drawn: false`).
+- **Linhas que dividem um trecho correm lado a lado** (`src/lib/linePaths.ts`):
+  a primeira linha na ordem do cadastro fica no eixo e as demais são deslocadas
+  pela largura do traço. Vale para 3, 11 e 12 entre Brás e Tatuapé, 3 e 11 até
+  Corinthians–Itaquera, 10 e 11 entre Brás, Luz e Barra Funda, 1 e 2 entre
+  Paraíso e Ana Rosa, e para os dois modos do mapa.
+- **Descrição e marcos.** Toda linha tem uma `description` de uma ou duas
+  frases, mostrada no topo do painel. "Atualizações" virou "Marcos" e só lista
+  fatos com data e link; linhas sem marco com fonte (1, 3, 4, 5, 24, 25, 26,
+  TIM e TIC Oeste) não mostram a seção.
+- **Notícias** de cada linha vêm do site Metrô CPTM (ver "Feed de notícias").
 
 ### Posições alteradas no diagrama
 
@@ -115,40 +141,66 @@ O desenho continua ilustrativo. Mudou o mínimo para a topologia ficar certa:
   [Diário do Transporte, 21/08/2026](https://diariodotransporte.com.br/2026/08/21/prefeitura-de-sao-paulo-libera-dois-alvaras-relacionados-as-intervencoes-da-linha-2-verde-do-metro/),
   [Diário do Transporte, 30/05/2025](https://diariodotransporte.com.br/2025/05/30/tatuzao-cora-coralina-conclui-primeira-fase-de-escavacao-na-expansao-da-linha-2-verde-do-metro/amp/).
 - Linha 15: 11 estações entre Vila Prudente e Jardim Colonial; estação Ipiranga
-  em obra, com meta de entrega em 2027:
-  [Gazeta de S.Paulo](https://www.gazetasp.com.br/cotidiano/metro-veja-fotos-da-futura-estacao-ipiranga-da-linha-15-prata/).
+  em obra (pilares em implantação), com previsão para 2028:
+  [Metrô CPTM, 30/07/2026](https://www.metrocptm.com.br/obras-da-linha-15-prata-ate-ipiranga-segue-com-a-implantacao-de-pilares/).
+- Linha 6: em 10/11/2026 o governador admitiu novo adiamento de Brasilândia e
+  Itaberaba–Hospital Vila Penteado, para janeiro de 2027:
+  [BNews São Paulo](https://www.bnewssaopaulo.com.br/noticias/politica/tarcisio-de-freitas-admite-novo-adiamento-das-estacoes-brasilandia-e-itaberaba-da-linha-6-laranja.html).
+  Até 12/12/2026 a categoria da linha no Metrô CPTM não registra a abertura.
+- Linhas 16 e 19 a 23: cada marco em `network.json` traz a data e o link da
+  notícia (campo `sourceUrl`), quase todos do Metrô CPTM.
+
+## Feed de notícias
+
+`scripts/fetch-news.mjs` roda antes de cada build (`prebuild`) e grava
+`public/news.json` com as seis notícias mais recentes de cada linha, lidas da
+API pública do WordPress do [Metrô CPTM](https://www.metrocptm.com.br/), que
+publica por categoria ("Linha 6", "Trem Intercidades"). O RSS do site responde
+com erro; a API funciona. O app guarda só título, data e link, e o painel da
+linha mostra cinco, com "Fonte: Metrô CPTM" e a data da busca.
+
+- O build nunca falha por causa do feed. Sem resposta do site, valem as
+  notícias do build anterior (a cópia publicada); sem elas, o painel mostra só
+  o link para a categoria da linha.
+- Só entram links de `metrocptm.com.br`, no script e de novo no app.
+- O workflow de deploy roda todo dia às 06h43 (Brasília) para renovar o feed.
+  O GitHub suspende agendamentos de repositórios públicos sem atividade por 60
+  dias; um push ou "Run workflow" reativa.
+- `news.json` fica fora do git e fora do pré-cache do PWA: o app busca na rede
+  primeiro e usa a última cópia quando está offline.
 
 ## Limites e pendências
 
-- **Ipiranga na Linha 15**: não encontrei notícia de inauguração; a fonte da
-  meta de 2027 é de 2024. Conferir.
-- **Linha 6**: a previsão de Brasilândia e Itaberaba é "fim de 2026". Conferir
-  se abriram antes de publicar.
-- **Ambuitá**: coordenada aproximada, entre Santa Rita e Amador Bueno (a
-  Wikipedia só dá 23°32′S 46°58′W).
-- **Linhas futuras (16, 19 a 23)** não foram revisadas. Integrações previstas
-  entre elas continuam em registros separados, e cópias como "Tatuapé (L23)"
-  mantêm o sufixo no nome. Estão listadas uma a uma no teste "não há estação
-  cadastrada duas vezes", para que novas duplicidades não passem. Fundir esses
-  registros desfaz o traçado projetado dessas linhas no diagrama; é trabalho
-  para quando houver traçado oficial.
-- **Linha 20** ficou ligada à Lapa da Linha 7 para manter o traçado que o
-  diagrama já tinha. É uma escolha de desenho, não um dado do projeto.
-- **Trechos compartilhados** continuam sobrepostos: entre Brás, Luz e Barra
-  Funda a Linha 10 fica por baixo da 11.
-- **Textos das linhas 1, 3, 4 e 5** em "Atualizações" são descrições sem fonte
-  e ficaram como estavam.
-- **Gerador**: `scripts/build-network.mjs` passou a gravar a saída sem revisão
-  em `scripts/data/network.generated.json` e a aplicar as revisões por
-  `scripts/lib/reviews.mjs`, mas não foi executado (`scratch/osm.json` não está
-  no repositório). O arquivo em `scripts/data/` é o `network.json` anterior,
-  que já trazia a revisão da Linha 17; reaplicá-la não muda nada.
+Resolvido na segunda rodada: Ipiranga (segue em obra, 2028), Linha 6 (não
+abriu; janeiro de 2027), duplicidades das linhas futuras, trechos sobrepostos
+e textos sem fonte. Continua em aberto:
+
+- **Linha 6**: quando Brasilândia e Itaberaba–Hospital Vila Penteado abrirem,
+  mudar a fase das duas em `scripts/lib/reviewed-network.mjs` e reaplicar.
+- **Ambuitá**: coordenada aproximada, entre Santa Rita e Amador Bueno. Não há
+  fonte com a posição exata (a Wikipedia só dá 23°32′S 46°58′W; o endereço é
+  Estrada de Araçariguama, 97, Itapevi).
+- **Linhas futuras**: as posições no diagrama e no mapa são indicativas. A
+  Linha 23 não é desenhada (ver acima); dá para incluí-la com posições
+  aproximadas das 19 estações já divulgadas.
+- **Linha 20** segue ligada à Lapa da Linha 7 para manter o traçado do
+  diagrama. É uma escolha de desenho: as notícias sobre a linha (a última de
+  05/11/2026) não detalham a integração.
+- **Gerador**: `scripts/build-network.mjs` foi executado de ponta a ponta com
+  um `scratch/osm.json` reconstruído a partir de
+  `scripts/data/network.generated.json`. A saída passa nos testes de dados e
+  tem os mesmos valores do `network.json` publicado (muda só a ordem dos
+  registros). Não foi executado com um download novo do OpenStreetMap.
+- **Linhas lado a lado**: o deslocamento é calculado por trecho reto. Em
+  trechos com três linhas e curvas fechadas no modo Geográfico pode haver
+  pequenos degraus nas junções.
 
 ## Validação
 
-- `npm run test:data`: 15 testes passaram (4 da Linha 17, 11 novos).
-- `npm run test:ui`: 26 testes passaram no Chrome, em desktop (1440 × 900) e
-  celular estreito (320 × 640). O projeto `iphone` (WebKit) não foi executado
-  nesta revisão.
+- `npm run test:data`: 22 testes (4 da Linha 17, 13 do cadastro, 5 do feed).
+- `npm run test:ui`: 30 testes no Chrome, em desktop (1440 × 900) e celular
+  estreito (320 × 640). O projeto `iphone` (WebKit) roda no GitHub Actions
+  (`.github/workflows/test.yml`), junto com os outros dois.
 - `npm run build`: passou.
-- Inspeção visual do diagrama e do mapa geográfico, com e sem camadas.
+- Inspeção visual do diagrama e do mapa geográfico, com e sem camadas, e do
+  painel de notícias em tema claro e escuro.

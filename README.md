@@ -10,7 +10,8 @@ esquemático ilustrativo, mostrando os cruzamentos entre as linhas.
   o menu Exibição mostra todos.
 - **Clique numa estação** → abre o ponto no **Google Maps** ou **Apple Maps**.
 - **Clique numa linha** → status (operação / construção / expansão / planejamento),
-  atualizações curadas e botão para as **últimas notícias** daquela linha.
+  descrição, marcos com fonte e as **últimas notícias** daquela linha, do site
+  [Metrô CPTM](https://www.metrocptm.com.br/).
 - **PWA**: instalável e funciona offline.
 
 ## Escopo
@@ -28,9 +29,14 @@ React + TypeScript + Vite + Tailwind, diagrama em SVG, pan/zoom com
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm run build      # build de produção (dist/)
+npm run build      # busca as notícias e gera o build de produção (dist/)
 npm run preview    # serve o build
+npm run news       # só atualiza public/news.json
 ```
+
+O feed de notícias é gerado no build a partir do Metrô CPTM e renovado todo dia
+pelo workflow de deploy. Sem rede, o build segue sem a lista. Detalhes em
+[docs/revisao-cadastro-unico.md](./docs/revisao-cadastro-unico.md#feed-de-notícias).
 
 ## Melhorias visuais e verificação
 
@@ -40,6 +46,8 @@ O plano e o andamento estão em [PLANO-VISUAL.md](./PLANO-VISUAL.md).
 npx playwright install chromium webkit  # primeira execução dos testes
 npm run test:ui                         # desktop, celular estreito e iPhone
 ```
+
+Os mesmos testes rodam no GitHub Actions a cada push (`.github/workflows/test.yml`).
 
 Os testes iniciam o servidor de desenvolvimento automaticamente. As capturas
 ficam em `test-results/`.

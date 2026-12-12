@@ -1,10 +1,11 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   TransformWrapper,
   TransformComponent,
 } from 'react-zoom-pan-pinch'
 import { drawnLines, drawnStations } from '@/lib/network'
 import { pointFor, viewBoxFor } from '@/lib/coords'
+import { buildLinePaths } from '@/lib/linePaths'
 import { useZoom } from '@/hooks/useZoomLevel'
 import { useSelection } from '@/hooks/useSelection'
 import { useViewMode } from '@/hooks/useViewMode'
@@ -23,6 +24,11 @@ export function NetworkMap() {
   const layers = useLayers()
   const lines = drawnLines(layers)
   const stations = drawnStations(layers)
+  const { construction, study, speculation, intercity } = layers
+  const paths = useMemo(
+    () => buildLinePaths(drawnLines({ construction, study, speculation, intercity }), mode, { construction, study, speculation, intercity }),
+    [mode, construction, study, speculation, intercity],
+  )
   const defaultBox = viewBoxFor(mode)
   const points = stations.map((s) => pointFor(s, mode))
   const fitGeographic = mode === 'geographic' && points.length > 0
@@ -81,7 +87,7 @@ export function NetworkMap() {
               <RiversLayer mode={mode} />
               <g>
                 {lines.map((line) => (
-                  <LinePath key={line.id} line={line} />
+                  <LinePath key={line.id} line={line} runs={paths.get(line.id) ?? []} />
                 ))}
               </g>
               <TransfersLayer stations={stations} />

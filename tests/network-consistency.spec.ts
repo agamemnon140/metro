@@ -92,3 +92,46 @@ test('painel informa a data dos dados', async ({ page }, testInfo) => {
   if (testInfo.project.name !== 'desktop') await page.getByRole('button', { name: 'Ver detalhes', exact: true }).click()
   await expect(panel).toContainText(/Dados da rede revisados em \d{2}\/\d{2}\/\d{4}/)
 })
+
+test('painel lista as notícias da linha vindas do Metrô CPTM', async ({ page }, testInfo) => {
+  await page.route('**/news.json', (route) => route.fulfill({
+    json: {
+      fetchedAt: '2026-12-12T09:43:00.000Z',
+      source: { name: 'Metrô CPTM', url: 'https://www.metrocptm.com.br/' },
+      lines: {
+        6: [
+          { title: 'Notícia de exemplo da Linha 6', date: '2026-11-21', url: 'https://www.metrocptm.com.br/noticia-de-exemplo/' },
+          { title: 'Link de fora não aparece', date: '2026-11-20', url: 'https://exemplo.com/x' },
+        ],
+      },
+    },
+  }))
+  await page.goto('/')
+  const panel = await openLine(page, /^6 Laranja/)
+  if (testInfo.project.name !== 'desktop') await page.getByRole('button', { name: 'Ver detalhes', exact: true }).click()
+  const news = panel.getByRole('region', { name: 'Notícias da linha' })
+  const headline = news.getByRole('link', { name: /Notícia de exemplo da Linha 6/ })
+  await expect(headline).toHaveAttribute('href', 'https://www.metrocptm.com.br/noticia-de-exemplo/')
+  await expect(headline).toContainText('21/11/2026')
+  await expect(news).toContainText('Fonte: Metrô CPTM · atualizado em 12/12/2026')
+  await expect(news.getByRole('link', { name: /Link de fora/ })).toHaveCount(0)
+  await expect(news.getByRole('link', { name: /Mais notícias no Metrô CPTM/ })).toHaveAttribute('href', 'https://www.metrocptm.com.br/category/linha-6/')
+  await page.screenshot({ path: testInfo.outputPath('noticias.png') })
+  // Linha sem notícias no arquivo: só os links de saída.
+  await page.keyboard.press('Escape')
+  const other = await openLine(page, /^1 Azul/)
+  if (testInfo.project.name !== 'desktop') await page.getByRole('button', { name: 'Ver detalhes', exact: true }).click()
+  await expect(other.getByRole('link', { name: /Ler no Metrô CPTM/ })).toHaveAttribute('href', 'https://www.metrocptm.com.br/category/linha-1/')
+})
+
+test('linhas que dividem um trecho são desenhadas lado a lado', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Diagrama', exact: true }).click()
+  const path = (name: string) => page.locator('svg').getByRole('button', { name, exact: true }).locator('path[opacity]').first().getAttribute('d')
+  const red = await path('Linha Linha 3–Vermelha')
+  const coral = await path('Linha Linha 11–Coral')
+  // A Linha 3 passa por Corinthians–Itaquera no ponto da estação; a 11 corre ao lado.
+  expect(red).toContain('1321.20,440')
+  expect(coral).not.toContain('1321.20,440')
+  expect(coral).toContain('445.10')
+})
