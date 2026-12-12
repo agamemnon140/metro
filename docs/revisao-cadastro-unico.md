@@ -198,9 +198,9 @@ e textos sem fonte. Continua em aberto:
 ## Validação
 
 - `npm run test:data`: 22 testes (4 da Linha 17, 13 do cadastro, 5 do feed).
-- `npm run test:ui`: 30 testes no Chrome, em desktop (1440 × 900) e celular
-  estreito (320 × 640). O projeto `iphone` (WebKit) roda no GitHub Actions
-  (`.github/workflows/test.yml`), junto com os outros dois.
+- `npm run test:ui`: 45 testes no GitHub Actions (`.github/workflows/test.yml`),
+  nos três projetos: desktop (1440 × 900), celular estreito (320 × 640) e
+  `iphone` (WebKit). Localmente, 30 no Chrome (os dois primeiros projetos).
 - `npm run build`: passou.
 - Inspeção visual do diagrama e do mapa geográfico, com e sem camadas, e do
   painel de notícias em tema claro e escuro.
