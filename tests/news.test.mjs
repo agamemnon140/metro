@@ -1,10 +1,11 @@
-// Feed de notícias (scripts/lib/news.mjs): leitura da API do WordPress do Metrô CPTM.
+// Feed de notícias (src/lib/newsParse.mjs): consulta e leitura da API do WordPress do Metrô CPTM.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { categorySlug, categoryUrl, mergeFeed, plainTitle, readFeed, toItems } from '../scripts/lib/news.mjs'
+import { API_BASES, categoryUrl, newsCategory, plainTitle, postsPath, toItems } from '../src/lib/newsParse.mjs'
 
 const network = JSON.parse(readFileSync(new URL('../src/data/network.json', import.meta.url), 'utf8'))
+const line = (id) => network.lines.find((item) => item.id === id)
 
 // Formato real de /wp-json/wp/v2/posts?_fields=id,date,link,title
 const posts = [
@@ -32,46 +33,27 @@ test('itens: só links do site de origem, com data, do mais recente ao mais anti
   assert.equal(items[1].title, 'Como o fim da escala 6×1 pode afetar o metrô, os trens e os ônibus')
   assert.equal(items[2].title, 'Exemplo com “aspas” & marcação')
   assert.equal(items[0].date, '2026-12-12')
-  assert.deepEqual(toItems(posts, 1).length, 1)
-  assert.deepEqual(toItems({ code: 'rest_error' }), [])
+  assert.deepEqual(Object.keys(items[0]), ['title', 'date', 'url'])
+  assert.equal(toItems(posts, 1).length, 1)
+  // Resposta de erro da API (objeto) ou página HTML de bloqueio: sem itens.
+  assert.deepEqual(toItems({ code: 'rest_forbidden' }), [])
+  assert.deepEqual(toItems('<html>'), [])
 })
 
-test('toda linha numerada e todo trem intercidades tem categoria no site', () => {
-  for (const line of network.lines) {
-    const slug = categorySlug(line)
-    assert.ok(slug, `Linha ${line.id} sem categoria`)
-    assert.equal(categoryUrl(line), `https://www.metrocptm.com.br/category/${slug}/`)
+test('cada linha aponta para a sua categoria no site; sem categoria, para a capa', () => {
+  assert.deepEqual(newsCategory(line('6')), { slug: 'linha-6', id: 7 })
+  assert.equal(categoryUrl(line('6')), 'https://www.metrocptm.com.br/category/linha-6/')
+  assert.equal(postsPath(line('6')), '/posts?categories=7&per_page=5&_fields=id,date,link,title')
+  assert.equal(newsCategory(line('24')).id, 2737)
+  for (const id of ['tic-norte', 'tim', 'tic-oeste']) {
+    assert.equal(categoryUrl(line(id)), 'https://www.metrocptm.com.br/category/trem-intercidades/')
+    assert.equal(postsPath(line(id)), '/posts?categories=481&per_page=5&_fields=id,date,link,title')
   }
-  assert.equal(categorySlug(network.lines.find((line) => line.id === '6')), 'linha-6')
-  assert.equal(categorySlug(network.lines.find((line) => line.id === 'tic-norte')), 'trem-intercidades')
-})
-
-test('linha cuja busca falhou mantém as notícias anteriores', () => {
-  const previous = { fetchedAt: '2026-12-11T09:00:00.000Z', lines: { 1: [{ title: 'antiga', date: '2026-12-01', url: 'https://www.metrocptm.com.br/x/' }], 2: [] } }
-  const feed = mergeFeed(previous, { 1: null, 2: toItems(posts) }, '2026-12-12T09:00:00.000Z')
-  assert.equal(feed.lines[1][0].title, 'antiga')
-  assert.equal(feed.lines[2].length, 3)
-  assert.equal(feed.fetchedAt, '2026-12-12T09:00:00.000Z')
-  assert.equal(mergeFeed(previous, { 1: null }, '2026-12-12T09:00:00.000Z').fetchedAt, previous.fetchedAt)
-  assert.equal(feed.source.name, 'Metrô CPTM')
-})
-
-test('arquivo já gravado é relido com as mesmas regras; vazio ou inválido não serve de base', () => {
-  const stored = {
-    fetchedAt: '2026-12-11T09:43:00.000Z',
-    lines: {
-      6: [
-        { title: 'Notícia da Linha 6', date: '2026-12-10', url: 'https://www.metrocptm.com.br/n6/' },
-        { title: 'De outro site', date: '2026-12-10', url: 'https://exemplo.com/n/' },
-        { title: 'Data ruim', date: '10/12/2026', url: 'https://www.metrocptm.com.br/d/' },
-      ],
-      7: 'não é lista',
-    },
-  }
-  const feed = readFeed(stored)
-  assert.deepEqual(feed.lines, { 6: [{ title: 'Notícia da Linha 6', date: '2026-12-10', url: 'https://www.metrocptm.com.br/n6/' }] })
-  assert.equal(feed.fetchedAt, stored.fetchedAt)
-  assert.equal(readFeed({ fetchedAt: null, lines: {} }), null)
-  assert.equal(readFeed('<html>'), null)
-  assert.equal(readFeed(null), null)
+  // O site não tem categoria para a Linha 26.
+  assert.equal(newsCategory(line('26')), null)
+  assert.equal(postsPath(line('26')), null)
+  assert.equal(categoryUrl(line('26')), 'https://www.metrocptm.com.br/')
+  const without = network.lines.filter((item) => !newsCategory(item)).map((item) => item.id)
+  assert.deepEqual(without, ['26'])
+  for (const base of API_BASES) assert.match(base, /^https:\/\/(www\.)?metrocptm\.com\.br\/wp-json\/wp\/v2$/)
 })

@@ -1,5 +1,5 @@
-import { expect, test } from '@playwright/test'
-import type { Page } from '@playwright/test'
+import { expect, test } from './fixtures'
+import type { Page } from './fixtures'
 
 // Cadastro único (docs/revisao-cadastro-unico.md): os dois modos do mapa
 // mostram as mesmas estações, e a fase de cada ligação é a da linha.
@@ -93,35 +93,41 @@ test('painel informa a data dos dados', async ({ page }, testInfo) => {
   await expect(panel).toContainText(/Dados da rede revisados em \d{2}\/\d{2}\/\d{4}/)
 })
 
-test('painel lista as notícias da linha vindas do Metrô CPTM', async ({ page }, testInfo) => {
-  await page.route('**/news.json', (route) => route.fulfill({
-    json: {
-      fetchedAt: '2026-12-12T09:43:00.000Z',
-      source: { name: 'Metrô CPTM', url: 'https://www.metrocptm.com.br/' },
-      lines: {
-        6: [
-          { title: 'Notícia de exemplo da Linha 6', date: '2026-11-21', url: 'https://www.metrocptm.com.br/noticia-de-exemplo/' },
-          { title: 'Link de fora não aparece', date: '2026-11-20', url: 'https://exemplo.com/x' },
-        ],
-      },
-    },
-  }))
+test('painel lista as notícias da linha, buscadas no Metrô CPTM', async ({ page }, testInfo) => {
+  const asked: string[] = []
+  await page.route(/\/wp-json\/wp\/v2\/posts/, (route) => {
+    const url = new URL(route.request().url())
+    asked.push(`${url.hostname} ${url.searchParams.get('categories')}`)
+    // Formato da API do WordPress; a Linha 6 é a categoria 7 do site.
+    if (url.searchParams.get('categories') !== '7') return route.fulfill({ status: 403, body: 'Forbidden' })
+    return route.fulfill({
+      headers: { 'access-control-allow-origin': '*' },
+      json: [
+        { id: 1, date: '2026-11-21T09:30:00', link: 'https://www.metrocptm.com.br/noticia-de-exemplo/', title: { rendered: 'Notícia de exemplo da Linha 6 &#8211; teste' } },
+        { id: 2, date: '2026-11-20T09:30:00', link: 'https://exemplo.com/x', title: { rendered: 'Link de fora não aparece' } },
+      ],
+    })
+  })
   await page.goto('/')
   const panel = await openLine(page, /^6 Laranja/)
   if (testInfo.project.name !== 'desktop') await page.getByRole('button', { name: 'Ver detalhes', exact: true }).click()
   const news = panel.getByRole('region', { name: 'Notícias da linha' })
-  const headline = news.getByRole('link', { name: /Notícia de exemplo da Linha 6/ })
+  const headline = news.getByRole('link', { name: /Notícia de exemplo da Linha 6 – teste/ })
   await expect(headline).toHaveAttribute('href', 'https://www.metrocptm.com.br/noticia-de-exemplo/')
   await expect(headline).toContainText('21/11/2026')
-  await expect(news).toContainText('Fonte: Metrô CPTM · atualizado em 12/12/2026')
+  await expect(news).toContainText('Fonte: Metrô CPTM')
   await expect(news.getByRole('link', { name: /Link de fora/ })).toHaveCount(0)
   await expect(news.getByRole('link', { name: /Mais notícias no Metrô CPTM/ })).toHaveAttribute('href', 'https://www.metrocptm.com.br/category/linha-6/')
+  expect(asked).toEqual(['www.metrocptm.com.br 7'])
   await page.screenshot({ path: testInfo.outputPath('noticias.png') })
-  // Linha sem notícias no arquivo: só os links de saída.
+
+  // Site recusa (ou está fora do ar): tenta o endereço de reserva e fica só com os links.
   await page.keyboard.press('Escape')
   const other = await openLine(page, /^1 Azul/)
   if (testInfo.project.name !== 'desktop') await page.getByRole('button', { name: 'Ver detalhes', exact: true }).click()
   await expect(other.getByRole('link', { name: /Ler no Metrô CPTM/ })).toHaveAttribute('href', 'https://www.metrocptm.com.br/category/linha-1/')
+  await expect.poll(() => asked).toEqual(['www.metrocptm.com.br 7', 'www.metrocptm.com.br 2', 'metrocptm.com.br 2'])
+  await expect(other.getByRole('region', { name: 'Notícias da linha' }).getByRole('listitem')).toHaveCount(0)
 })
 
 test('linhas que dividem um trecho são desenhadas lado a lado', async ({ page }) => {

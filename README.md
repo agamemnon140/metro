@@ -29,13 +29,12 @@ React + TypeScript + Vite + Tailwind, diagrama em SVG, pan/zoom com
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm run build      # busca as notícias e gera o build de produção (dist/)
+npm run build      # build de produção (dist/)
 npm run preview    # serve o build
-npm run news       # só atualiza public/news.json
 ```
 
-O feed de notícias é gerado no build a partir do Metrô CPTM e renovado todo dia
-pelo workflow de deploy. Sem rede, o build segue sem a lista. Detalhes em
+As notícias de cada linha são buscadas pelo navegador na API pública do Metrô
+CPTM quando o painel abre; sem resposta, ficam só os links. Detalhes em
 [docs/revisao-cadastro-unico.md](./docs/revisao-cadastro-unico.md#feed-de-notícias).
 
 ## Melhorias visuais e verificação

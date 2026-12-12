@@ -1,4 +1,5 @@
 import type { GeoPoint, Line, Station } from '@/types/network'
+import { categoryUrl } from './newsParse.mjs'
 
 // Constrói o termo de busca da estação. Usar o nome torna o link robusto
 // mesmo com coordenadas aproximadas — o Google/Apple conhecem as estações.
@@ -19,13 +20,9 @@ export function appleMapsUrl(station: Station): string {
   return `https://maps.apple.com/?q=${q}&ll=${lat},${lng}`
 }
 
-/**
- * Notícias da linha no Metrô CPTM: o site as publica em categorias
- * ("linha-6", "trem-intercidades"). Mesma regra de scripts/lib/news.mjs.
- */
+/** Página de notícias da linha no Metrô CPTM (categoria "linha-6", "trem-intercidades"…). */
 export function metroCptmLineUrl(line: Pick<Line, 'number' | 'intercity'>): string {
-  const slug = line.intercity ? 'trem-intercidades' : /^\d+$/.test(line.number) ? `linha-${line.number}` : null
-  return slug ? `https://www.metrocptm.com.br/category/${slug}/` : 'https://www.metrocptm.com.br/'
+  return categoryUrl(line)
 }
 
 /** Busca de notícias recentes sobre uma linha (Google News, pt-BR) — secundária. */

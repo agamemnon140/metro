@@ -6,7 +6,7 @@ import { metroCptmLineUrl, googleNewsUrl } from '@/lib/deeplinks'
 import { formatDate } from '@/constants/statusLabels'
 import { OPERATOR_META } from '@/constants/operators'
 import { useSelection } from '@/hooks/useSelection'
-import { useNews } from '@/hooks/useNews'
+import { useLineNews } from '@/hooks/useLineNews'
 import { Panel } from './Panel'
 import { StationRoute } from './StationRoute'
 import { StatusBadge } from '../StatusBadge'
@@ -15,8 +15,7 @@ const INDICATIVE_STATUS = new Set(['contratacao', 'elaboracao', 'estudo'])
 
 export function LinePanel({ line }: { line: Line }) {
   const clear = useSelection((s) => s.clear)
-  const news = useNews()
-  const headlines = (news?.lines[line.id] ?? []).slice(0, 5)
+  const headlines = useLineNews(line)
   const stations = stationsForLine(line)
   // Em operação NESTA linha: extensões em obra e ligações previstas ficam de fora.
   const operating = stations.filter((station) => isOperatingConnection(station, line))
@@ -80,7 +79,7 @@ export function LinePanel({ line }: { line: Line }) {
                 </li>
               ))}
             </ul>
-            <p className="mb-3 px-2 text-xs text-gray-500 dark:text-gray-400">Fonte: {news!.source.name}{news!.fetchedAt ? ` · atualizado em ${formatDate(news!.fetchedAt.slice(0, 10))}` : ''}</p>
+            <p className="mb-3 px-2 text-xs text-gray-500 dark:text-gray-400">Fonte: Metrô CPTM</p>
           </>
         )}
         <div className="flex flex-col gap-2">

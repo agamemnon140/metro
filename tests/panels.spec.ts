@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { expect, test } from './fixtures'
 
 test('percurso mostra conexões e abre a estação com ação de mapa', async ({ page }, testInfo) => {
   await page.goto('/')

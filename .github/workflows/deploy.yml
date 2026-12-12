@@ -3,9 +3,6 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [master]
-  # Diário, 06h43 de Brasília: refaz o build para atualizar o feed de notícias.
-  schedule:
-    - cron: '43 9 * * *'
   workflow_dispatch:
 
 permissions:

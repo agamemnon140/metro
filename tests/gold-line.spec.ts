@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { expect, test } from './fixtures'
 
 test('Linha Ouro inclui Congonhas e Washington Luís sem ativar projetos', async ({ page }) => {
   await page.goto('/')

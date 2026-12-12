@@ -17,13 +17,17 @@ export default defineConfig(({ command }) => {
         includeAssets: ['favicon.svg', 'icons/apple-touch-icon.png'],
         workbox: {
           globPatterns: ['**/*.{js,css,html,svg,png,woff2,json}'],
-          // O feed de notícias muda a cada build: busca na rede primeiro e
-          // usa a última cópia quando estiver offline.
-          globIgnores: ['**/news.json'],
+          // Notícias (API do Metrô CPTM): rede primeiro; offline, a última
+          // resposta guardada de cada linha.
           runtimeCaching: [{
-            urlPattern: /\/news\.json$/,
+            urlPattern: /^https:\/\/(www\.)?metrocptm\.com\.br\/wp-json\/wp\/v2\/posts/,
             handler: 'NetworkFirst',
-            options: { cacheName: 'news', networkTimeoutSeconds: 4 },
+            options: {
+              cacheName: 'news',
+              networkTimeoutSeconds: 5,
+              cacheableResponse: { statuses: [200] },
+              expiration: { maxEntries: 40, maxAgeSeconds: 7 * 24 * 60 * 60 },
+            },
           }],
         },
         manifest: {

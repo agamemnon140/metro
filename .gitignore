@@ -31,6 +31,3 @@ dev-dist
 
 # dados temporários de scripts
 scratch
-
-# feed de notícias: gerado a cada build por scripts/fetch-news.mjs
-public/news.json

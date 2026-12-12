@@ -1,53 +1,42 @@
-// Notícias por linha, geradas no build por scripts/fetch-news.mjs a partir do
-// site Metrô CPTM. O app só mostra título, data e link para o site de origem.
+// Notícias de uma linha, buscadas no navegador direto da API pública do site
+// Metrô CPTM quando o painel da linha abre. O app mostra título, data e link;
+// a leitura é no site de origem. Se o site não responder, o painel fica só
+// com o link para a página da linha.
+import { API_BASES, postsPath, toItems } from './newsParse.mjs'
+import type { NewsItem } from './newsParse.mjs'
 
-export interface NewsItem {
-  title: string
-  /** ISO, ex.: "2026-12-12" */
-  date: string
-  url: string
-}
+export type { NewsItem }
 
-export interface NewsFeed {
-  fetchedAt: string | null
-  source: { name: string; url: string }
-  lines: Record<string, NewsItem[]>
-}
+type NewsLine = Parameters<typeof postsPath>[0]
 
-const EMPTY: NewsFeed = { fetchedAt: null, source: { name: 'Metrô CPTM', url: 'https://www.metrocptm.com.br/' }, lines: {} }
-const SOURCE_HOSTS = new Set(['www.metrocptm.com.br', 'metrocptm.com.br'])
+const TIMEOUT_MS = 8000
+const cache = new Map<string, Promise<NewsItem[]>>()
 
-function isItem(value: unknown): value is NewsItem {
-  if (typeof value !== 'object' || value === null) return false
-  const { title, date, url } = value as Record<string, unknown>
-  if (typeof title !== 'string' || !title || typeof date !== 'string' || typeof url !== 'string') return false
-  try {
-    const parsed = new URL(url)
-    return parsed.protocol === 'https:' && SOURCE_HOSTS.has(parsed.hostname)
-  } catch {
-    return false
-  }
-}
-
-function parse(raw: unknown): NewsFeed {
-  if (typeof raw !== 'object' || raw === null) return EMPTY
-  const { fetchedAt, lines } = raw as { fetchedAt?: unknown; lines?: unknown }
-  const clean: Record<string, NewsItem[]> = {}
-  if (typeof lines === 'object' && lines !== null) {
-    for (const [lineId, items] of Object.entries(lines)) {
-      if (Array.isArray(items)) clean[lineId] = items.filter(isItem)
+async function fetchItems(path: string): Promise<NewsItem[]> {
+  for (const base of API_BASES) {
+    try {
+      const response = await fetch(base + path, {
+        headers: { Accept: 'application/json' },
+        credentials: 'omit',
+        signal: AbortSignal.timeout(TIMEOUT_MS),
+      })
+      if (response.ok) return toItems(await response.json())
+    } catch {
+      // sem rede, recusado ou fora do ar: tenta o outro endereço
     }
   }
-  return { ...EMPTY, fetchedAt: typeof fetchedAt === 'string' ? fetchedAt : null, lines: clean }
+  return []
 }
 
-let pending: Promise<NewsFeed> | undefined
-
-/** Carrega o feed uma vez por sessão. Sem arquivo ou sem rede, o feed fica vazio. */
-export function loadNews(): Promise<NewsFeed> {
-  pending ??= fetch(`${import.meta.env.BASE_URL}news.json`)
-    .then((response) => (response.ok ? response.json() : null))
-    .then(parse)
-    .catch(() => EMPTY)
+/** Uma busca por categoria por sessão; resultado vazio pode ser tentado de novo. */
+export function loadLineNews(line: NewsLine): Promise<NewsItem[]> {
+  const path = postsPath(line)
+  if (!path) return Promise.resolve([])
+  let pending = cache.get(path)
+  if (!pending) {
+    pending = fetchItems(path)
+    cache.set(path, pending)
+    void pending.then((items) => { if (items.length === 0) cache.delete(path) })
+  }
   return pending
 }

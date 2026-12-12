@@ -90,6 +90,7 @@ anteriores.
   fatos com data e link; linhas sem marco com fonte (1, 3, 4, 5, 24, 25, 26,
   TIM e TIC Oeste) não mostram a seção.
 - **Notícias** de cada linha vêm do site Metrô CPTM (ver "Feed de notícias").
+  O link da linha passou a abrir a categoria dela no site.
 
 ### Posições alteradas no diagrama
 
@@ -152,22 +153,28 @@ O desenho continua ilustrativo. Mudou o mínimo para a topologia ficar certa:
 
 ## Feed de notícias
 
-`scripts/fetch-news.mjs` roda antes de cada build (`prebuild`) e grava
-`public/news.json` com as seis notícias mais recentes de cada linha, lidas da
-API pública do WordPress do [Metrô CPTM](https://www.metrocptm.com.br/), que
-publica por categoria ("Linha 6", "Trem Intercidades"). O RSS do site responde
-com erro; a API funciona. O app guarda só título, data e link, e o painel da
-linha mostra cinco, com "Fonte: Metrô CPTM" e a data da busca.
+O painel de cada linha busca, no navegador, as cinco notícias mais recentes da
+categoria da linha no [Metrô CPTM](https://www.metrocptm.com.br/) ("Linha 6",
+"Trem Intercidades"), pela API pública do WordPress do site
+(`/wp-json/wp/v2/posts?categories=<id>`). O app mostra título, data e link, com
+"Fonte: Metrô CPTM"; a leitura é no site.
 
-- O build nunca falha por causa do feed. Sem resposta do site, valem as
-  notícias do build anterior (a cópia publicada); sem elas, o painel mostra só
-  o link para a categoria da linha.
-- Só entram links de `metrocptm.com.br`, no script e de novo no app.
-- O workflow de deploy roda todo dia às 06h43 (Brasília) para renovar o feed.
-  O GitHub suspende agendamentos de repositórios públicos sem atividade por 60
-  dias; um push ou "Run workflow" reativa.
-- `news.json` fica fora do git e fora do pré-cache do PWA: o app busca na rede
-  primeiro e usa a última cópia quando está offline.
+- **Por que no navegador.** A primeira versão buscava as notícias no build e
+  publicava um `news.json`. O site recusa as requisições vindas do GitHub
+  Actions (HTTP 403 nos dois endereços, no deploy de 12/12/2026), e o RSS dele
+  também responde com erro. A busca no build foi removida em vez de contornar
+  o bloqueio.
+- **Não verificado no site real.** A consulta e a leitura da resposta foram
+  testadas com respostas simuladas no formato da API (conferido em 12/12/2026).
+  Não foi possível confirmar, a partir de um navegador comum, que o site
+  aceita a chamada vinda de `agamemnon140.github.io` (cabeçalhos CORS e
+  proteção contra robôs). Se recusar, o painel fica só com os links.
+- **Se o site não responder**, o app tenta o endereço sem "www" e, falhando,
+  mostra só "Ler no Metrô CPTM", que abre a categoria da linha.
+- **Categorias**: o id de cada "Linha N" está em `src/lib/newsParse.mjs`
+  (linhas 1 a 25 e Trem Intercidades). A Linha 26 não tem categoria no site.
+- Só entram links de `metrocptm.com.br`. No PWA, a resposta de cada linha fica
+  guardada por até 7 dias para uso offline (rede primeiro).
 
 ## Limites e pendências
 
@@ -197,7 +204,7 @@ e textos sem fonte. Continua em aberto:
 
 ## Validação
 
-- `npm run test:data`: 22 testes (4 da Linha 17, 13 do cadastro, 5 do feed).
+- `npm run test:data`: 20 testes (4 da Linha 17, 13 do cadastro, 3 do feed).
 - `npm run test:ui`: 45 testes no GitHub Actions (`.github/workflows/test.yml`),
   nos três projetos: desktop (1440 × 900), celular estreito (320 × 640) e
   `iphone` (WebKit). Localmente, 30 no Chrome (os dois primeiros projetos).
