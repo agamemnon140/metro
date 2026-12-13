@@ -2,7 +2,7 @@
 import type { Line } from '@/types/network'
 import { network, stationsForLine, getStation, isOperatingConnection } from '@/lib/network'
 import { lineTextColor } from '@/lib/colors'
-import { metroCptmLineUrl, googleNewsUrl } from '@/lib/deeplinks'
+import { metroCptmLineUrl, googleNewsUrl, skyscraperCityLink } from '@/lib/deeplinks'
 import { formatDate } from '@/constants/statusLabels'
 import { OPERATOR_META } from '@/constants/operators'
 import { useSelection } from '@/hooks/useSelection'
@@ -16,6 +16,7 @@ const INDICATIVE_STATUS = new Set(['contratacao', 'elaboracao', 'estudo'])
 export function LinePanel({ line }: { line: Line }) {
   const clear = useSelection((s) => s.clear)
   const headlines = useLineNews(line)
+  const forum = skyscraperCityLink(line)
   const stations = stationsForLine(line)
   // Em operação NESTA linha: extensões em obra e ligações previstas ficam de fora.
   const operating = stations.filter((station) => isOperatingConnection(station, line))
@@ -85,6 +86,7 @@ export function LinePanel({ line }: { line: Line }) {
         <div className="flex flex-col gap-2">
           <a href={metroCptmLineUrl(line)} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center justify-between rounded-xl border border-gray-200 px-3 text-sm font-medium dark:border-gray-700">{headlines.length > 0 ? 'Mais notícias no Metrô CPTM' : 'Ler no Metrô CPTM'} <ExternalLink size={16} aria-hidden="true" /></a>
           <a href={googleNewsUrl(line.newsQuery)} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center justify-between rounded-xl px-3 text-sm text-gray-600 hover:bg-gray-50 dark:text-gray-300 dark:hover:bg-gray-800">Buscar no Google Notícias <ExternalLink size={16} aria-hidden="true" /></a>
+          <a href={forum.url} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center justify-between rounded-xl px-3 text-sm text-gray-600 hover:bg-gray-50 dark:text-gray-300 dark:hover:bg-gray-800">{forum.label} <ExternalLink size={16} aria-hidden="true" /></a>
         </div>
       </section>
       <p className="mt-5 text-xs text-gray-500 dark:text-gray-400">Dados da rede revisados em {formatDate(network.updatedAt)}.</p>

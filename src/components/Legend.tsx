@@ -1,5 +1,5 @@
 ﻿import { useEffect, useRef, useState } from 'react'
-import { TrainFront } from 'lucide-react'
+import { Construction, TrainFront } from 'lucide-react'
 import { network } from '@/lib/network'
 import { OPERATOR_META } from '@/constants/operators'
 import { lineTextColor } from '@/lib/colors'
@@ -14,6 +14,7 @@ const lines = [...network.lines].sort((a, b) =>
 export function Legend() {
   const [open, setOpen] = useState(false)
   const selectLine = useSelection((s) => s.selectLine)
+  const selectWorks = useSelection((s) => s.selectWorks)
   const rootRef = useRef<HTMLDivElement>(null)
   const triggerRef = useRef<HTMLButtonElement>(null)
 
@@ -36,11 +37,17 @@ export function Legend() {
         }
       }}
       onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false) }}>
-      <button ref={triggerRef} onClick={() => setOpen((v) => !v)}
-        className="flex min-h-11 items-center gap-2 rounded-xl bg-white/95 dark:bg-gray-900/95 shadow-sm border border-gray-200 dark:border-gray-700 px-3 py-2 text-sm font-semibold text-gray-700 dark:text-gray-200"
-        aria-expanded={open} aria-controls="line-list">
-        <TrainFront size={16} aria-hidden="true" />Linhas
-      </button>
+      <div className="flex gap-2">
+        <button ref={triggerRef} onClick={() => setOpen((v) => !v)}
+          className="flex min-h-11 items-center gap-2 rounded-xl bg-white/95 dark:bg-gray-900/95 shadow-sm border border-gray-200 dark:border-gray-700 px-3 py-2 text-sm font-semibold text-gray-700 dark:text-gray-200"
+          aria-expanded={open} aria-controls="line-list">
+          <TrainFront size={16} aria-hidden="true" />Linhas
+        </button>
+        <button onClick={() => { setOpen(false); selectWorks() }}
+          className="flex min-h-11 items-center gap-2 rounded-xl bg-white/95 dark:bg-gray-900/95 shadow-sm border border-gray-200 dark:border-gray-700 px-3 py-2 text-sm font-semibold text-gray-700 dark:text-gray-200">
+          <Construction size={16} aria-hidden="true" />Obras
+        </button>
+      </div>
       {open && (
         <div id="line-list" className="mt-2 w-80 max-w-[calc(100vw-1.5rem)] max-h-[min(65dvh,calc(100dvh-13rem))] overflow-y-auto overscroll-contain touch-pan-y rounded-2xl bg-white dark:bg-gray-900 shadow-lg border border-gray-200 dark:border-gray-700 p-2">
           <p className="px-2 py-2 text-xs font-medium text-gray-500 dark:text-gray-400">Selecione uma linha para explorar</p>

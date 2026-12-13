@@ -1,0 +1,143 @@
+{
+  "updatedAt": "2026-12-13",
+  "checkedAt": "2026-12-13",
+  "items": [
+    {
+      "id": "rodoanel-norte",
+      "name": "Rodoanel Norte",
+      "place": "Grande São Paulo (SP)",
+      "kind": "rodovia",
+      "status": "obra",
+      "forecast": "abril de 2027",
+      "summary": "Último trecho do anel viário da Grande São Paulo, com 44 km. Os 24 km entre a Dutra e a Fernão Dias operam desde dezembro de 2025; faltam cerca de 20 km até o Sistema Anhanguera-Bandeirantes, na região de Perus.",
+      "news": [
+        {
+          "date": "2026-12-11",
+          "text": "O governo paulista vai pagar mais R$ 3 bilhões à concessionária para concluir a obra e confirmou a entrega do trecho final para abril de 2027, não mais em 2026.",
+          "sourceName": "Estadão Conteúdo (O Liberal)",
+          "sourceUrl": "https://www.oliberal.com/variedades/governo-tarcisio-poe-mais-r-3-bilhoes-para-concluir-rodoanel-norte-obra-ficara-pronta-em-2027-1.1203594"
+        },
+        {
+          "date": "2026-11-23",
+          "text": "O Ministério Público Federal vistoriou a segunda etapa em 18 de novembro e registrou a nova previsão de entrega, abril de 2027.",
+          "sourceName": "MPF",
+          "sourceUrl": "https://www.mpf.mp.br/o-mpf/unidades/pr-sp/noticias/mpf-vistoria-obras-da-segunda-etapa-do-trecho-norte-do-rodoanel-em-sao-paulo-1"
+        }
+      ]
+    },
+    {
+      "id": "tunel-santos-guaruja",
+      "name": "Túnel Santos–Guarujá",
+      "place": "Baixada Santista (SP)",
+      "kind": "tunel",
+      "status": "contratada",
+      "forecast": "2031",
+      "summary": "Primeiro túnel imerso do país, sob o canal do Porto de Santos, com 1,5 km (870 m submersos) e três faixas por sentido. É uma PPP de R$ 6,8 bilhões; a obra principal ainda não começou.",
+      "news": [
+        {
+          "date": "2026-07",
+          "text": "A concessionária assinou o termo de transferência inicial, que dá início à contagem dos prazos do contrato.",
+          "sourceName": "Xataka Brasil",
+          "sourceUrl": "https://www.xataka.com.br/engenharia/tunel-debaixo-do-mar-r-68-bilho-vai-receber-630-mil-veiculos-mes-em-sp-obra-870-metros-submersos-corta-viagem-1-hora-para-5-min"
+        }
+      ]
+    },
+    {
+      "id": "nova-serra-das-araras",
+      "name": "Nova Serra das Araras (Via Dutra)",
+      "place": "Piraí e Paracambi (RJ)",
+      "kind": "rodovia",
+      "status": "obra",
+      "forecast": "1º semestre de 2027",
+      "summary": "Novo traçado da Via Dutra na serra entre Piraí e Paracambi, com quatro faixas por sentido e 24 viadutos. A obra começou em abril de 2024 e está adiantada em relação ao contrato, que previa 2029.",
+      "news": [
+        {
+          "date": "2026-10-16",
+          "text": "Quatro viadutos novos foram abertos ao tráfego em 17 de outubro, eliminando nove curvas; a execução chegou a cerca de 87%.",
+          "sourceName": "Diário do Rio",
+          "sourceUrl": "https://diariodorio.com/rio-de-janeiro/2026/10/16/serra-das-araras-tera-quatro-novos-viadutos-liberados-neste-sabado-obras-chegam-a-87.html"
+        }
+      ]
+    },
+    {
+      "id": "transnordestina",
+      "name": "Ferrovia Transnordestina",
+      "place": "Piauí e Ceará",
+      "kind": "ferrovia",
+      "status": "obra",
+      "forecast": "2027",
+      "summary": "Ferrovia de cerca de 1,2 mil km entre Eliseu Martins (PI) e o Porto do Pecém (CE), em construção desde 2006. Já transporta cargas entre Bela Vista do Piauí e Iguatu (CE).",
+      "news": [
+        {
+          "date": "2026-11-24",
+          "text": "A operadora prevê ampliar o trecho em funcionamento ainda em dezembro, chegando a 700 km; a fase 1 está com 85% das obras executadas.",
+          "sourceName": "Diário do Nordeste",
+          "sourceUrl": "https://diariodonordeste.verdesmares.com.br/negocios/rota-da-transnordestina-no-ceara-sera-ampliada-ate-dezembro-deste-ano-diz-executivo-1.3807793"
+        }
+      ]
+    },
+    {
+      "id": "ferrograo",
+      "name": "Ferrogrão",
+      "place": "Mato Grosso e Pará",
+      "kind": "ferrovia",
+      "status": "projeto",
+      "forecast": null,
+      "summary": "Ferrovia planejada entre Sinop (MT) e Itaituba (PA) para escoar grãos pelo Norte. Ainda não tem obra: depende de edital, leilão e licenciamento ambiental.",
+      "news": [
+        {
+          "date": "2026-09-16",
+          "text": "Segundo o ministro dos Transportes, o edital da Ferrogrão deve ficar para 2027.",
+          "sourceName": "Agência iNFRA",
+          "sourceUrl": "https://agenciainfra.com/blog/oferta-permanente-para-ferrovias-devolvidas-sai-neste-ano-diz-ministro/"
+        },
+        {
+          "date": "2026-05-21",
+          "text": "O STF considerou constitucional a lei que reduziu o Parque Nacional do Jamanxim para dar passagem aos trilhos. A decisão não dispensa o licenciamento.",
+          "sourceName": "STF",
+          "sourceUrl": "https://noticias.stf.jus.br/?p=163293"
+        }
+      ]
+    },
+    {
+      "id": "ponte-salvador-itaparica",
+      "name": "Ponte Salvador–Itaparica",
+      "place": "Bahia",
+      "kind": "ponte",
+      "status": "obra",
+      "forecast": "2031",
+      "summary": "Ligação rodoviária entre Salvador e a Ilha de Itaparica, em PPP do governo da Bahia com empresas chinesas. O prazo de construção é de cinco anos.",
+      "news": [
+        {
+          "date": "2026-07-01",
+          "text": "Uma cerimônia em Vera Cruz, na ilha, marcou o início oficial das obras.",
+          "sourceName": "Agência Gov",
+          "sourceUrl": "https://agenciagov.ebc.com.br/noticias/202607/lula-defende-que-ponte-salvador-bahia-considere-preservacao-da-ilha"
+        }
+      ]
+    },
+    {
+      "id": "br-381-mg",
+      "name": "Duplicação da BR-381",
+      "place": "Minas Gerais",
+      "kind": "rodovia",
+      "status": "obra",
+      "forecast": "abril de 2028 (lote Ravena–Caeté)",
+      "summary": "Duplicação da rodovia entre Belo Horizonte e Governador Valadares. O DNIT executa o trecho próximo à capital, até Caeté; o restante cabe à concessionária Nova 381.",
+      "news": [
+        {
+          "date": "2026-03-30",
+          "text": "O governo federal assinou a ordem de serviço para duplicar o trecho entre o trevo de Ravena e Caeté, a cargo do DNIT.",
+          "sourceName": "Itatiaia",
+          "sourceUrl": "https://www.itatiaia.com.br/politica/br-381-governo-federal-assina-ordem-de-servico-nesta-segunda-feira-30/"
+        },
+        {
+          "date": "2026-03",
+          "text": "O DNIT estimou o lote em cerca de R$ 405 milhões, com conclusão esperada para abril de 2028.",
+          "sourceName": "Estado de Minas",
+          "sourceUrl": "https://www.em.com.br/politica/2026/03/7385770-bh-ministro-dos-transportes-vai-assinar-termo-para-duplicacao-da-br-381.html"
+        }
+      ]
+    }
+  ]
+}

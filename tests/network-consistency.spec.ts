@@ -119,6 +119,7 @@ test('painel lista as notícias da linha, buscadas no Metrô CPTM', async ({ pag
   await expect(news.getByRole('link', { name: /Link de fora/ })).toHaveCount(0)
   await expect(news.getByRole('link', { name: /Mais notícias no Metrô CPTM/ })).toHaveAttribute('href', 'https://www.metrocptm.com.br/category/linha-6/')
   expect(asked).toEqual(['www.metrocptm.com.br 7'])
+  await expect(news.getByRole('link', { name: /Discussão no SkyscraperCity/ })).toHaveAttribute('href', /^https:\/\/www\.skyscrapercity\.com\/threads\/.+\.841116\/$/)
   await page.screenshot({ path: testInfo.outputPath('noticias.png') })
 
   // Site recusa (ou está fora do ar): tenta o endereço de reserva e fica só com os links.
@@ -128,6 +129,28 @@ test('painel lista as notícias da linha, buscadas no Metrô CPTM', async ({ pag
   await expect(other.getByRole('link', { name: /Ler no Metrô CPTM/ })).toHaveAttribute('href', 'https://www.metrocptm.com.br/category/linha-1/')
   await expect.poll(() => asked).toEqual(['www.metrocptm.com.br 7', 'www.metrocptm.com.br 2', 'metrocptm.com.br 2'])
   await expect(other.getByRole('region', { name: 'Notícias da linha' }).getByRole('listitem')).toHaveCount(0)
+  // Linha sem tópico conferido no fórum: busca restrita ao SkyscraperCity.
+  await expect(other.getByRole('link', { name: /Buscar no SkyscraperCity/ })).toHaveAttribute('href', /^https:\/\/www\.google\.com\/search\?q=site%3Askyscrapercity\.com/)
+})
+
+test('aba Obras mostra situação, previsão e fonte de cada obra', async ({ page }, testInfo) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Obras', exact: true }).click()
+  const panel = page.getByRole('dialog')
+  await expect(panel.getByRole('heading', { name: 'Obras', exact: true })).toBeVisible()
+  await expect(panel).toContainText(/\d+ obras acompanhadas\. Fontes conferidas em \d{2}\/\d{2}\/\d{4}/)
+  if (testInfo.project.name !== 'desktop') await page.getByRole('button', { name: 'Ver detalhes', exact: true }).click()
+  const rodoanel = panel.getByRole('article', { name: 'Rodoanel Norte' })
+  await expect(rodoanel).toContainText('Rodovia · Grande São Paulo (SP)')
+  await expect(rodoanel).toContainText(/Em obra|Concluída|Parada/)
+  const sources = rodoanel.getByRole('link', { name: /^Fonte: / })
+  await expect(sources.first()).toHaveAttribute('href', /^https:\/\//)
+  await expect(sources.first()).toHaveAttribute('target', '_blank')
+  expect(await panel.getByRole('article').count()).toBeGreaterThanOrEqual(5)
+  await page.screenshot({ path: testInfo.outputPath('obras.png') })
+  // Abrir uma linha troca o painel; Esc fecha.
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
 })
 
 test('linhas que dividem um trecho são desenhadas lado a lado', async ({ page }) => {

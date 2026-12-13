@@ -30,3 +30,17 @@ export function googleNewsUrl(query: string): string {
   const q = encodeURIComponent(query)
   return `https://news.google.com/search?q=${q}&hl=pt-BR&gl=BR&ceid=BR:pt-419`
 }
+
+// Tópico de cada linha no fórum SkyscraperCity. O fórum não permite leitura
+// automática, então o app só aponta para ele. Sem tópico conferido, o link
+// abre uma busca restrita ao fórum.
+const SKYSCRAPERCITY_THREADS: Record<string, string> = {
+  '6': 'https://www.skyscrapercity.com/threads/rmsp-linha-6-laranja-em-constru%C3%A7%C3%A3o.841116/',
+}
+
+export function skyscraperCityLink(line: Pick<Line, 'id' | 'newsQuery'>): { label: string; url: string } {
+  const thread = SKYSCRAPERCITY_THREADS[line.id]
+  if (thread) return { label: 'Discussão no SkyscraperCity', url: thread }
+  const q = encodeURIComponent(`site:skyscrapercity.com ${line.newsQuery}`)
+  return { label: 'Buscar no SkyscraperCity', url: `https://www.google.com/search?q=${q}` }
+}

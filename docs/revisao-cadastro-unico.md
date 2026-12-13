@@ -164,15 +164,18 @@ categoria da linha no [Metrô CPTM](https://www.metrocptm.com.br/) ("Linha 6",
   Actions (HTTP 403 nos dois endereços, no deploy de 12/12/2026), e o RSS dele
   também responde com erro. A busca no build foi removida em vez de contornar
   o bloqueio.
-- **Não verificado no site real.** A consulta e a leitura da resposta foram
-  testadas com respostas simuladas no formato da API (conferido em 12/12/2026).
-  Não foi possível confirmar, a partir de um navegador comum, que o site
-  aceita a chamada vinda de `agamemnon140.github.io` (cabeçalhos CORS e
-  proteção contra robôs). Se recusar, o painel fica só com os links.
+- **Verificado no site real em 13/12/2026.** No app publicado, aberto em um
+  navegador comum, a API respondeu nos dois endereços (HTTP 200, com CORS) com
+  as cinco notícias da Linha 6, a mais recente do próprio dia.
 - **Se o site não responder**, o app tenta o endereço sem "www" e, falhando,
   mostra só "Ler no Metrô CPTM", que abre a categoria da linha.
 - **Categorias**: o id de cada "Linha N" está em `src/lib/newsParse.mjs`
   (linhas 1 a 25 e Trem Intercidades). A Linha 26 não tem categoria no site.
+- **SkyscraperCity**: o fórum redireciona leitores automáticos para um
+  serviço de cobrança de acesso para IA e não aceita chamada direta do
+  navegador, então o app não lê o conteúdo. O painel só traz um link: o tópico
+  da linha quando há um conferido (hoje, a Linha 6) ou uma busca restrita ao
+  fórum (`skyscraperCityLink` em `src/lib/deeplinks.ts`).
 - Só entram links de `metrocptm.com.br`. No PWA, a resposta de cada linha fica
   guardada por até 7 dias para uso offline (rede primeiro).
 

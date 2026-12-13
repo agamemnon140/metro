@@ -12,6 +12,9 @@ esquemático ilustrativo, mostrando os cruzamentos entre as linhas.
 - **Clique numa linha** → status (operação / construção / expansão / planejamento),
   descrição, marcos com fonte e as **últimas notícias** daquela linha, do site
   [Metrô CPTM](https://www.metrocptm.com.br/).
+- **Obras** → Rodoanel e grandes obras de transporte do país, com situação,
+  previsão e os últimos fatos com fonte. Revisão semanal; formato e regras em
+  [docs/obras.md](./docs/obras.md).
 - **PWA**: instalável e funciona offline.
 
 ## Escopo

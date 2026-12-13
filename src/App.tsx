@@ -6,6 +6,7 @@ import { InstallPrompt } from './components/InstallPrompt'
 import { TrackLegend } from './components/map/TrackLegend'
 import { StationPanel } from './components/panels/StationPanel'
 import { LinePanel } from './components/panels/LinePanel'
+import { WorksPanel } from './components/panels/WorksPanel'
 import { useSelection } from './hooks/useSelection'
 import { useViewMode } from './hooks/useViewMode'
 import { getStation, getLine } from './lib/network'
@@ -57,6 +58,7 @@ export default function App() {
         </div>
         {station && <StationPanel station={station} />}
         {line && <LinePanel line={line} />}
+        {selection?.kind === 'works' && <WorksPanel />}
       </main>
     </div>
   )
