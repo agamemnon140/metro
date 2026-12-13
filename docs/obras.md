@@ -35,8 +35,8 @@ entrega, um resumo e os últimos fatos, sempre com data e link da fonte.
 
 ## Regras de atualização
 
-A lista é revista toda semana por uma tarefa agendada (ou à mão). Em qualquer
-dos casos:
+Não há atualização automática: a lista é revista à mão, quando o dono do app
+pedir, seguindo estas regras:
 
 1. Para cada obra, procurar o que mudou desde o fato mais recente registrado:
    entrega, novo prazo, contrato, paralisação, decisão judicial, marco de obra.

@@ -13,7 +13,7 @@ esquemático ilustrativo, mostrando os cruzamentos entre as linhas.
   descrição, marcos com fonte e as **últimas notícias** daquela linha, do site
   [Metrô CPTM](https://www.metrocptm.com.br/).
 - **Obras** → Rodoanel e grandes obras de transporte do país, com situação,
-  previsão e os últimos fatos com fonte. Revisão semanal; formato e regras em
+  previsão e os últimos fatos com fonte. Atualizada sob demanda; formato e regras em
   [docs/obras.md](./docs/obras.md).
 - **PWA**: instalável e funciona offline.
 

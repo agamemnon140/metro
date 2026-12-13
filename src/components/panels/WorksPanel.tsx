@@ -45,7 +45,7 @@ export function WorksPanel() {
         ))}
       </ul>
       <p className="mt-6 text-xs text-gray-500 dark:text-gray-400">
-        Resumo curado a partir das fontes indicadas, revisto semanalmente. Última mudança em {formatWhen(works.updatedAt)}.
+        Resumo curado a partir das fontes indicadas. Última mudança em {formatWhen(works.updatedAt)}.
       </p>
     </Panel>
   )
