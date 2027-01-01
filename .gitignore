@@ -9,6 +9,7 @@ playwright-report
 # build
 dist
 dist-ssr
+*.tsbuildinfo
 *.local
 
 # logs
